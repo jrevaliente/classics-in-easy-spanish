@@ -1,25 +1,399 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>The Call of Cthulhu in Easy Spanish — B1 Companion</title>
-<style>
-:root{--cream:#f1e5cd;--ink:#171717;--red:#8d1f16;--gold:#d6a52a;--paper:#fffdf8}
-*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,serif}.wrap{max-width:1050px;margin:auto;padding:28px 20px 56px}
-header{display:grid;grid-template-columns:220px 1fr;gap:30px;align-items:center}.cover{width:100%;box-shadow:0 8px 24px #0003}
-.eyebrow{letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;color:var(--red);font-weight:bold}h1{font-size:clamp(2rem,6vw,4.2rem);line-height:.96;margin:.35rem 0}
-.badge{display:inline-block;background:var(--gold);border:2px solid var(--red);padding:7px 12px;font-weight:bold;margin:8px 0}section{background:var(--paper);margin-top:24px;padding:24px;border-top:5px solid var(--red)}
-.track{padding:15px 0;border-bottom:1px solid #ddd;scroll-margin-top:20px}.track:target{outline:2px solid var(--red);outline-offset:6px}audio{width:100%;margin-top:8px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{border:1px solid #c8bda8;padding:16px;background:white}a{color:var(--red);font-weight:bold}
-@media(max-width:700px){header{grid-template-columns:1fr}.cover{max-width:230px}.grid{grid-template-columns:1fr}}
-</style></head><body><div class="wrap"><header><img class="cover" src="assets/cover.png" alt="Book cover"><div><div class="eyebrow">Classics in Easy Spanish</div>
-<h1>The Call of Cthulhu<br><span style="color:var(--red)">in Easy Spanish</span></h1><div class="badge">B1 · SPANISH FROM SPAIN</div>
-<p>Spanish audio and study resources for the Easy Spanish pedagogical retelling.</p><p><b>H. P. Lovecraft</b><br>Adapted by José Revaliente</p></div></header>
-<section id="audio"><h2>Working Spanish Audio</h2><p><strong>Editorial update — 27 October 2026:</strong> these recordings predate the repaired manuscript. Synchronisation and listening QA are pending. Use the revised book for exact wording; the recordings are not a verified match to the new text.</p>
-<div class="track" id="capitulo-01" tabindex="-1"><b>Unit 1 — El horror en la arcilla</b><audio controls preload="metadata" src="audio/unit-1.mp3"></audio></div>
-<div class="track" id="capitulo-02" tabindex="-1"><b>Unit 2 — El relato del inspector Legrasse</b><audio controls preload="metadata" src="audio/unit-2.mp3"></audio></div>
-<div class="track" id="capitulo-03" tabindex="-1"><b>Unit 3 — La locura que llegó del mar</b><audio controls preload="metadata" src="audio/unit-3.mp3"></audio></div></section>
-<section><h2>Study Downloads</h2><div class="grid">
-<div class="card"><h3>Vocabulary CSV</h3><a href="downloads/cthulhu_b1_vocabulary.csv" download>Download CSV</a></div>
-<div class="card"><h3>Anki / Flashcards</h3><p>UTF-8 tab-separated file. In Anki, use a Basic note type; map Front and Back to the two fields and column 3 to Tags. Supported file headers label the columns and prevent a header row from becoming a card.</p><a href="downloads/cthulhu_b1_anki.tsv" download>Download TSV</a></div>
-<div class="card"><h3>Evidence Timeline</h3><a href="downloads/evidence_timeline.html">Open timeline</a></div>
-<div class="card"><h3>Character & Document Map</h3><a href="downloads/character_document_map.html">Open map</a></div>
-<div class="card"><h3>Printable Reading Companion</h3><a href="downloads/printable_reading_companion.html">Open / print</a></div>
-</div></section><section><h2>How to use it</h2><p>Read first. Listen on a second pass. Use vocabulary and the evidence tools only when useful. Story first.</p></section>
-<p>No sign-up required. This existing GitHub Pages address remains available while final hosting is resolved. The final GitLab Pages requirement is still open; no migration or release approval is claimed.</p></div></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101d45"><meta name="description" content="The Call of Cthulhu in Easy Spanish B1: three optional Spanish audio units, contextual dictionary, flashcards and reading support."><title>The Call of Cthulhu — B1 | Classics in Easy Spanish</title><style>
+:root{color-scheme:light;--ink:#261f1b;--red:#a22423;--cream:#f5ead5;--paper:#fffaf1;--line:#d8c8ad;--green:#20332e}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at top,#f8eed9 0,#e8dcc6 75%);color:var(--ink);font:18px/1.58 Georgia,"Times New Roman",serif}
+a{color:#912420;text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #d64e30;outline-offset:4px}
+main{width:min(100% - 44px,1150px);margin:0 auto;padding:30px 0 70px}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:22px;font:700 13px/1.5 Arial,sans-serif}
+.nav a{color:#912420}
+.top{color:var(--red);font:700 12px/1.5 Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase}
+h1,h2,h3{line-height:1.12}
+h1{font-size:clamp(2.4rem,4.5vw,4.2rem);letter-spacing:-.026em;margin:.18em 0 .32em}
+h2{font-size:clamp(1.65rem,2.7vw,2.15rem);margin:.2em 0 .65em}
+h3{font-size:1.1rem;margin:0 0 9px}
+p{margin:.7em 0 1em}
+.hero{position:relative;display:grid;grid-template-columns:minmax(0,290px) minmax(0,1fr);align-items:center;column-gap:clamp(28px,5vw,65px);padding:clamp(28px,4vw,48px);border-radius:10px;background:linear-gradient(130deg,#152a27 0%,#263b33 58%,#374435 100%);color:#fff7e5;border:1px solid #465043;box-shadow:0 14px 34px #38291f28;overflow:hidden}
+.hero>div{min-width:0}
+.hero>div:first-child{width:100%;max-width:290px;justify-self:center}
+.hero>div:first-child>a{display:block}
+.hero img{display:block;width:100%;max-width:100%;height:auto!important;aspect-ratio:2 / 3;object-fit:contain;border:2px solid #d8bd84;box-shadow:7px 9px 21px #0006}
+.hero>div:first-child p{text-align:center;margin:14px 0 0;font:700 13px/1.5 Arial,sans-serif}
+.hero>div:last-child{align-self:center}
+.hero p{max-width:63ch}
+.hero .top{color:#f3c993}
+.hero a:not(.button){color:#ffe0a6}
+.hero h1 span{display:block}
+.tag{display:inline-block;border:1px solid #d8ba83;color:#f6ead2;padding:7px 10px;margin:0 7px 8px 0;font:700 12px/1.3 Arial,sans-serif;letter-spacing:.02em}
+.button{display:inline-flex;align-items:center;justify-content:center;max-width:100%;background:#a62c27;color:#fff!important;padding:13px 20px;border:1px solid #d26752;border-radius:4px;text-decoration:none;font:700 14px/1.3 Arial,sans-serif;box-shadow:0 3px 0 #0002}
+.button:hover{background:#bd3a2d}
+.paper{background:var(--paper);border:1px solid var(--line);border-top:5px solid var(--red);border-radius:6px;padding:clamp(22px,3.4vw,37px);margin-top:26px;box-shadow:0 6px 18px #40302012}
+.paper>.top{margin-top:0}
+.paper p{max-width:83ch}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:21px}
+.card{display:flex;flex-direction:column;align-items:flex-start;min-width:0;padding:20px;background:#fff;border:1px solid #d9c8ad;border-radius:5px;box-shadow:0 3px 9px #503d2110}
+.card p{font-size:16px;margin:.35em 0 .65em}
+.card p:last-child{margin-top:auto;padding-top:10px;font:700 15px/1.5 Arial,sans-serif}
+.group{background:#fff;border:1px solid #d7c5a7;border-radius:5px;margin:16px 0;overflow:hidden}
+.group summary{padding:17px 20px;font-size:clamp(17px,2vw,21px);font-weight:700;cursor:pointer;color:#8e221e;background:#f9f3e9}
+.group[open] summary{border-bottom:1px solid #e3d5be}
+.group summary:hover{background:#f2e8d8}
+.tracks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:16px}
+.track{min-width:0;padding:14px;border:1px solid #e4d6c2;border-radius:5px;background:#fffdf9}
+.track b{display:block;font-size:16px;line-height:1.35}
+.track audio{display:block;width:100%;max-width:100%;height:45px;margin:12px 0 8px}
+.track a{font:700 13px/1.4 Arial,sans-serif}
+label[for="speed"]{font-weight:700}
+select{padding:6px 9px;border:1px solid #b7a48c;border-radius:4px;background:#fff;color:#241d16}
+.muted{color:#695b4c;font-size:15px}
+footer{margin-top:30px;border-top:1px solid #c8b79d;padding:20px 0 0;font-size:14px;color:#5a4c3f}
+footer p{margin:.65em 0}
+@media(max-width:850px){.hero{grid-template-columns:minmax(0,240px) minmax(0,1fr);gap:26px;padding:27px}.hero>div:first-child{max-width:240px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){body{font-size:16px}main{width:min(100% - 28px,1150px);padding:17px 0 45px}.nav{margin-bottom:16px}.hero{grid-template-columns:minmax(0,1fr);gap:22px;padding:23px 19px}.hero>div:first-child{max-width:230px}.hero h1{font-size:clamp(2rem,8vw,3rem)}.paper{margin-top:18px;padding:21px 17px}.tracks,.grid{grid-template-columns:minmax(0,1fr)}.tracks{padding:10px}.track{padding:12px}.group summary{padding:14px 12px}.card{padding:17px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{body{background:white;color:black}main{width:100%;padding:0}.paper{border:0;box-shadow:none;padding:0;break-inside:avoid}.hero{color:black;background:white;box-shadow:none}.noprint{display:none!important}.card,.track{break-inside:avoid}}
+.track[id]{scroll-margin-top:24px}.track:target{outline:3px solid var(--red);outline-offset:2px}
+.dict-controls{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) auto;gap:8px;align-items:end;margin:20px 0}.dict-controls label{font:700 13px Arial,sans-serif}.dict-controls label:first-child{grid-column:1}.dict-controls input{grid-row:2;grid-column:1}.dict-controls label[for="dict-chapter"]{grid-column:2;grid-row:1}.dict-controls select{grid-row:2;grid-column:2}.dict-controls button{grid-row:2;grid-column:3}.dict-controls input,.dict-controls select,.dict-controls button{font:inherit;padding:10px;border:1px solid #a3937c;border-radius:5px;min-width:0;background:var(--paper);color:var(--ink)}.dict-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.word-card{border:1px solid var(--line);background:#fffdf9;border-radius:5px;padding:16px;min-width:0;overflow-wrap:anywhere}.word-card h3{color:var(--red);margin-bottom:5px}.word-card .meaning{margin:0 0 10px}.word-card summary{cursor:pointer;font-size:.85em}.word-card p{margin:.5em 0}.word-card[hidden],#dict-empty[hidden]{display:none!important}@media(max-width:640px){.dict-grid{grid-template-columns:1fr}.dict-controls{display:flex;flex-direction:column;align-items:stretch}}
+
+.theme-toggle{font:inherit;padding:7px 12px;border:1px solid var(--line);border-radius:5px;background:var(--paper);color:var(--ink);cursor:pointer}
+.theme-toggle:hover{text-decoration:underline}
+@media screen{
+html[data-theme="dark"]{color-scheme:dark;--ink:#f6ecdd;--red:#ffac96;--paper:#222824;--line:#615d50}
+[data-theme="dark"] body{background:radial-gradient(ellipse at top,#26352e,#151a17 75%)}
+[data-theme="dark"] a{color:#ffb8a3}
+[data-theme="dark"] .hero a:not(.button){color:#ffe0a6}
+[data-theme="dark"] :is(.card,.group,.track,.word-card,select){background:#2b322c;border-color:var(--line);color:var(--ink)}
+[data-theme="dark"] .group summary{color:#ffbcab;background:#343d35;border-color:var(--line)}
+[data-theme="dark"] .group summary:hover{background:#414c42}
+[data-theme="dark"] :is(.muted,footer){color:#cfc3b3;border-color:var(--line)}
+}
+@media print{html[data-theme="dark"]{color-scheme:light}}
+
+.study-nav,.audio-actions,.listen-tools{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}
+.study-nav{margin:0 0 18px;font:700 14px/1.5 Arial,sans-serif}
+.audio-actions{margin:16px 0}
+.chapter-finder{max-width:34rem;margin:18px 0}
+.chapter-finder label{display:block;font-weight:700}
+.chapter-finder input,.listen-control{font:inherit;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:5px;padding:7px 10px}
+.chapter-finder input{width:100%;margin-top:5px}
+.listen-control{cursor:pointer;font:700 13px/1.4 Arial,sans-serif;min-height:36px}
+.listen-control:hover{text-decoration:underline}
+.chapter-results{margin:8px 0;padding-inline-start:24px;max-height:12rem;overflow:auto}
+.listen-tools{margin:8px 0}
+.listen-status:empty{display:none}
+.chapter-progress{display:inline-block;margin:5px 0 0;padding:2px 8px;border:1px solid var(--line);border-radius:999px;font:700 12px/1.5 Arial,sans-serif}
+.chapter-progress[data-state="started"]{border-color:currentColor}
+.chapter-progress[data-state="finished"]{border-color:currentColor;color:var(--red)}
+#chapter-progress-summary{margin:12px 0}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+[hidden]{display:none!important}
+
+.hero{background:linear-gradient(130deg,#101d45,#25334d 70%,#34445d);border-color:#3a4965}.hero img{border-color:#c0cdec}.hero .top{color:#c4d7ff}.hero a:not(.button){color:#d9e5ff}.hero h1 span{color:#d2e1ff}.tag{border-color:#b8c9ed;color:#f4f7ff}.paper{border-top-color:#001c8e}.notice{padding:12px 15px;border-left:4px solid #a22423;background:var(--paper);margin:18px 0}.word-card .meaning{font-weight:bold}.hero .caption{font-size:14px} @media screen{html[data-theme="dark"]{--paper:#22283a;--line:#626b82}[data-theme="dark"] body{background:radial-gradient(ellipse at top,#29354c,#151a25 75%)}[data-theme="dark"] :is(.card,.group,.track,.word-card,select){background:#2c3345}[data-theme="dark"] .group summary{background:#333e55}[data-theme="dark"] .group summary:hover{background:#414f6a}}
+</style><script>
+(() => {
+  try {
+    if (localStorage.getItem('cthulhu-theme') === 'dark') {
+      document.documentElement.dataset.theme = 'dark';
+    }
+  } catch {}
+})();
+</script></head><body><main><nav class="nav noprint"><a href="../">← Classics in Easy Spanish</a><span class="top">Free reader companion · no sign-up</span><button class="theme-toggle" id="theme-toggle" type="button" hidden>Dark mode</button></nav><nav class="study-nav noprint" aria-label="Study sections"><a href="#audio">🎧 Audio</a><a href="#dictionary">📖 Dictionary</a><a href="#downloads">📥 Resources</a></nav><header class="hero"><div><a href="assets/cover.png?v=20261129"><img src="assets/cover.png?v=20261129" alt="Approved book cover: The Call of Cthulhu in Easy Spanish B1" width="1024" height="1536"></a><p><a href="assets/cover.png?v=20261129">Full-size cover ↓</a></p></div><div><p class="top">Classics in Easy Spanish</p><h1>The Call of Cthulhu <span>in Easy Spanish</span></h1><span class="tag">B1 · INTERMEDIATE</span><span class="tag">SPANISH FROM SPAIN</span><p>A mysterious idol, a secret cult, and a nightmare rising from the sea. Explore Lovecraft’s three-part cosmic horror story through accessible Spanish and optional study tools.</p><p><b>Original author: H. P. Lovecraft</b><br>Adapted by José Revaliente</p><p class="caption">Audio is optional and reflects an earlier working version; wording may differ from the revised edition.</p><a class="button" href="#audio">Listen to the units ↓</a> <a class="button" href="#dictionary">Search the dictionary ↓</a></div></header><section id="audio" class="paper"><p class="top">01 · Spanish audio</p><h2>Three units · one mystery</h2><p class="notice"><strong>Audio version notice:</strong> These recordings predate the repaired manuscript. Synchronisation and listening QA are pending. Use the revised book for exact wording; recordings are not a verified match to the new text.</p><p>Only one player sounds at a time. Listening progress is saved locally in your browser when available.</p><p id="chapter-progress-summary" class="muted noprint" role="status" hidden></p><div class="audio-actions noprint"><button id="resume-audio" class="listen-control" type="button" hidden></button></div><form id="chapter-finder" class="chapter-finder noprint" role="search" hidden><label for="chapter-query">Find a unit</label><input id="chapter-query" type="search" placeholder="e.g. 2 or Legrasse" autocomplete="off" aria-describedby="chapter-status"><p id="chapter-status" class="muted" role="status"></p><ul id="chapter-results" class="chapter-results" hidden></ul></form><p class="noprint"><label for="speed">Playback speed</label> <select id="speed"><option value=".85">0.85×</option><option value="1" selected>1×</option><option value="1.15">1.15×</option><option value="1.25">1.25×</option></select></p><details class="group" open><summary>Three story units</summary><div class="tracks"><article class="track" id="capitulo-01" tabindex="-1"><b>Unit 1 — El horror en la arcilla</b><audio controls preload="none" src="audio/unit-1.mp3" aria-label="Unit 1 — El horror en la arcilla"></audio><a href="audio/unit-1.mp3" target="_blank" rel="noopener">Open / download MP3 ↗</a></article><article class="track" id="capitulo-02" tabindex="-1"><b>Unit 2 — El relato del inspector Legrasse</b><audio controls preload="none" src="audio/unit-2.mp3" aria-label="Unit 2 — El relato del inspector Legrasse"></audio><a href="audio/unit-2.mp3" target="_blank" rel="noopener">Open / download MP3 ↗</a></article><article class="track" id="capitulo-03" tabindex="-1"><b>Unit 3 — La locura que llegó del mar</b><audio controls preload="none" src="audio/unit-3.mp3" aria-label="Unit 3 — La locura que llegó del mar"></audio><a href="audio/unit-3.mp3" target="_blank" rel="noopener">Open / download MP3 ↗</a></article></div></details></section><section id="dictionary" class="paper"><p class="top">02 · Contextual dictionary</p><h2>51 Spanish–English entries</h2><p>Search in either language. Expand a card for the contextual definition, pronunciation and bilingual example from the revised editorial master. Some examples contain spoilers.</p><details><summary>Pronunciation guide</summary><p>Pronunciation model: modern north-central Peninsular Spanish, with /s/–/θ/ distinction and yeísmo. Other regional pronunciations are valid. IPA uses a broad teaching transcription, showing common glides /j/ and /w/ rather than detailed phonetic variation. The English-friendly guide is approximate. Ah, eh, ee, oh, and oo represent steady Spanish vowels; th is as in thin, kh is a back-of-mouth fricative, y and w are glides, r is a tap and rr a trill. Say g as in go, s as in see, and b for both Spanish b and v. In testimonio, ny represents n followed by the y glide, not ñ. Capitals indicate stress; hyphens in the syllable line mark written-word divisions. Diphthongs and hiatuses may vary across legitimate accents, including in viuda and ritual. See the spelling and pronunciation inventories [S9, S11]. These are editorial pronunciation guides, not quotations from a pronunciation dictionary.</p></details><div class="dict-controls noprint"><label for="dict-search">Search Spanish or English</label><input id="dict-search" type="search" placeholder="e.g. ídolo / idol" autocomplete="off"><label for="dict-chapter">Unit</label><select id="dict-chapter"><option value="">All units</option><option value="1">Unit 1</option><option value="2">Unit 2</option><option value="3">Unit 3</option></select><button type="button" id="dict-clear">Clear</button></div><p id="dict-count" role="status" aria-live="polite">51 entries</p><div id="dict-results" class="dict-grid"><article class="word-card" data-chapters="1"><h3 lang="es">AGITACIÓN</h3><p class="meaning">agitation; restlessness</p><details><summary>Definition, pronunciation &amp; example</summary><p lang="es">Sustantivo femenino; plural: agitaciones. Estado de inquietud que, en el relato, altera el comportamiento de Wilcox mientras está enfermo.</p><p><b>IPA:</b> /axitaˈθjon/<br><b>Guide:</b> ah-khee-tah-THYOHN<br><b>Syllables:</b> a-gi-ta-CIÓN</p><p lang="es">La fiebre no era especialmente alta, pero Wilcox pasaba de la agitación a una especie de sueño profundo.</p><p><i>The fever was not especially high, but Wilcox moved between agitation and a kind of deep sleep.</i></p><p class="muted">RAE–ASALE, DLE, agitación, sense 1; agitar, sense 2 (contextual; no clinical diagnosis).</p><p>Listen: <a href="#capitulo-01">Unit 1</a></p></details></article>
+<article class="word-card" data-chapters="1,2,3"><h3 lang="es">ALA</h3><p class="meaning">wing (plural: wings)</p><details><summary>Definition, pronunciation &amp; example</summary><p lang="es">Sustantivo femenino; singular: ala; plural: alas. Parte del cuerpo de la criatura que recuerda la que permite volar a algunos animales.</p><p><b>IPA:</b> /ˈala/<br><b>Guide:</b> AH-lah<br><b>Syllables:</b> A-la</p><p lang="es">Su cuerpo parecía cubierto de escamas y tenía unas alas pequeñas.</p><p><i>Its body seemed to be covered in scales and it had small wings.</i></p><p class="muted">RAE–ASALE, DLE, ala¹, sense 1.</p><p>Listen: <a href="#capitulo-01">Unit 1</a> · <a href="#capitulo-02">Unit 2</a> · <a href="#capitulo-03">Unit 3</a></p></details></article>
+<article class="word-card" data-chapters="3"><h3 lang="es">ALGA</h3><p class="meaning">seaweed</p><details><summary>Definition, pronunciation &amp; example</summary><p lang="es">Sustantivo femenino; singular: alga; plural: algas. Organismo acuático; en el relato, las algas cubren las piedras de la ciudad que ha salido del mar.</p><p><b>IPA:</b> /ˈalɡa/<br><b>Guide:</b> AHL-gah<br><b>Syllables:</b> AL-ga</p><p lang="es">Las piedras eran gigantescas y estaban cubiertas de barro y algas.</p><p><i>The stones were gigantic and covered with mud and seaweed.</i></p><p class="muted">RAE–ASALE, DLE, alga, sense 1.</p><p>Listen: <a href="#capitulo-03">Unit 3</a></p></details></article>
+<article class="word-card" data-chapters="3"><h3 lang="es">ALTAR</h3><p class="meaning">shrine; altar</p><details><summary>Definition, pronunciation &amp; example</summary><p lang="es">Sustantivo masculino; plural: altares. Lugar u objeto destinado a un rito religioso; en el barco contiene el ídolo.</p><p><b>IPA:</b> /alˈtaɾ/<br><b>Guide:</b> ahl-TAHR<br><b>Syllables:</b> al-TAR</p><p lang="es">Lo había encontrado en el camarote del Alert, dentro de un pequeño altar.</p><p><i>He had found it in the Alert's cabin, inside a small shrine.</i></p><p class="muted">RAE–ASALE, DLE, altar, sense 4.</p><p>Listen: <a href="#capitulo-03">Unit 3</a></p></details></article>
+<article class="word-card" data-chapters="1,3"><h3 lang="es">ÁNGULO</h3><p class="meaning">angle</p><details><summary>Definition, pronunciation &amp; example</summary><p lang="es">Sustantivo masculino; plural: ángulos. Forma que resulta de encontrarse dos líneas o superficies; en la ciudad parece contradecir las reglas normales.</p><p><b>IPA:</b> /ˈanɡulo/<br><b>Guide:</b> AHN-goo-loh<br><b>Syllables:</b> ÁN-gu-lo</p><p lang="es">Las líneas y los ángulos daban la impresión de estar equivocados.</p><p><i>The lines and angles gave the impression of being wrong.</i></p><p class="muted">RAE–ASALE, DLE, ángulo, sense 1.</p><p>Listen: <a href="#capitulo-01">Unit 1</a> · <a href="#capitulo-03">Unit 3</a></p></details></article>
+<article class="word-card" data-chapters="1"><h3 lang="es">ARQUEOLOGÍA</h3><p class="meaning">archaeology</p><details><summary>Definition, pronunciation &amp; example</summary><p lang="es">Sustantivo femenino. Estudio del pasado a partir de los restos materiales de sociedades antiguas; es uno de los temas de los documentos de Angell.</p><p><b>IPA:</b> /aɾkeoloˈxia/<br><b>Guide:</b> ahr-keh-oh-loh-KHEE-ah<br><b>Syllables:</b> ar-que-o-lo-GÍ-a</p><p lang="es">La mayoría trataba de arqueología, lenguas antiguas y temas académicos.</p><p><i>Most dealt with archaeology, ancient languages and academic subjects.</i></p><p class="muted">RAE–ASALE, DLE, arqueología, sense 1.</p><p>Listen: <a href="#capitulo-01">Unit 1</a></p></details></article>
+<article class="word-card" data-chapters="1,2,3"><h3 lang="es">BAJORRELIEVE</h3><p class="meaning">bas-relief</p><details><summary>Definition, pronunciation &amp; example</summary><p lang="es">Sustantivo masculino; plural: bajorrelieves. Imagen hecha en una superficie en la que las figuras sobresalen ligeramente; Wilcox crea una en arcilla.</p><p><b>IPA:</b> /baxoreˈljebe/<br><b>Guide:</b> bah-khoh-rreh-LYEH-beh<br><b>Syllables:</b> ba-jo-rre-LIE-ve</p><p lang="es">También había un pequeño bajorrelieve de arcilla.</p><p><i>There was also a small clay bas-relief.</i></p><p class="muted">RAE–ASALE, DLE, bajorrelieve, sense 1.</p><p>Listen: <a href="#capitulo-01">Unit 1</a> · <a href="#capitulo-02">Unit 2</a> · <a href="#capitulo-03">Unit 3</a></p></details></article>
+<article class="word-card" data-chapters="3"><h3 lang="es">BORDE</h3><p class="meaning">edge</p><details><summary>Definition, pronunciation &amp; example</summary><p lang="es">Sustantivo masculino; plural: bordes. Parte exterior que marca el límite de algo; Donovan examina el de la puerta.</p><p><b>IPA:</b> /ˈboɾde/<br><b>Guide:</b> BOHR-deh<br><b>Syllables:</b> BOR-de</p><p lang="es">Después Donovan recorrió el borde, presionando con cuidado.</p><p><i>Then Donovan moved around the edge, pressing carefully.</i></p><p class="muted">RAE–ASALE, DLE, borde¹, sense 1.</p><p>Listen: <a href="#capitulo-03">Unit 3</a></p></details></article>
+<article class="word-card" data-chapters="3"><h3 lang="es">CALDERA</h3><p class="meaning">boiler</p><details><summary>Definition, pronunciation &amp; example</summary><p lang="es">Sustantivo femenino; plural: calderas. Aparato que produce vapor para mover una máquina; en este caso, la del yate.</p><p><b>IPA:</b> /kalˈdeɾa/<br><b>Guide:</b> kahl-DEH-rah<br><b>Syllables:</b> cal-DE-ra</p><p lang="es">La caldera todavía conservaba algo de vapor, pero el yate necesitaba tiempo para ganar velocidad.</p><p><i>There was still some steam in the boiler, but the yacht needed time to gain speed.</i></p><p class="muted">RAE–ASALE, DLE, caldera, sense 3.</p><p>Listen: <a href="#capitulo-03">Unit 3</a></p></details></article>
+<article class="word-card" data-chapters="2"><h3 lang="es">CÁNTICO</h3><p class="meaning">chant</p><details><summary>Definition, pronunciation &amp; example</summary><p lang="es">Sustantivo masculino; plural: cánticos. Canto de carácter religioso; en el relato, palabras repetidas durante un ritual ficticio.</p><p><b>IPA:</b> /ˈkantiko/<br><b>Guide:</b> KAHN-tee-koh<br><b>Syllables:</b> CÁN-ti-co</p><p lang="es">La policía había escuchado un cántico durante la operación en Luisiana.</p><p><i>The police had heard a chant during the operation in Louisiana.</i></p><p class="muted">RAE–ASALE, DLE, cántico, sense 1 (religious context; broader fictional use).</p><p>Listen: <a href="#capitulo-02">Unit 2</a></p></details></article>
+<article class="word-card" data-chapters="3"><h3 lang="es">CARGUERO</h3><p class="meaning">cargo ship</p><details><summary>Definition, pronunciation &amp; example</summary><p lang="es">Sustantivo masculino; plural: cargueros; también adjetivo. Barco destinado a transportar mercancías.</p><p><b>IPA:</b> /kaɾˈɡeɾo/<br><b>Guide:</b> kahr-GEH-roh<br><b>Syllables:</b> car-GUE-ro</p><p lang="es">Un carguero llamado Vigilant había encontrado un yate, el Alert, aparentemente abandonado.</p><p><i>A cargo ship called the Vigilant had found a yacht, the Alert, apparently abandoned.</i></p><p class="muted">RAE–ASALE, DLE, carguero, ra, sense 2.</p><p>Listen: <a href="#capitulo-03">Unit 3</a></p></details></article>
+<article class="word-card" data-chapters="1,3"><h3 lang="es">COINCIDENCIA</h3><p class="meaning">coincidence</p><details><summary>Definition, pronunciation &amp; example</summary><p lang="es">Sustantivo femenino; plural: coincidencias. Encuentro de hechos o fechas que parecen relacionados sin que se haya demostrado una causa común.</p><p><b>IPA:</b> /kojnθiˈdenθja/<br><b>Guide:</b> koyn-thee-DEHN-thyah<br><b>Syllables:</b> coin-ci-DEN-cia</p><p lang="es">Por primera vez ya no pude aceptar aquellas conexiones como simples coincidencias.</p><p><i>For the first time I could no longer accept those connections as simple coincidences.</i></p><p class="muted">RAE–ASALE, DLE, coincidencia, sense 1.</p><p>Listen: <a href="#capitulo-01">Unit 1</a> · <a href="#capitulo-03">Unit 3</a></p></details></article>
+<article class="word-card" data-chapters="1,2,3"><h3 lang="es">CULTO</h3><p class="meaning">cult</p><details><summary>Definition, pronunciation &amp; example</summary><p lang="es">Sustantivo masculino; plural: cultos. Práctica religiosa de veneración; por extensión contextual, el grupo ficticio que adora a Cthulhu.</p><p><b>IPA:</b> /ˈkulto/<br><b>Guide:</b> KOOL-toh<br><b>Syllables:</b> CUL-to</p><p lang="es">El más importante para aquel culto era Cthulhu.</p><p><i>The most important one for that cult was Cthulhu.</i></p><p class="muted">RAE–ASALE, DLE, culto, ta, senses 7–8 (group meaning is contextual).</p><p>Listen: <a href="#capitulo-01">Unit 1</a> · <a href="#capitulo-02">Unit 2</a> · <a href="#capitulo-03">Unit 3</a></p></details></article>
+<article class="word-card" data-chapters="1"><h3 lang="es">DELIRIO</h3><p class="meaning">delirium</p><details><summary>Definition, pronunciation &amp; example</summary><p lang="es">Sustantivo masculino; plural: delirios. Estado de confusión mental que afecta a Wilcox durante su enfermedad.</p><p><b>IPA:</b> /deˈliɾjo/<br><b>Guide:</b> deh-LEE-ryoh<br><b>Syllables:</b> de-LI-rio</p><p lang="es">El joven tenía fiebre y sufría un fuerte delirio.</p><p><i>The young man had a fever and was suffering from severe delirium.</i></p><p class="muted">RAE–ASALE, DLE, delirio, senses 1 and 3 (contextual, not a diagnosis).</p><p>Listen: <a href="#capitulo-01">Unit 1</a></p></details></article>
+<article class="word-card" data-chapters="2"><h3 lang="es">DETENIDO</h3><p class="meaning">prisoner; detained person</p><details><summary>Definition, pronunciation &amp; example</summary><p lang="es">Sustantivo masculino en este uso; femenino: detenida; plural: detenidos, detenidas. Persona a la que la policía ha privado temporalmente de libertad.</p><p><b>IPA:</b> /deteˈnido/<br><b>Guide:</b> deh-teh-NEE-doh<br><b>Syllables:</b> de-te-NI-do</p><p lang="es">Uno de los detenidos sabía más que los demás.</p><p><i>One of the prisoners knew more than the others.</i></p><p class="muted">RAE–ASALE, DLE, detenido, da, sense 4.</p><p>Listen: <a href="#capitulo-02">Unit 2</a></p></details></article>
+<article class="word-card" data-chapters="1,2"><h3 lang="es">ESCAMA</h3><p class="meaning">scale (plural: scales)</p><details><summary>Definition, pronunciation &amp; example</summary><p lang="es">Sustantivo femenino; singular: escama; plural: escamas. Pequeña placa que cubre la piel de algunos animales; aparece en la descripción de la criatura.</p><p><b>IPA:</b> /esˈkama/<br><b>Guide:</b> ehs-KAH-mah<br><b>Syllables:</b> es-CA-ma</p><p lang="es">Su cuerpo parecía cubierto de escamas y tenía unas alas pequeñas.</p><p><i>Its body seemed to be covered in scales and it had small wings.</i></p><p class="muted">RAE–ASALE, DLE, escama, sense 1.</p><p>Listen: <a href="#capitulo-01">Unit 1</a> · <a href="#capitulo-02">Unit 2</a></p></details></article>
+<article class="word-card" data-chapters="1"><h3 lang="es">ESCEPTICISMO</h3><p class="meaning">skepticism</p><details><summary>Definition, pronunciation &amp; example</summary><p lang="es">Sustantivo masculino. Actitud de quien duda de una explicación y no la acepta sin pruebas suficientes.</p><p><b>IPA:</b> /esθeptiˈθismo/<br><b>Guide:</b> ehs-thehp-tee-THEES-moh<br><b>Syllables:</b> es-cep-ti-CIS-mo</p><p lang="es">Yo leí todas aquellas notas, pero mi escepticismo era fuerte.</p><p><i>I read all those notes, but my skepticism was strong.</i></p><p class="muted">RAE–ASALE, DLE, escepticismo, sense 1.</p><p>Listen: <a href="#capitulo-01">Unit 1</a></p></details></article>
+<article class="word-card" data-chapters="2"><h3 lang="es">GARRA</h3><p class="meaning">claw (plural: claws)</p><details><summary>Definition, pronunciation &amp; example</summary><p lang="es">Sustantivo femenino; singular: garra; plural: garras. Extremidad de un animal provista de uñas fuertes y curvas; es un rasgo de la figura descrita.</p><p><b>IPA:</b> /ˈɡara/<br><b>Guide:</b> GAH-rrah<br><b>Syllables:</b> GA-rra</p><p lang="es">Representaba una criatura parecida a la figura del bajorrelieve de Wilcox: cabeza con tentáculos, cuerpo con escamas, grandes garras y alas estrechas.</p><p><i>It represented a creature similar to the figure on Wilcox's bas-relief: a head with tentacles, a body with scales, great claws and narrow wings.</i></p><p class="muted">RAE–ASALE, DLE, garra, sense 1.</p><p>Listen: <a href="#capitulo-02">Unit 2</a></p></details></article>
+<article class="word-card" data-chapters="3"><h3 lang="es">GOLETA</h3><p class="meaning">schooner</p><details><summary>Definition, pronunciation &amp; example</summary><p lang="es">Sustantivo femenino; plural: goletas. Embarcación de vela con dos o tres mástiles; el Emma es una de ellas.</p><p><b>IPA:</b> /ɡoˈleta/<br><b>Guide:</b> goh-LEH-tah<br><b>Syllables:</b> go-LE-ta</p><p lang="es">Johansen había sido segundo oficial de la goleta Emma, que había salido de Auckland rumbo a Callao el 20 de febrero.</p><p><i>Johansen had been second mate of the schooner Emma, which had left Auckland for Callao on February 20.</i></p><p class="muted">RAE–ASALE, DLE, goleta, sense 1.</p><p>Listen: <a href="#capitulo-03">Unit 3</a></p></details></article>
+<article class="word-card" data-chapters="1"><h3 lang="es">HEREDERO</h3><p class="meaning">heir</p><details><summary>Definition, pronunciation &amp; example</summary><p lang="es">Sustantivo masculino en este uso; femenino: heredera; plural: herederos, herederas. Persona que recibe una herencia; Thurston recibe los documentos de Angell.</p><p><b>IPA:</b> /eɾeˈdeɾo/<br><b>Guide:</b> eh-reh-DEH-roh<br><b>Syllables:</b> he-re-DE-ro</p><p lang="es">Como yo era su heredero, tuve que revisar sus papeles.</p><p><i>Because I was his heir, I had to examine his papers.</i></p><p class="muted">RAE–ASALE, DLE, heredero, ra, sense 1.</p><p>Listen: <a href="#capitulo-01">Unit 1</a></p></details></article>
+<article class="word-card" data-chapters="2"><h3 lang="es">HOGUERA</h3><p class="meaning">bonfire</p><details><summary>Definition, pronunciation &amp; example</summary><p lang="es">Sustantivo femenino; plural: hogueras. Fuego grande encendido al aire libre, alrededor del cual se reúnen los participantes del ritual ficticio.</p><p><b>IPA:</b> /oˈɡeɾa/<br><b>Guide:</b> oh-GEH-rah<br><b>Syllables:</b> ho-GUE-ra</p><p lang="es">Había una gran hoguera y, en el centro, un enorme bloque de piedra.</p><p><i>There was a great bonfire and, in the center, an enormous block of stone.</i></p><p class="muted">RAE–ASALE, DLE, hoguera, sense 1.</p><p>Listen: <a href="#capitulo-02">Unit 2</a></p></details></article>
+<article class="word-card" data-chapters="3"><h3 lang="es">HUECO</h3><p class="meaning">gap; opening</p><details><summary>Definition, pronunciation &amp; example</summary><p lang="es">Sustantivo masculino; plural: huecos. Espacio sin materia entre las piedras de la ciudad, donde desaparece Parker.</p><p><b>IPA:</b> /ˈweko/<br><b>Guide:</b> WEH-koh<br><b>Syllables:</b> HUE-co</p><p lang="es">Johansen juraba que aquel hueco no debía estar allí.</p><p><i>Johansen swore that the gap should not have been there.</i></p><p class="muted">RAE–ASALE, DLE, hueco, ca, sense 8.</p><p>Listen: <a href="#capitulo-03">Unit 3</a></p></details></article>
+<article class="word-card" data-chapters="2,3"><h3 lang="es">HUNDIRSE</h3><p class="meaning">to sink</p><details><summary>Definition, pronunciation &amp; example</summary><p lang="es">Verbo pronominal; formas: se hundió, se había hundido, hundiéndose. Descender hasta quedar debajo del agua, como un barco o la ciudad imaginaria.</p><p><b>IPA:</b> /unˈdiɾse/<br><b>Guide:</b> oon-DEER-seh<br><b>Syllables:</b> hun-DIR-se</p><p lang="es">El Emma empezó a hundirse.</p><p><i>The Emma began to sink.</i></p><p class="muted">RAE–ASALE, DLE, hundir, senses 1 and 9 (pronominal use).</p><p>Listen: <a href="#capitulo-02">Unit 2</a> · <a href="#capitulo-03">Unit 3</a></p></details></article>
+<article class="word-card" data-chapters="2,3"><h3 lang="es">ÍDOLO</h3><p class="meaning">idol</p><details><summary>Definition, pronunciation &amp; example</summary><p lang="es">Sustantivo masculino; plural: ídolos. Figura que representa al ser venerado por los miembros del culto ficticio.</p><p><b>IPA:</b> /ˈidolo/<br><b>Guide:</b> EE-doh-loh<br><b>Syllables:</b> Í-do-lo</p><p lang="es">Era un pequeño ídolo de piedra verde y oscura.</p><p><i>It was a small idol of dark green stone.</i></p><p class="muted">RAE–ASALE, DLE, ídolo, sense 1.</p><p>Listen: <a href="#capitulo-02">Unit 2</a> · <a href="#capitulo-03">Unit 3</a></p></details></article>
+<article class="word-card" data-chapters="1,2,3"><h3 lang="es">INQUIETANTE</h3><p class="meaning">disturbing; unsettling</p><details><summary>Definition, pronunciation &amp; example</summary><p lang="es">Adjetivo de una terminación; plural: inquietantes. Que provoca preocupación o miedo, como las coincidencias que descubren los personajes.</p><p><b>IPA:</b> /inkjeˈtante/<br><b>Guide:</b> een-kyeh-TAHN-teh<br><b>Syllables:</b> in-quie-TAN-te</p><p lang="es">Pero el profesor Angell había descubierto algo que hacía que la historia fuera todavía más inquietante.</p><p><i>But Professor Angell had discovered something that made the story even more disturbing.</i></p><p class="muted">RAE–ASALE, DLE, inquietante, sense 1.</p><p>Listen: <a href="#capitulo-01">Unit 1</a> · <a href="#capitulo-02">Unit 2</a> · <a href="#capitulo-03">Unit 3</a></p></details></article>
+<article class="word-card" data-chapters="1,2"><h3 lang="es">INSCRIPCIÓN</h3><p class="meaning">inscription</p><details><summary>Definition, pronunciation &amp; example</summary><p lang="es">Sustantivo femenino; plural: inscripciones. Texto o conjunto de signos grabados sobre un material, como los que aparecen en la pieza de arcilla.</p><p><b>IPA:</b> /inskɾipˈθjon/<br><b>Guide:</b> eens-kreep-THYOHN<br><b>Syllables:</b> ins-crip-CIÓN</p><p lang="es">En la parte inferior había unos signos que parecían una inscripción, pero no supe a qué alfabeto pertenecían.</p><p><i>At the bottom were signs that looked like an inscription, but I could not tell which alphabet they belonged to.</i></p><p class="muted">RAE–ASALE, DLE, inscripción, sense 2.</p><p>Listen: <a href="#capitulo-01">Unit 1</a> · <a href="#capitulo-02">Unit 2</a></p></details></article>
+<article class="word-card" data-chapters="2,3"><h3 lang="es">INVESTIGACIÓN</h3><p class="meaning">investigation</p><details><summary>Definition, pronunciation &amp; example</summary><p lang="es">Sustantivo femenino; plural: investigaciones. Búsqueda ordenada de información para comprender unos hechos; Thurston examina documentos y testimonios.</p><p><b>IPA:</b> /inbestiɡaˈθjon/<br><b>Guide:</b> eem-behs-tee-gah-THYOHN<br><b>Syllables:</b> in-ves-ti-ga-CIÓN</p><p lang="es">Durante un tiempo intenté abandonar la investigación.</p><p><i>For a time I tried to abandon the investigation.</i></p><p class="muted">RAE–ASALE, DLE, investigación, sense 1.</p><p>Listen: <a href="#capitulo-02">Unit 2</a> · <a href="#capitulo-03">Unit 3</a></p></details></article>
+<article class="word-card" data-chapters="3"><h3 lang="es">ISLA</h3><p class="meaning">island</p><details><summary>Definition, pronunciation &amp; example</summary><p lang="es">Sustantivo femenino; plural: islas. Tierra que tiene agua a su alrededor; los marineros creen al principio que han encontrado una.</p><p><b>IPA:</b> /ˈisla/<br><b>Guide:</b> EES-lah<br><b>Syllables:</b> IS-la</p><p lang="es">Una isla.</p><p><i>An island.</i></p><p class="muted">RAE–ASALE, DLE, isla, sense 1.</p><p>Listen: <a href="#capitulo-03">Unit 3</a></p></details></article>
+<article class="word-card" data-chapters="3"><h3 lang="es">MANUSCRITO</h3><p class="meaning">manuscript</p><details><summary>Definition, pronunciation &amp; example</summary><p lang="es">Sustantivo masculino; plural: manuscritos; también adjetivo manuscrito, manuscrita. Documento escrito a mano; en la historia, contiene el testimonio de Johansen.</p><p><b>IPA:</b> /manusˈkɾito/<br><b>Guide:</b> mah-noos-KREE-toh<br><b>Syllables:</b> ma-nus-CRI-to</p><p lang="es">Pero conservaba un manuscrito escrito en inglés.</p><p><i>But she had kept a manuscript written in English.</i></p><p class="muted">RAE–ASALE, DLE, manuscrito, ta, sense 2.</p><p>Listen: <a href="#capitulo-03">Unit 3</a></p></details></article>
+<article class="word-card" data-chapters="3"><h3 lang="es">MONOLITO</h3><p class="meaning">monolith</p><details><summary>Definition, pronunciation &amp; example</summary><p lang="es">Sustantivo masculino; plural: monolitos. Construcción o monumento formado por una sola gran pieza de piedra.</p><p><b>IPA:</b> /monoˈlito/<br><b>Guide:</b> moh-noh-LEE-toh<br><b>Syllables:</b> mo-no-LI-to</p><p lang="es">Había grandes monolitos, paredes inclinadas y formas que parecían imposibles.</p><p><i>There were great monoliths, leaning walls and forms that seemed impossible.</i></p><p class="muted">RAE–ASALE, DLE, monolito, sense 1.</p><p>Listen: <a href="#capitulo-03">Unit 3</a></p></details></article>
+<article class="word-card" data-chapters="1"><h3 lang="es">PÁNICO</h3><p class="meaning">panic</p><details><summary>Definition, pronunciation &amp; example</summary><p lang="es">Sustantivo masculino en este uso; también adjetivo pánico, pánica. Miedo muy intenso que puede extenderse entre varias personas.</p><p><b>IPA:</b> /ˈpaniko/<br><b>Guide:</b> PAH-nee-koh<br><b>Syllables:</b> PÁ-ni-co</p><p lang="es">Había casos de pánico, violencia, comportamientos inexplicables y personas que afirmaban haber tenido visiones.</p><p><i>There were cases of panic, violence, inexplicable behavior and people who claimed to have had visions.</i></p><p class="muted">RAE–ASALE, DLE, pánico, ca, sense 2 (noun use).</p><p>Listen: <a href="#capitulo-01">Unit 1</a></p></details></article>
+<article class="word-card" data-chapters="2"><h3 lang="es">PANTANO</h3><p class="meaning">swamp; marsh</p><details><summary>Definition, pronunciation &amp; example</summary><p lang="es">Sustantivo masculino; plural: pantanos. Terreno húmedo y bajo donde se acumula agua entre el barro y la vegetación, como en la zona de Luisiana del relato.</p><p><b>IPA:</b> /panˈtano/<br><b>Guide:</b> pahn-TAH-noh<br><b>Syllables:</b> pan-TA-no</p><p lang="es">Legrasse explicó que la policía había encontrado el ídolo meses antes, durante una operación en los pantanos al sur de Nueva Orleans.</p><p><i>Legrasse explained that the police had found the idol months earlier during an operation in the swamps south of New Orleans.</i></p><p class="muted">RAE–ASALE, DLE, pantano, sense 1.</p><p>Listen: <a href="#capitulo-02">Unit 2</a></p></details></article>
+<article class="word-card" data-chapters="1,2"><h3 lang="es">PESADILLA</h3><p class="meaning">nightmare</p><details><summary>Definition, pronunciation &amp; example</summary><p lang="es">Sustantivo femenino; plural: pesadillas. Sueño angustioso que provoca miedo, como los que tiene Wilcox.</p><p><b>IPA:</b> /pesaˈdiʝa/<br><b>Guide:</b> peh-sah-DEE-yah<br><b>Syllables:</b> pe-sa-DI-lla</p><p lang="es">Tampoco volvió a tener aquellas pesadillas.</p><p><i>He also never had those nightmares again.</i></p><p class="muted">RAE–ASALE, DLE, pesadilla, sense 1.</p><p>Listen: <a href="#capitulo-01">Unit 1</a> · <a href="#capitulo-02">Unit 2</a></p></details></article>
+<article class="word-card" data-chapters="3"><h3 lang="es">PORTAL</h3><p class="meaning">portal; gateway</p><details><summary>Definition, pronunciation &amp; example</summary><p lang="es">Sustantivo masculino; plural: portales. Entrada monumental de piedra en la ciudad imaginaria, con una puerta que puede abrirse.</p><p><b>IPA:</b> /poɾˈtal/<br><b>Guide:</b> pohr-TAHL<br><b>Syllables:</b> por-TAL</p><p lang="es">Después, lentamente, el gigantesco portal empezó a moverse hacia dentro.</p><p><i>Then, slowly, the gigantic portal began to move inward.</i></p><p class="muted">RAE–ASALE, DLE, portal, senses 4–5 (contextual architectural use).</p><p>Listen: <a href="#capitulo-03">Unit 3</a></p></details></article>
+<article class="word-card" data-chapters="1"><h3 lang="es">PRESENCIA</h3><p class="meaning">presence</p><details><summary>Definition, pronunciation &amp; example</summary><p lang="es">Sustantivo femenino; plural: presencias. Sensación de que alguien o algo está cerca; en los sueños de Wilcox no se identifica con claridad.</p><p><b>IPA:</b> /pɾeˈsenθja/<br><b>Guide:</b> preh-SEHN-thyah<br><b>Syllables:</b> pre-SEN-cia</p><p lang="es">Desde algún lugar bajo la ciudad llegaba una presencia, casi como una voz.</p><p><i>From somewhere beneath the city came a presence, almost like a voice.</i></p><p class="muted">RAE–ASALE, DLE, presencia, senses 1–2 (contextual perceived presence).</p><p>Listen: <a href="#capitulo-01">Unit 1</a></p></details></article>
+<article class="word-card" data-chapters="2"><h3 lang="es">PRISIONERO</h3><p class="meaning">prisoner</p><details><summary>Definition, pronunciation &amp; example</summary><p lang="es">Sustantivo masculino; femenino: prisionera; plural: prisioneros, prisioneras. Persona privada de libertad; aquí, una de las personas retenidas por la policía.</p><p><b>IPA:</b> /pɾisjoˈneɾo/<br><b>Guide:</b> pree-syoh-NEH-roh<br><b>Syllables:</b> pri-sio-NE-ro</p><p lang="es">Durante los interrogatorios, la mayoría de los prisioneros repetía ideas parecidas.</p><p><i>During the interrogations, most of the prisoners repeated similar ideas.</i></p><p class="muted">RAE–ASALE, DLE, prisionero, ra, sense 2 (contextual police custody).</p><p>Listen: <a href="#capitulo-02">Unit 2</a></p></details></article>
+<article class="word-card" data-chapters="1,3"><h3 lang="es">RECORTE</h3><p class="meaning">clipping</p><details><summary>Definition, pronunciation &amp; example</summary><p lang="es">Sustantivo masculino; plural: recortes. Fragmento de periódico separado y conservado por su información.</p><p><b>IPA:</b> /reˈkoɾte/<br><b>Guide:</b> rreh-KOHR-teh<br><b>Syllables:</b> re-COR-te</p><p lang="es">Los recortes de periódico mostraban también sucesos extraños en diferentes lugares del mundo.</p><p><i>The newspaper clippings also showed strange events in different parts of the world.</i></p><p class="muted">RAE–ASALE, DLE, recorte, sense 1 (contextual newspaper use).</p><p>Listen: <a href="#capitulo-01">Unit 1</a> · <a href="#capitulo-03">Unit 3</a></p></details></article>
+<article class="word-card" data-chapters="3"><h3 lang="es">RECUPERARSE</h3><p class="meaning">to recover</p><details><summary>Definition, pronunciation &amp; example</summary><p lang="es">Verbo pronominal; formas: se recupera, se recuperó, recuperándose. Volver a encontrarse bien después de una enfermedad o una experiencia difícil.</p><p><b>IPA:</b> /rekupeˈɾaɾse/<br><b>Guide:</b> rreh-koo-peh-RAHR-seh<br><b>Syllables:</b> re-cu-pe-RAR-se</p><p lang="es">Empezó a reír sin control y nunca volvió a recuperarse.</p><p><i>He began to laugh uncontrollably and never recovered.</i></p><p class="muted">RAE–ASALE, DLE, recuperar, sense 6 (pronominal use).</p><p>Listen: <a href="#capitulo-03">Unit 3</a></p></details></article>
+<article class="word-card" data-chapters="2"><h3 lang="es">REMOTO</h3><p class="meaning">remote</p><details><summary>Definition, pronunciation &amp; example</summary><p lang="es">Adjetivo; femenino: remota; plural: remotos, remotas. Muy distante en el espacio o en el tiempo; aquí se refiere a un pasado muy antiguo.</p><p><b>IPA:</b> /reˈmoto/<br><b>Guide:</b> rreh-MOH-toh<br><b>Syllables:</b> re-MO-to</p><p lang="es">Según Castro, en tiempos muy remotos habían llegado a la Tierra unos seres procedentes de las estrellas.</p><p><i>According to Castro, in very remote times beings from the stars had come to Earth.</i></p><p class="muted">RAE–ASALE, DLE, remoto, ta, sense 1.</p><p>Listen: <a href="#capitulo-02">Unit 2</a></p></details></article>
+<article class="word-card" data-chapters="2"><h3 lang="es">RITUAL</h3><p class="meaning">ritual</p><details><summary>Definition, pronunciation &amp; example</summary><p lang="es">Sustantivo masculino; plural: rituales; también adjetivo. Serie de actos simbólicos de carácter religioso, como los que realiza el grupo ficticio del relato.</p><p><b>IPA:</b> /riˈtwal/<br><b>Guide:</b> rree-TWAHL<br><b>Syllables:</b> ri-TUAL</p><p lang="es">Alrededor del fuego, casi cien personas celebraban un ritual: bailaban, gritaban y repetían el mismo cántico.</p><p><i>Around the fire, almost a hundred people were performing a ritual: they danced, shouted and repeated the same chant.</i></p><p class="muted">RAE–ASALE, DLE, ritual, sense 2.</p><p>Listen: <a href="#capitulo-02">Unit 2</a></p></details></article>
+<article class="word-card" data-chapters="3"><h3 lang="es">SUMERGIDO</h3><p class="meaning">submerged</p><details><summary>Definition, pronunciation &amp; example</summary><p lang="es">Participio de sumergir, usado como adjetivo; femenino: sumergida; plural: sumergidos, sumergidas. Que permanece debajo de la superficie del agua, como la ciudad imaginaria antes de aparecer.</p><p><b>IPA:</b> /sumeɾˈxido/<br><b>Guide:</b> soo-mehr-KHEE-doh<br><b>Syllables:</b> su-mer-GI-do</p><p lang="es">Una ciudad que había estado sumergida bajo el mar.</p><p><i>A city that had been submerged beneath the sea.</i></p><p class="muted">RAE–ASALE, DLE, sumergir, sense 1 (participial use).</p><p>Listen: <a href="#capitulo-03">Unit 3</a></p></details></article>
+<article class="word-card" data-chapters="2"><h3 lang="es">TAMBOR</h3><p class="meaning">drum (plural: drums)</p><details><summary>Definition, pronunciation &amp; example</summary><p lang="es">Sustantivo masculino; singular: tambor; plural: tambores. Instrumento de percusión que produce sonido al golpearlo; la policía oye el ritmo de los tambores desde lejos.</p><p><b>IPA:</b> /tamˈboɾ/<br><b>Guide:</b> tahm-BOHR<br><b>Syllables:</b> tam-BOR</p><p lang="es">Cuanto más avanzaban, más fuerte se hacía el sonido de los tambores.</p><p><i>The farther they went, the louder the drums became.</i></p><p class="muted">RAE–ASALE, DLE, tambor, sense 1.</p><p>Listen: <a href="#capitulo-02">Unit 2</a></p></details></article>
+<article class="word-card" data-chapters="1"><h3 lang="es">TEMBLOR</h3><p class="meaning">tremor</p><details><summary>Definition, pronunciation &amp; example</summary><p lang="es">Sustantivo masculino; plural: temblores. Movimiento de la tierra de poca intensidad, como el que Wilcox siente antes del sueño.</p><p><b>IPA:</b> /temˈbloɾ/<br><b>Guide:</b> tehm-BLOHR<br><b>Syllables:</b> tem-BLOR</p><p lang="es">La noche anterior había sentido un pequeño temblor de tierra.</p><p><i>The previous night he had felt a small earth tremor.</i></p><p class="muted">RAE–ASALE, DLE, temblor, sense 2; temblor de tierra, sense 1.</p><p>Listen: <a href="#capitulo-01">Unit 1</a></p></details></article>
+<article class="word-card" data-chapters="1,2,3"><h3 lang="es">TENTÁCULO</h3><p class="meaning">tentacle (plural: tentacles)</p><details><summary>Definition, pronunciation &amp; example</summary><p lang="es">Sustantivo masculino; singular: tentáculo; plural: tentáculos. Prolongación blanda y móvil del cuerpo de algunos animales; en el relato, los tentáculos rodean la cara de la criatura imaginaria.</p><p><b>IPA:</b> /tenˈtakulo/<br><b>Guide:</b> tehn-TAH-koo-loh<br><b>Syllables:</b> ten-TÁ-cu-lo</p><p lang="es">Tenía una cabeza grande con tentáculos alrededor de la cara.</p><p><i>It had a large head with tentacles around its face.</i></p><p class="muted">RAE–ASALE, DLE, tentáculo, sense 1 (fictional application).</p><p>Listen: <a href="#capitulo-01">Unit 1</a> · <a href="#capitulo-02">Unit 2</a> · <a href="#capitulo-03">Unit 3</a></p></details></article>
+<article class="word-card" data-chapters="2,3"><h3 lang="es">TESTIMONIO</h3><p class="meaning">testimony</p><details><summary>Definition, pronunciation &amp; example</summary><p lang="es">Sustantivo masculino; plural: testimonios. Declaración de una persona sobre lo que afirma conocer o haber vivido; no implica que lo dicho esté comprobado.</p><p><b>IPA:</b> /testiˈmonjo/<br><b>Guide:</b> tehs-tee-MOH-nyoh (n followed by the y glide, not ñ).<br><b>Syllables:</b> tes-ti-MO-nio</p><p lang="es">Su testimonio parecía una mezcla imposible de mito, religión y pesadilla.</p><p><i>His testimony sounded like an impossible mixture of myth, religion and nightmare.</i></p><p class="muted">RAE–ASALE, DLE, testimonio, sense 1.</p><p>Listen: <a href="#capitulo-02">Unit 2</a> · <a href="#capitulo-03">Unit 3</a></p></details></article>
+<article class="word-card" data-chapters="3"><h3 lang="es">TORMENTA</h3><p class="meaning">storm</p><details><summary>Definition, pronunciation &amp; example</summary><p lang="es">Sustantivo femenino; plural: tormentas. Fenómeno meteorológico intenso con viento fuerte y otras alteraciones del tiempo; desvía el rumbo del barco.</p><p><b>IPA:</b> /toɾˈmenta/<br><b>Guide:</b> tohr-MEHN-tah<br><b>Syllables:</b> tor-MEN-ta</p><p lang="es">Según su declaración, una gran tormenta había empujado al Emma lejos de su ruta normal.</p><p><i>According to his statement, a great storm had pushed the Emma far from its normal route.</i></p><p class="muted">RAE–ASALE, DLE, tormenta, sense 1.</p><p>Listen: <a href="#capitulo-03">Unit 3</a></p></details></article>
+<article class="word-card" data-chapters="3"><h3 lang="es">TRIPULACIÓN</h3><p class="meaning">crew</p><details><summary>Definition, pronunciation &amp; example</summary><p lang="es">Sustantivo femenino; plural: tripulaciones. Grupo de personas que trabajan a bordo y se ocupan del funcionamiento de un barco.</p><p><b>IPA:</b> /tɾipulaˈθjon/<br><b>Guide:</b> tree-poo-lah-THYOHN<br><b>Syllables:</b> tri-pu-la-CIÓN</p><p lang="es">La extraña tripulación del yate les ordenó volver atrás.</p><p><i>The strange crew of the yacht ordered them to turn back.</i></p><p class="muted">RAE–ASALE, DLE, tripulación, sense 1.</p><p>Listen: <a href="#capitulo-03">Unit 3</a></p></details></article>
+<article class="word-card" data-chapters="3"><h3 lang="es">VAPOR</h3><p class="meaning">steam</p><details><summary>Definition, pronunciation &amp; example</summary><p lang="es">Sustantivo masculino; plural: vapores. Agua convertida en gas por el calor; en el yate permite accionar su máquina.</p><p><b>IPA:</b> /baˈpoɾ/<br><b>Guide:</b> bah-POHR<br><b>Syllables:</b> va-POR</p><p lang="es">La caldera todavía conservaba algo de vapor, pero el yate necesitaba tiempo para ganar velocidad.</p><p><i>There was still some steam in the boiler, but the yacht needed time to gain speed.</i></p><p class="muted">RAE–ASALE, DLE, vapor, sense 1 (water vapor).</p><p>Listen: <a href="#capitulo-03">Unit 3</a></p></details></article>
+<article class="word-card" data-chapters="1"><h3 lang="es">VISIÓN</h3><p class="meaning">vision (plural: visions)</p><details><summary>Definition, pronunciation &amp; example</summary><p lang="es">Sustantivo femenino; singular: visión; plural: visiones. Experiencia en la que alguien cree percibir imágenes extrañas; el relato no confirma su naturaleza.</p><p><b>IPA:</b> /biˈsjon/<br><b>Guide:</b> bee-SYOHN<br><b>Syllables:</b> vi-SIÓN</p><p lang="es">Había casos de pánico, violencia, comportamientos inexplicables y personas que afirmaban haber tenido visiones.</p><p><i>There were cases of panic, violence, inexplicable behavior and people who claimed to have had visions.</i></p><p class="muted">RAE–ASALE, DLE, visión, senses 3 and 6 (contextual; no assertion of cause).</p><p>Listen: <a href="#capitulo-01">Unit 1</a></p></details></article>
+<article class="word-card" data-chapters="3"><h3 lang="es">VIUDA</h3><p class="meaning">widow</p><details><summary>Definition, pronunciation &amp; example</summary><p lang="es">Sustantivo femenino; masculino: viudo; plural: viudas, viudos. Mujer cuyo cónyuge ha fallecido y que no se ha casado de nuevo; aquí, la esposa de Johansen.</p><p><b>IPA:</b> /ˈbjuda/<br><b>Guide:</b> BYOO-dah<br><b>Syllables:</b> VIU-da</p><p lang="es">La viuda de Johansen sabía muy poco sobre la historia.</p><p><i>Johansen's widow knew very little about the story.</i></p><p class="muted">RAE–ASALE, DLE, viudo, da, sense 1 (noun use).</p><p>Listen: <a href="#capitulo-03">Unit 3</a></p></details></article>
+<article class="word-card" data-chapters="3"><h3 lang="es">YATE</h3><p class="meaning">yacht</p><details><summary>Definition, pronunciation &amp; example</summary><p lang="es">Sustantivo masculino; plural: yates. Barco concebido normalmente para viajes de recreo; en el relato se utiliza para otros fines.</p><p><b>IPA:</b> /ˈʝate/<br><b>Guide:</b> YAH-teh<br><b>Syllables:</b> YA-te</p><p lang="es">Un carguero llamado Vigilant había encontrado un yate, el Alert, aparentemente abandonado.</p><p><i>A cargo ship called the Vigilant had found a yacht, the Alert, apparently abandoned.</i></p><p class="muted">RAE–ASALE, DLE, yate, sense 1.</p><p>Listen: <a href="#capitulo-03">Unit 3</a></p></details></article></div><p id="dict-empty" hidden>No matching entries.</p></section><section id="downloads" class="paper"><p class="top">03 · Reader support</p><h2>Free study downloads</h2><p>Story first. These optional tools support the reading experience without replacing it.</p><div class="grid"><div class="card"><h3>Vocabulary CSV</h3><p>51 contextual entries with pronunciation, English meanings and bilingual examples.</p><p><a href="downloads/cthulhu_b1_vocabulary.csv">Download CSV →</a></p></div><div class="card"><h3>Anki / Flashcards</h3><p>51 cards with English meanings, pronunciation and bilingual examples.</p><p><a href="downloads/cthulhu_b1_anki.tsv">Download TSV →</a></p></div><div class="card"><h3>Evidence Timeline</h3><p>Follow the evidence and dates in the three units.</p><p><a href="downloads/evidence_timeline.html">Open timeline →</a></p></div><div class="card"><h3>Character &amp; Document Map</h3><p>Connect the people and documents in the investigation.</p><p><a href="downloads/character_document_map.html">Open map →</a></p></div><div class="card"><h3>Printable Reading Companion</h3><p>38 multiple-choice activities with a separate explained answer key. Print to PDF.</p><p><a href="downloads/printable_reading_companion.html">Open / print →</a></p></div></div><p class="muted">Anki: import the TSV as a tab-separated file with Basic note type. Map Front, Back and Tags to the corresponding fields.</p></section><section class="paper"><p class="top">04 · Reading routine</p><h2>Read · Listen · Understand</h2><p>Read the Spanish story first. Listen at a comfortable pace if helpful. Use the contextual dictionary, timeline and printable exercises to check your understanding. The printed or digital book remains usable without these resources.</p></section><footer><p><i>The Call of Cthulhu</i> (1928) is by H. P. Lovecraft. This abridged B1 educational retelling and study materials are by José Revaliente. B1 is an editorial classification, not official certification.</p><p>Original source: <a href="https://www.gutenberg.org/ebooks/68283" target="_blank" rel="noopener">Project Gutenberg #68283</a></p><p>© 2026 José Revaliente — Companion study materials. <a href="https://linktr.ee/JoseRevaliente" target="_blank" rel="noopener">About the adapter</a></p></footer></main><script>
+(() => {
+  const tracks = Array.from(document.querySelectorAll('.track[id]'));
+  const players = tracks.map(track => track.querySelector('audio'));
+  const speed = document.getElementById('speed');
+  const resume = document.getElementById('resume-audio');
+  const finder = document.getElementById('chapter-finder');
+  const query = document.getElementById('chapter-query');
+  const results = document.getElementById('chapter-results');
+  const status = document.getElementById('chapter-status');
+  const progressKey = 'cthulhu-listening-progress';
+  const chapterProgressKey = 'cthulhu-chapter-progress';
+  const progressSummary = document.getElementById('chapter-progress-summary');
+  const progressBadges = new Map();
+  const chapterProgress = new Map();
+  const statusLabels = {pending: 'Pending', started: 'Started', finished: 'Finished'};
+  const normalize = text => text.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '');
+  const formatTime = seconds => Math.floor(seconds / 60) + ':' + String(Math.floor(seconds % 60)).padStart(2, '0');
+  let activePlayer;
+  let saved;
+  let lastWrite = 0;
+
+  try { saved = JSON.parse(localStorage.getItem(progressKey)); } catch {}
+  const byId = id => tracks.find(track => track.id === id);
+
+  try {
+    const stored = JSON.parse(localStorage.getItem(chapterProgressKey));
+    for (const track of tracks) {
+      const state = stored?.[track.id];
+      if (state === 'started' || state === 'finished') chapterProgress.set(track.id, state);
+    }
+  } catch {}
+  if (byId(saved?.id) && saved.time > 0 && !chapterProgress.has(saved.id)) {
+    chapterProgress.set(saved.id, 'started');
+  }
+
+  function updateProgressBadge(id) {
+    const state = chapterProgress.get(id) || 'pending';
+    const badge = progressBadges.get(id);
+    badge.dataset.state = state;
+    badge.textContent = statusLabels[state];
+  }
+
+  function updateProgressSummary() {
+    const finished = Array.from(chapterProgress.values()).filter(state => state === 'finished').length;
+    const started = chapterProgress.size - finished;
+    const pending = tracks.length - chapterProgress.size;
+    progressSummary.textContent = finished + ' finished · ' + started + ' started · ' + pending + ' pending';
+  }
+
+  function markChapter(id, state) {
+    const previous = chapterProgress.get(id);
+    if (previous === state || previous === 'finished') return;
+    chapterProgress.set(id, state);
+    try { localStorage.setItem(chapterProgressKey, JSON.stringify(Object.fromEntries(chapterProgress))); } catch {}
+    updateProgressBadge(id);
+    updateProgressSummary();
+  }
+
+  function updateResume() {
+    const track = byId(saved?.id);
+    resume.hidden = !track || !Number.isFinite(saved?.time) || saved.time < 1;
+    if (!resume.hidden) resume.textContent = 'Continue listening · ' + track.querySelector('b').textContent + ' · ' + formatTime(saved.time);
+  }
+
+  function saveProgress(track, audio) {
+    if (audio !== activePlayer || !Number.isFinite(audio.currentTime)) return;
+    saved = audio.ended ? null : {id: track.id, time: audio.currentTime};
+    try {
+      if (saved) localStorage.setItem(progressKey, JSON.stringify(saved));
+      else localStorage.removeItem(progressKey);
+    } catch {}
+    lastWrite = Date.now();
+    updateResume();
+  }
+
+  function showTrack(track, updateHash = false) {
+    track.closest('details').open = true;
+    if (updateHash && location.hash !== '#' + track.id) history.pushState(null, '', '#' + track.id);
+    requestAnimationFrame(() => {
+      track.scrollIntoView({block: 'start', behavior: 'instant'});
+      track.focus({preventScroll: true});
+    });
+  }
+
+  function revealHash() {
+    const track = byId(location.hash.slice(1));
+    if (track) showTrack(track);
+  }
+
+  window.addEventListener('hashchange', revealHash);
+  revealHash();
+  updateResume();
+  resume.addEventListener('click', () => {
+    const track = byId(saved?.id);
+    if (!track) return;
+    const audio = track.querySelector('audio');
+    audio.currentTime = saved.time;
+    showTrack(track, true);
+    audio.play().catch(() => {});
+  });
+
+  const chapters = tracks.map(track => ({
+    track,
+    label: track.querySelector('b').textContent,
+    number: Number(track.id.slice(-2))
+  }));
+  function matchingChapters() {
+    const term = normalize(query.value.trim());
+    if (!term) return [];
+    return chapters.filter(chapter => /^\d+$/.test(term)
+      ? chapter.number === Number(term)
+      : normalize(chapter.label).includes(term));
+  }
+  query.addEventListener('input', () => {
+    const matches = matchingChapters();
+    results.replaceChildren(...matches.map(chapter => {
+      const item = document.createElement('li');
+      const link = document.createElement('a');
+      link.href = '#' + chapter.track.id;
+      link.textContent = chapter.label;
+      link.addEventListener('click', event => {
+        if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        showTrack(chapter.track, true);
+      });
+      item.append(link);
+      return item;
+    }));
+    results.hidden = matches.length === 0;
+    status.textContent = query.value.trim() ? (matches.length ? matches.length + ' matching units' : 'No matching units.') : '';
+  });
+  finder.addEventListener('submit', event => {
+    event.preventDefault();
+    const [first] = matchingChapters();
+    if (first) showTrack(first.track, true);
+  });
+  finder.hidden = false;
+
+  speed.addEventListener('change', () => {
+    players.forEach(audio => { audio.playbackRate = Number(speed.value); });
+  });
+  window.addEventListener('pagehide', () => {
+    if (activePlayer) saveProgress(activePlayer.closest('.track'), activePlayer);
+  });
+
+  tracks.forEach((track, index) => {
+    const audio = players[index];
+    const badge = document.createElement('span');
+    badge.className = 'chapter-progress noprint';
+    track.querySelector('b').after(badge);
+    progressBadges.set(track.id, badge);
+    updateProgressBadge(track.id);
+    const controls = document.createElement('div');
+    controls.className = 'listen-tools noprint';
+    const back = document.createElement('button');
+    const loop = document.createElement('button');
+    for (const button of [back, loop]) {
+      button.type = 'button';
+      button.className = 'listen-control';
+      controls.append(button);
+    }
+    back.textContent = 'Back 10 seconds';
+    loop.textContent = 'Set loop start';
+    const feedback = document.createElement('span');
+    feedback.className = 'listen-status muted';
+    feedback.setAttribute('role', 'status');
+    controls.append(feedback);
+    audio.after(controls);
+
+    let start = null;
+    let end = null;
+    let timer;
+    function repeatIfNeeded() {
+      if (end !== null && audio.currentTime >= end) audio.currentTime = start;
+    }
+    back.addEventListener('click', () => {
+      if (audio.readyState) audio.currentTime = Math.max(start !== null && end !== null ? start : 0, audio.currentTime - 10);
+    });
+    loop.addEventListener('click', () => {
+      if (end !== null) {
+        start = end = null;
+        loop.textContent = 'Set loop start';
+        feedback.textContent = 'Loop cleared.';
+      } else if (!audio.readyState) {
+        feedback.textContent = 'Play the chapter to set a loop.';
+      } else if (start === null) {
+        start = audio.currentTime;
+        loop.textContent = 'Set loop end';
+        feedback.textContent = 'Start at ' + formatTime(start) + '.';
+      } else if (audio.currentTime >= start + 1) {
+        end = audio.currentTime;
+        loop.textContent = 'Clear loop';
+        feedback.textContent = 'Repeating ' + formatTime(start) + '–' + formatTime(end) + '.';
+        audio.currentTime = start;
+        if (audio.paused) audio.play().catch(() => {});
+      } else {
+        feedback.textContent = 'Choose an end at least one second after the start.';
+      }
+    });
+
+    audio.addEventListener('play', () => {
+      activePlayer = audio;
+      markChapter(track.id, 'started');
+      players.forEach(other => { if (other !== audio) other.pause(); });
+      clearInterval(timer);
+      timer = setInterval(repeatIfNeeded, 100);
+      saveProgress(track, audio);
+    });
+    audio.addEventListener('pause', () => {
+      clearInterval(timer);
+      saveProgress(track, audio);
+    });
+    audio.addEventListener('seeked', () => saveProgress(track, audio));
+    audio.addEventListener('ended', () => {
+      clearInterval(timer);
+      if (end !== null) {
+        audio.currentTime = start;
+        audio.play().catch(() => {});
+      } else {
+        markChapter(track.id, 'finished');
+        saveProgress(track, audio);
+      }
+    });
+    audio.addEventListener('timeupdate', () => {
+      if (!audio.paused && Date.now() - lastWrite >= 5000) saveProgress(track, audio);
+    });
+  });
+  updateProgressSummary();
+  progressSummary.hidden = false;
+})();
+</script><script>(function(){const q=document.getElementById('dict-search'),ch=document.getElementById('dict-chapter'),cards=Array.from(document.querySelectorAll('.word-card')),norm=s=>s.toLocaleLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');const index=cards.map(c=>({c,text:norm(c.textContent),chapters:c.dataset.chapters.split(',')}));function filter(){const term=norm(q.value.trim());let n=0;index.forEach(({c,text,chapters})=>{const match=(!term||text.includes(term))&&(!ch.value||chapters.includes(ch.value));c.hidden=!match;if(match)n++;});document.getElementById('dict-count').textContent=n+' / '+cards.length+' entries';document.getElementById('dict-empty').hidden=n!==0;}q.addEventListener('input',filter);ch.addEventListener('change',filter);document.getElementById('dict-clear').addEventListener('click',()=>{q.value='';ch.value='';filter();q.focus();});})();</script><script>
+(() => {
+  const root = document.documentElement;
+  const button = document.getElementById('theme-toggle');
+  function updateButton() {
+    button.textContent = root.dataset.theme === 'dark' ? 'Light mode' : 'Dark mode';
+  }
+  updateButton();
+  button.hidden = false;
+  button.addEventListener('click', () => {
+    const theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    root.dataset.theme = theme;
+    updateButton();
+    try { localStorage.setItem('cthulhu-theme', theme); } catch {}
+  });
+})();
+</script></body></html>
