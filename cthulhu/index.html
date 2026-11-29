@@ -6,15 +6,15 @@
 header{display:grid;grid-template-columns:220px 1fr;gap:30px;align-items:center}.cover{width:100%;box-shadow:0 8px 24px #0003}
 .eyebrow{letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;color:var(--red);font-weight:bold}h1{font-size:clamp(2rem,6vw,4.2rem);line-height:.96;margin:.35rem 0}
 .badge{display:inline-block;background:var(--gold);border:2px solid var(--red);padding:7px 12px;font-weight:bold;margin:8px 0}section{background:var(--paper);margin-top:24px;padding:24px;border-top:5px solid var(--red)}
-.track{padding:15px 0;border-bottom:1px solid #ddd}audio{width:100%;margin-top:8px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{border:1px solid #c8bda8;padding:16px;background:white}a{color:var(--red);font-weight:bold}
+.track{padding:15px 0;border-bottom:1px solid #ddd;scroll-margin-top:20px}.track:target{outline:2px solid var(--red);outline-offset:6px}audio{width:100%;margin-top:8px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{border:1px solid #c8bda8;padding:16px;background:white}a{color:var(--red);font-weight:bold}
 @media(max-width:700px){header{grid-template-columns:1fr}.cover{max-width:230px}.grid{grid-template-columns:1fr}}
 </style></head><body><div class="wrap"><header><img class="cover" src="assets/cover.png" alt="Book cover"><div><div class="eyebrow">Classics in Easy Spanish</div>
 <h1>The Call of Cthulhu<br><span style="color:var(--red)">in Easy Spanish</span></h1><div class="badge">B1 · SPANISH FROM SPAIN</div>
 <p>Spanish audio and study resources for the Easy Spanish pedagogical retelling.</p><p><b>H. P. Lovecraft</b><br>Adapted by José Revaliente</p></div></header>
-<section><h2>Working Spanish Audio</h2><p><strong>Editorial update — 27 October 2026:</strong> these recordings predate the repaired manuscript. Synchronisation and listening QA are pending. Use the revised book for exact wording; the recordings are not a verified match to the new text.</p>
-<div class="track"><b>Unit 1 — El horror en la arcilla</b><audio controls preload="metadata" src="audio/unit-1.mp3"></audio></div>
-<div class="track"><b>Unit 2 — El relato del inspector Legrasse</b><audio controls preload="metadata" src="audio/unit-2.mp3"></audio></div>
-<div class="track"><b>Unit 3 — La locura que llegó del mar</b><audio controls preload="metadata" src="audio/unit-3.mp3"></audio></div></section>
+<section id="audio"><h2>Working Spanish Audio</h2><p><strong>Editorial update — 27 October 2026:</strong> these recordings predate the repaired manuscript. Synchronisation and listening QA are pending. Use the revised book for exact wording; the recordings are not a verified match to the new text.</p>
+<div class="track" id="capitulo-01" tabindex="-1"><b>Unit 1 — El horror en la arcilla</b><audio controls preload="metadata" src="audio/unit-1.mp3"></audio></div>
+<div class="track" id="capitulo-02" tabindex="-1"><b>Unit 2 — El relato del inspector Legrasse</b><audio controls preload="metadata" src="audio/unit-2.mp3"></audio></div>
+<div class="track" id="capitulo-03" tabindex="-1"><b>Unit 3 — La locura que llegó del mar</b><audio controls preload="metadata" src="audio/unit-3.mp3"></audio></div></section>
 <section><h2>Study Downloads</h2><div class="grid">
 <div class="card"><h3>Vocabulary CSV</h3><a href="downloads/cthulhu_b1_vocabulary.csv" download>Download CSV</a></div>
 <div class="card"><h3>Anki / Flashcards</h3><p>UTF-8 tab-separated file. In Anki, use a Basic note type; map Front and Back to the two fields and column 3 to Tags. Supported file headers label the columns and prevent a header row from becoming a card.</p><a href="downloads/cthulhu_b1_anki.tsv" download>Download TSV</a></div>
