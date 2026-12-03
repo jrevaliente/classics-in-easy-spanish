@@ -79,7 +79,17 @@ window.ReaderLanguageData={
     "s49": "Other reader companions",
     "s50": "Search a word, meaning or example",
     "s51": "Focus on a chapter",
-    "s52": "Try corillo, guagua or beat"
+    "s52": "Try corillo, guagua or beat",
+    "webProse0": "Separate safe beginner phrases from expressions best recognised first.",
+    "webProse1": "Puerto Rico is the main setting, with carefully marked regional comparisons.",
+    "webProse2": "Look for the register and region labels before speaking",
+    "webProse3": "Dictionary with definitions, Spanish/English examples, case references, region, safety labels and sources.",
+    "webProse4": "Front, back, and tags. UTF-8 tab-separated file with Anki import headers, linked to the exact vocabulary.",
+    "webProse5": "The twelve moments of misunderstanding, negotiation and problem-solving throughout Nora and Luis's story.",
+    "webProse6": "See the two main speakers, their goals and the musical event connecting every scene.",
+    "webProse7": "Twelve chapter worksheets, listening checklist and spaced review plan. Use your browser's Print / Save as PDF.",
+    "webProse8": "Listen here or open the original item on Internet Archive; no huge audio downloads are stored in the GitHub repository.",
+    "webProse9": "For learning-resource questions, see the information in your purchased book. No account or subscription is required to access these public companion files."
   },
   "es": {
     "language": "Idioma",
@@ -160,7 +170,17 @@ window.ReaderLanguageData={
     "s49": "Otras guías de lectura",
     "s50": "Busca una palabra, un significado o un ejemplo",
     "s51": "Elige un capítulo",
-    "s52": "Prueba corillo, guagua, beat"
+    "s52": "Prueba corillo, guagua, beat",
+    "webProse0": "Distingue las frases que puedes usar al empezar de las expresiones que conviene limitarse a reconocer al principio.",
+    "webProse1": "La acción transcurre principalmente en Puerto Rico. Las comparaciones regionales están claramente señaladas.",
+    "webProse2": "Antes de hablar, fíjate en las etiquetas de registro y región.",
+    "webProse3": "Diccionario con definiciones, ejemplos en español e inglés, referencias a los casos, regiones, avisos de uso y fuentes.",
+    "webProse4": "Anverso, reverso y etiquetas. Archivo UTF-8 separado por tabulaciones, con cabeceras para importar a Anki y asociado al vocabulario exacto.",
+    "webProse5": "Doce momentos de malentendidos, negociación y búsqueda de soluciones en la historia de Nora y Luis.",
+    "webProse6": "Conoce a los dos interlocutores principales, sus objetivos y el evento musical que conecta todas las escenas.",
+    "webProse7": "Doce fichas de capítulo, lista de comprobación de escucha y plan de repaso espaciado. Usa Imprimir o Guardar como PDF en el navegador.",
+    "webProse8": "Escucha aquí o abre la grabación original en Internet Archive. El repositorio de GitHub no almacena archivos de audio grandes.",
+    "webProse9": "Si tienes dudas sobre los recursos, consulta la información de tu libro. No necesitas cuenta ni suscripción para acceder a estos archivos públicos."
   },
   "ca": {
     "language": "Idioma",
@@ -241,7 +261,17 @@ window.ReaderLanguageData={
     "s49": "Altres guies de lectura",
     "s50": "Cerca una paraula, un significat o un exemple",
     "s51": "Tria un capítol",
-    "s52": "Prova corillo, guagua, beat"
+    "s52": "Prova corillo, guagua, beat",
+    "webProse0": "Distingeix les frases que pots fer servir quan comences de les expressions que, de moment, és millor només reconèixer.",
+    "webProse1": "L’acció passa principalment a Puerto Rico. Les comparacions regionals s’indiquen clarament.",
+    "webProse2": "Abans de parlar, fixa’t en les etiquetes de registre i regió.",
+    "webProse3": "Diccionari amb definicions, exemples en castellà i anglès, referències als casos, regions, avisos d’ús i fonts.",
+    "webProse4": "Anvers, revers i etiquetes. Fitxer UTF-8 separat per tabulacions, amb capçaleres per importar-lo a Anki i associat al vocabulari exacte.",
+    "webProse5": "Dotze moments de malentesos, negociació i cerca de solucions en la història de la Nora i en Luis.",
+    "webProse6": "Coneix els dos interlocutors principals, els seus objectius i l’esdeveniment musical que connecta totes les escenes.",
+    "webProse7": "Dotze fitxes de capítol, llista de comprovació d’escolta i pla de repàs espaiat. Fes servir Imprimeix o Desa com a PDF al navegador.",
+    "webProse8": "Escolta aquí o obre l’enregistrament original a Internet Archive. El repositori de GitHub no desa fitxers d’àudio grans.",
+    "webProse9": "Si tens dubtes sobre els recursos, consulta la informació del llibre. No cal cap compte ni subscripció per accedir a aquests fitxers públics."
   },
   "de": {
     "language": "Sprache",
@@ -322,7 +352,17 @@ window.ReaderLanguageData={
     "s49": "Weitere Lesehilfen",
     "s50": "Nach Wort, Bedeutung oder Beispiel suchen",
     "s51": "Wähle ein Kapitel",
-    "s52": "Versuche corillo, guagua, beat"
+    "s52": "Versuche corillo, guagua, beat",
+    "webProse0": "Unterscheide Wendungen, die du als Anfänger verwenden kannst, von Ausdrücken, die du zunächst nur verstehen solltest.",
+    "webProse1": "Die Handlung spielt vorwiegend in Puerto Rico. Regionale Vergleiche sind deutlich gekennzeichnet.",
+    "webProse2": "Achte beim Sprechen auf die Hinweise zu Sprachregister und Region.",
+    "webProse3": "Wörterbuch mit Definitionen, spanischen und englischen Beispielen, Verweisen auf die Szenen, regionalen Angaben, Gebrauchshinweisen und Quellen.",
+    "webProse4": "Vorderseite, Rückseite und Schlagwörter. Tabulatorgetrennte UTF-8-Datei mit Anki-Importzeilen für genau diesen Wortschatz.",
+    "webProse5": "Zwölf Situationen, in denen Nora und Luis aneinander vorbeireden, verhandeln und Lösungen finden.",
+    "webProse6": "Lerne die beiden Hauptfiguren, ihre Ziele und das Musikereignis kennen, das alle Szenen verbindet.",
+    "webProse7": "Zwölf Arbeitsblätter, eine Hör-Checkliste und ein Plan zur verteilten Wiederholung. Nutze im Browser „Drucken“ oder „Als PDF speichern“.",
+    "webProse8": "Höre hier oder öffne die Originalaufnahme im Internet Archive. Das GitHub-Repository enthält keine großen Audiodateien.",
+    "webProse9": "Bei Fragen zu Lernmaterialien findest du Informationen im gekauften Buch. Für die öffentlichen Dateien ist kein Konto oder Abonnement nötig."
   },
   "fr": {
     "language": "Langue",
@@ -403,7 +443,17 @@ window.ReaderLanguageData={
     "s49": "Autres guides de lecture",
     "s50": "Rechercher un mot, un sens ou un exemple",
     "s51": "Choisir un chapitre",
-    "s52": "Essayez corillo, guagua, beat"
+    "s52": "Essayez corillo, guagua, beat",
+    "webProse0": "Distinguez les phrases que vous pouvez employer dès le début des expressions qu’il vaut d’abord mieux savoir reconnaître.",
+    "webProse1": "L’action se déroule principalement à Porto Rico. Les comparaisons régionales sont clairement signalées.",
+    "webProse2": "Avant de parler, repérez les mentions du registre et de la région.",
+    "webProse3": "Dictionnaire avec définitions, exemples en espagnol et en anglais, renvois aux situations, indications régionales, précautions d’usage et sources.",
+    "webProse4": "Recto, verso et étiquettes. Fichier UTF-8 tabulé avec en-têtes d’importation Anki, qui reprend exactement ce vocabulaire.",
+    "webProse5": "Douze moments de malentendu, de négociation et de résolution de problèmes dans l’histoire de Nora et Luis.",
+    "webProse6": "Découvrez les deux interlocuteurs principaux, leurs objectifs et l’événement musical qui relie toutes les scènes.",
+    "webProse7": "Douze fiches de chapitre, une liste de contrôle pour l’écoute et un programme de révision espacée. Utilisez Imprimer ou Enregistrer au format PDF dans le navigateur.",
+    "webProse8": "Écoutez ici ou ouvrez l’enregistrement original sur Internet Archive. Le dépôt GitHub ne stocke pas de gros fichiers audio.",
+    "webProse9": "Pour toute question sur les ressources, reportez-vous aux informations du livre acheté. Ces fichiers publics ne nécessitent ni compte ni abonnement."
   },
   "it": {
     "language": "Lingua",
@@ -484,7 +534,17 @@ window.ReaderLanguageData={
     "s49": "Altre guide alla lettura",
     "s50": "Cerca una parola, un significato o un esempio",
     "s51": "Scegli un capitolo",
-    "s52": "Prova corillo, guagua, beat"
+    "s52": "Prova corillo, guagua, beat",
+    "webProse0": "Distingui le frasi adatte a chi comincia dalle espressioni che all’inizio è meglio limitarsi a riconoscere.",
+    "webProse1": "La vicenda è ambientata soprattutto a Porto Rico. I confronti regionali sono indicati chiaramente.",
+    "webProse2": "Prima di parlare, controlla le indicazioni sul registro e sulla regione.",
+    "webProse3": "Dizionario con definizioni, esempi in spagnolo e inglese, riferimenti alle situazioni, indicazioni regionali, avvertenze d’uso e fonti.",
+    "webProse4": "Fronte, retro ed etichette. File UTF-8 separato da tabulazioni, con intestazioni di importazione per Anki e lo stesso identico vocabolario.",
+    "webProse5": "Dodici momenti di incomprensione, trattativa e ricerca di soluzioni nella storia di Nora e Luis.",
+    "webProse6": "Conosci i due interlocutori principali, i loro obiettivi e l’evento musicale che unisce tutte le scene.",
+    "webProse7": "Dodici schede di capitolo, una lista di controllo per l’ascolto e un piano di ripasso dilazionato. Usa Stampa o Salva come PDF nel browser.",
+    "webProse8": "Ascolta qui o apri la registrazione originale su Internet Archive. Il repository GitHub non contiene file audio di grandi dimensioni.",
+    "webProse9": "Per dubbi sui materiali, consulta le informazioni nel libro acquistato. Per questi file pubblici non occorrono account o abbonamenti."
   },
   "pt-BR": {
     "language": "Idioma",
@@ -565,7 +625,17 @@ window.ReaderLanguageData={
     "s49": "Outros guias de leitura",
     "s50": "Busque palavra, significado ou exemplo",
     "s51": "Escolha um capítulo",
-    "s52": "Experimente corillo, guagua, beat"
+    "s52": "Experimente corillo, guagua, beat",
+    "webProse0": "Diferencie as frases adequadas para iniciantes das expressões que, no começo, é melhor apenas reconhecer.",
+    "webProse1": "A história se passa principalmente em Porto Rico. As comparações regionais são claramente indicadas.",
+    "webProse2": "Antes de falar, observe as indicações de registro e região.",
+    "webProse3": "Dicionário com definições, exemplos em espanhol e inglês, referências às situações, indicações regionais, alertas de uso e fontes.",
+    "webProse4": "Frente, verso e etiquetas. Arquivo UTF-8 separado por tabulação, com cabeçalhos de importação no Anki e o mesmo vocabulário.",
+    "webProse5": "Doze momentos de mal-entendido, negociação e resolução de problemas na história de Nora e Luis.",
+    "webProse6": "Conheça os dois interlocutores principais, seus objetivos e o evento musical que conecta todas as cenas.",
+    "webProse7": "Doze fichas de capítulo, lista de verificação para a escuta e plano de revisão espaçada. Use Imprimir ou Salvar como PDF no navegador.",
+    "webProse8": "Ouça aqui ou abra a gravação original no Internet Archive. O repositório do GitHub não armazena arquivos de áudio grandes.",
+    "webProse9": "Se tiver dúvidas sobre os materiais, consulte as informações no livro adquirido. Não é preciso conta nem assinatura para acessar esses arquivos públicos."
   },
   "pt-PT": {
     "language": "Idioma",
@@ -646,7 +716,17 @@ window.ReaderLanguageData={
     "s49": "Outros guias de leitura",
     "s50": "Pesquisa palavra, significado ou exemplo",
     "s51": "Escolhe um capítulo",
-    "s52": "Experimenta corillo, guagua, beat"
+    "s52": "Experimenta corillo, guagua, beat",
+    "webProse0": "Distinga as frases adequadas para principiantes das expressões que, ao início, é preferível apenas reconhecer.",
+    "webProse1": "A ação decorre principalmente em Porto Rico. As comparações regionais são claramente assinaladas.",
+    "webProse2": "Antes de falar, veja as indicações de registo e região.",
+    "webProse3": "Dicionário com definições, exemplos em espanhol e inglês, referências às situações, indicações regionais, avisos de uso e fontes.",
+    "webProse4": "Frente, verso e etiquetas. Ficheiro UTF-8 separado por tabulações, com cabeçalhos de importação no Anki e o mesmo vocabulário.",
+    "webProse5": "Doze momentos de mal-entendido, negociação e resolução de problemas na história de Nora e Luis.",
+    "webProse6": "Conheça os dois interlocutores principais, os seus objetivos e o evento musical que liga todas as cenas.",
+    "webProse7": "Doze fichas de capítulo, lista de verificação para a escuta e plano de revisão espaçada. Use Imprimir ou Guardar como PDF no navegador.",
+    "webProse8": "Ouça aqui ou abra a gravação original no Internet Archive. O repositório do GitHub não armazena ficheiros de áudio grandes.",
+    "webProse9": "Se tiver dúvidas sobre os materiais, consulte as informações no livro adquirido. Não é necessária conta nem subscrição para aceder a estes ficheiros públicos."
   },
   "nl": {
     "language": "Taal",
@@ -727,7 +807,17 @@ window.ReaderLanguageData={
     "s49": "Andere leesgidsen",
     "s50": "Zoek een woord, betekenis of voorbeeld",
     "s51": "Kies een hoofdstuk",
-    "s52": "Probeer corillo, guagua, beat"
+    "s52": "Probeer corillo, guagua, beat",
+    "webProse0": "Maak onderscheid tussen zinnen die beginners kunnen gebruiken en uitdrukkingen die je eerst alleen hoeft te herkennen.",
+    "webProse1": "Het verhaal speelt zich vooral af in Puerto Rico. Regionale vergelijkingen staan duidelijk aangegeven.",
+    "webProse2": "Kijk vóór het spreken naar de aanduidingen voor register en regio.",
+    "webProse3": "Woordenboek met definities, Spaanse en Engelse voorbeelden, verwijzingen naar situaties, regionale aanduidingen, gebruikswaarschuwingen en bronnen.",
+    "webProse4": "Voorzijde, achterzijde en labels. Tabgescheiden UTF-8-bestand met Anki-importkoppen voor exact dezelfde woordenschat.",
+    "webProse5": "Twaalf momenten van misverstand, overleg en probleemoplossing in het verhaal van Nora en Luis.",
+    "webProse6": "Maak kennis met de twee hoofdsprekers, hun doelen en het muziekevenement dat alle scènes verbindt.",
+    "webProse7": "Twaalf werkbladen, een luisterchecklist en een plan voor gespreide herhaling. Gebruik Afdrukken of Opslaan als PDF in je browser.",
+    "webProse8": "Luister hier of open de oorspronkelijke opname op Internet Archive. De GitHub-repository bevat geen grote audiobestanden.",
+    "webProse9": "Raadpleeg bij vragen over het lesmateriaal je gekochte boek. Voor deze openbare bestanden is geen account of abonnement nodig."
   },
   "sv": {
     "language": "Språk",
@@ -808,7 +898,17 @@ window.ReaderLanguageData={
     "s49": "Andra läsguider",
     "s50": "Sök ord, betydelse eller exempel",
     "s51": "Välj kapitel",
-    "s52": "Prova corillo, guagua, beat"
+    "s52": "Prova corillo, guagua, beat",
+    "webProse0": "Skilj på fraser som passar nybörjare och uttryck som det är bättre att bara känna igen till en början.",
+    "webProse1": "Handlingen utspelar sig främst i Puerto Rico. Regionala jämförelser är tydligt markerade.",
+    "webProse2": "Titta på märkningen för stilnivå och region innan du talar.",
+    "webProse3": "Ordlista med definitioner, spanska och engelska exempel, hänvisningar till scener, regionala markeringar, bruksvägledning och källor.",
+    "webProse4": "Framsida, baksida och etiketter. Tabbseparerad UTF-8-fil med importhuvuden för Anki och exakt samma ordförråd.",
+    "webProse5": "Tolv tillfällen då missförstånd, förhandlingar och problemlösning för berättelsen om Nora och Luis framåt.",
+    "webProse6": "Lär känna de två huvudpersonerna, deras mål och musikevenemanget som knyter samman scenerna.",
+    "webProse7": "Tolv arbetsblad, checklista för lyssning och plan för repetition med mellanrum. Välj Skriv ut eller Spara som PDF i webbläsaren.",
+    "webProse8": "Lyssna här eller öppna originalinspelningen på Internet Archive. GitHub-arkivet lagrar inga stora ljudfiler.",
+    "webProse9": "Se det köpta exemplaret av boken om du har frågor om materialet. Du behöver inget konto eller abonnemang för de offentliga filerna."
   },
   "ja": {
     "language": "言語",
@@ -889,7 +989,17 @@ window.ReaderLanguageData={
     "s49": "ほかの読書ガイド",
     "s50": "単語、意味、例文を検索",
     "s51": "章を選ぶ",
-    "s52": "例：corillo, guagua, beat"
+    "s52": "例：corillo, guagua, beat",
+    "webProse0": "初心者でも使いやすい言い回しと、まずは聞いて意味が分かればよい表現を区別します。",
+    "webProse1": "主な舞台はプエルトリコです。地域間の比較は明示されています。",
+    "webProse2": "話す前に、言葉遣いと地域の表示を確認してください。",
+    "webProse3": "定義、スペイン語と英語の用例、場面への参照、地域、使用上の注意、出典を収録した辞書です。",
+    "webProse4": "表面、裏面、タグ付きです。同じ語彙を収録した、Anki用のインポートヘッダー付きUTF-8タブ区切りファイルです。",
+    "webProse5": "ノラとルイスの物語で、誤解し、話し合い、問題を解決する12の場面をたどります。",
+    "webProse6": "主な話し手2人の目的と、すべての場面をつなぐ音楽イベントを確認できます。",
+    "webProse7": "全12章のワークシート、リスニング用チェックリスト、間隔をあけて復習するための計画です。ブラウザーで印刷またはPDFとして保存してください。",
+    "webProse8": "ここで聞くか、Internet Archiveで元の録音を開いてください。GitHubのリポジトリには大容量の音声ファイルは保存されていません。",
+    "webProse9": "学習資料に関する質問は、購入した本の案内をご覧ください。公開ファイルの利用にアカウントや登録は必要ありません。"
   },
   "nb": {
     "language": "Språk",
@@ -970,7 +1080,17 @@ window.ReaderLanguageData={
     "s49": "Andre leseguider",
     "s50": "Søk etter ord, betydning eller eksempel",
     "s51": "Velg et kapittel",
-    "s52": "Prøv corillo, guagua, beat"
+    "s52": "Prøv corillo, guagua, beat",
+    "webProse0": "Skill mellom fraser som passer for nybegynnere, og uttrykk du i starten bare bør kjenne igjen.",
+    "webProse1": "Handlingen foregår hovedsakelig i Puerto Rico. Regionale sammenlikninger er tydelig merket.",
+    "webProse2": "Se etter merknader om stilnivå og region før du snakker.",
+    "webProse3": "Ordliste med definisjoner, spanske og engelske eksempler, henvisninger til situasjoner, regionale merknader, bruksråd og kilder.",
+    "webProse4": "Forside, bakside og etiketter. Tabulatordelt UTF-8-fil med Anki-importhoder og nøyaktig samme ordforråd.",
+    "webProse5": "Tolv øyeblikk med misforståelser, forhandling og problemløsing i historien om Nora og Luis.",
+    "webProse6": "Bli kjent med de to hovedpersonene, målene deres og musikkarrangementet som binder scenene sammen.",
+    "webProse7": "Tolv arbeidsark, sjekkliste for lytting og plan for repetisjon med mellomrom. Bruk Skriv ut eller Lagre som PDF i nettleseren.",
+    "webProse8": "Lytt her eller åpne originalopptaket på Internet Archive. GitHub-prosjektet lagrer ingen store lydfiler.",
+    "webProse9": "Se informasjonen i boken du har kjøpt hvis du har spørsmål om læremidlene. De offentlige filene krever verken konto eller abonnement."
   },
   "pl": {
     "language": "Język",
@@ -1051,7 +1171,17 @@ window.ReaderLanguageData={
     "s49": "Inne przewodniki",
     "s50": "Szukaj słowa, znaczenia lub przykładu",
     "s51": "Wybierz rozdział",
-    "s52": "Spróbuj corillo, guagua, beat"
+    "s52": "Spróbuj corillo, guagua, beat",
+    "webProse0": "Odróżniaj zwroty, których możesz użyć na początku, od wyrażeń, które na razie lepiej tylko rozpoznawać.",
+    "webProse1": "Akcja rozgrywa się głównie w Portoryko. Porównania regionalne są wyraźnie oznaczone.",
+    "webProse2": "Zanim użyjesz wyrażenia, sprawdź oznaczenia rejestru i regionu.",
+    "webProse3": "Słownik z definicjami, przykładami po hiszpańsku i angielsku, odsyłaczami do scenek, oznaczeniami regionalnymi, uwagami o użyciu i źródłami.",
+    "webProse4": "Przód, tył i tagi. Plik UTF-8 z polami oddzielonymi tabulatorami, nagłówkami importu Anki i tym samym słownictwem.",
+    "webProse5": "Dwanaście scen, w których Nora i Luis mierzą się z nieporozumieniami, negocjują i rozwiązują problemy.",
+    "webProse6": "Poznaj głównych rozmówców, ich cele i wydarzenie muzyczne, które łączy wszystkie sceny.",
+    "webProse7": "Dwanaście kart pracy, lista kontrolna do słuchania i plan powtórek rozłożonych w czasie. Użyj Drukuj lub Zapisz jako PDF w przeglądarce.",
+    "webProse8": "Słuchaj tutaj lub otwórz oryginalne nagranie w Internet Archive. W repozytorium GitHub nie ma dużych plików audio.",
+    "webProse9": "Jeśli masz pytania o materiały, zajrzyj do zakupionej książki. Dostęp do publicznych plików nie wymaga konta ani subskrypcji."
   },
   "da": {
     "language": "Sprog",
@@ -1132,7 +1262,17 @@ window.ReaderLanguageData={
     "s49": "Andre læseguider",
     "s50": "Søg efter ord, betydning eller eksempel",
     "s51": "Vælg et kapitel",
-    "s52": "Prøv corillo, guagua, beat"
+    "s52": "Prøv corillo, guagua, beat",
+    "webProse0": "Skeln mellem vendinger, begyndere kan bruge, og udtryk, der i første omgang er bedst bare at genkende.",
+    "webProse1": "Handlingen foregår hovedsagelig i Puerto Rico. Regionale sammenligninger er tydeligt markeret.",
+    "webProse2": "Se efter mærker for stilniveau og region, før du taler.",
+    "webProse3": "Ordbog med definitioner, spanske og engelske eksempler, henvisninger til situationer, regionsangivelser, brugsvejledning og kilder.",
+    "webProse4": "Forside, bagside og mærker. Tabulatorsepareret UTF-8-fil med Anki-importoverskrifter og det samme ordforråd.",
+    "webProse5": "Tolv øjeblikke med misforståelser, forhandling og problemløsning i historien om Nora og Luis.",
+    "webProse6": "Lær de to hovedpersoner, deres mål og musikarrangementet, som forbinder scenerne, at kende.",
+    "webProse7": "Tolv arbejdsark, en tjekliste til lytning og en plan for repetition med mellemrum. Brug Udskriv eller Gem som PDF i browseren.",
+    "webProse8": "Lyt her, eller åbn den oprindelige optagelse på Internet Archive. GitHub-arkivet lagrer ingen store lydfiler.",
+    "webProse9": "Se oplysningerne i den bog, du har købt, hvis du har spørgsmål om materialet. Offentlige filer kræver ikke konto eller abonnement."
   },
   "fi": {
     "language": "Kieli",
@@ -1213,6 +1353,16 @@ window.ReaderLanguageData={
     "s49": "Muut lukuoppaat",
     "s50": "Hae sanaa, merkitystä tai esimerkkiä",
     "s51": "Valitse luku",
-    "s52": "Kokeile corillo, guagua, beat"
+    "s52": "Kokeile corillo, guagua, beat",
+    "webProse0": "Erota aloittelijalle sopivat ilmaukset niistä, jotka aluksi kannattaa vain oppia tunnistamaan.",
+    "webProse1": "Tapahtumat sijoittuvat pääosin Puerto Ricoon. Alueelliset vertailut on merkitty selvästi.",
+    "webProse2": "Tarkista tyylitason ja alueen merkinnät ennen kuin käytät ilmausta.",
+    "webProse3": "Sanakirja sisältää määritelmät, espanjan- ja englanninkielisiä esimerkkejä, tilanneviitteet, aluetta ja käyttöä koskevat ohjeet sekä lähteet.",
+    "webProse4": "Etu- ja kääntöpuoli sekä tunnisteet. Sarkaineroteltu UTF-8-tiedosto sisältää Ankin tuontiotsakkeet ja täsmälleen saman sanaston.",
+    "webProse5": "Kaksitoista väärinkäsityksen, neuvottelun ja ongelmanratkaisun hetkeä Noran ja Luisin tarinassa.",
+    "webProse6": "Tutustu kahteen päähenkilöön, heidän tavoitteisiinsa ja kaikki kohtaukset yhdistävään musiikkitapahtumaan.",
+    "webProse7": "Kaksitoista lukukohtaista tehtäväarkkia, kuuntelun tarkistuslista ja jaksotetun kertauksen suunnitelma. Käytä selaimen Tulosta- tai Tallenna PDF-muodossa -toimintoa.",
+    "webProse8": "Kuuntele täällä tai avaa alkuperäinen tallenne Internet Archivessa. GitHub-tietovarastossa ei ole suuria äänitiedostoja.",
+    "webProse9": "Jos sinulla on kysyttävää oppimateriaaleista, katso ostamasi kirjan tiedot. Julkiset tiedostot eivät edellytä tiliä tai tilausta."
   }
 };

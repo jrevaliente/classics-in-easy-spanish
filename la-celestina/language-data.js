@@ -39,7 +39,17 @@ window.ReaderLanguageData = {
     "signup": "No sign-up required.",
     "speed": "Playback speed",
     "started": "Started",
-    "timeline": "Conflict Timeline"
+    "timeline": "Conflict Timeline",
+    "rg21": "30 publisher-provided audio references in the same chapter order as the book. Audio is streamed from Internet Archive, not stored in this GitHub repository.",
+    "rg22": "Five free study resources. Choose a file to download or open the interactive reading guides.",
+    "rg23": "183 chapter-tagged Story Words from the Spanish manuscript, including recurring words. English meanings and precise chapter titles.",
+    "rg24": "183 chapter-specific cards, including 10 useful repeated words. UTF-8 TSV with import headers and unique card fronts: Import as Basic notes in Anki.",
+    "rg25": "Thirty story-specific causal moments across the adaptation. Contains spoilers.",
+    "rg26": "Track goals, allegiances, and how information travels between people.",
+    "rg27": "19-page illustrated A4 PDF: activities for all 30 chapters, notes, character reflections and a personal vocabulary bank.",
+    "rg28": "Use the book and the resources together",
+    "rg29": "First preview the Story Words in the book. Then read the chapter without interruption, listen to its Spanish recording, answer the book's Spanish questions and revisit difficult expressions. Import selected words to Anki only when they help you.",
+    "rg30": "B2 is an internal supported reading target, not an official certification. The complete English translation is contained in the edition, not on this companion page."
   },
   "es": {
     "anki": "Anki / Tarjetas",
@@ -80,7 +90,17 @@ window.ReaderLanguageData = {
     "signup": "No hace falta registrarse.",
     "speed": "Velocidad de reproducción",
     "started": "En curso",
-    "timeline": "Cronología de los conflictos"
+    "timeline": "Cronología de los conflictos",
+    "rg21": "30 audios facilitados por el editor, en el mismo orden que los capítulos del libro. Se reproducen desde Internet Archive y no se almacenan en este repositorio de GitHub.",
+    "rg22": "Cinco recursos gratuitos. Elige un archivo para descargar o abre las guías de lectura interactivas.",
+    "rg23": "183 palabras y expresiones del relato extraídas del manuscrito español y etiquetadas por capítulo. Incluyen términos que reaparecen, equivalencias en inglés y los títulos exactos de los capítulos.",
+    "rg24": "183 tarjetas por capítulo, con 10 palabras útiles que reaparecen. El TSV en UTF-8 incluye cabeceras de importación y anversos únicos. Importa las tarjetas como notas Básicas en Anki.",
+    "rg25": "30 momentos clave enlazados por causa y efecto a lo largo de la adaptación. Revela la trama.",
+    "rg26": "Sigue los objetivos, las lealtades y cómo circula la información entre los personajes.",
+    "rg27": "PDF ilustrado de 19 páginas en A4: actividades para los 30 capítulos, notas, reflexiones sobre los personajes y un banco personal de vocabulario.",
+    "rg28": "Usa los recursos junto con el libro",
+    "rg29": "Consulta primero las palabras y expresiones del relato en el libro. Después, lee el capítulo sin interrupciones, escucha el audio en español, responde las preguntas del libro en español y vuelve a las expresiones difíciles. Importa a Anki solo las palabras que te resulten útiles.",
+    "rg30": "B2 es un objetivo editorial de lectura con apoyo, no una certificación oficial. La traducción completa al inglés está en el libro, no en esta web."
   },
   "ca": {
     "anki": "Anki / Targetes",
@@ -121,7 +141,17 @@ window.ReaderLanguageData = {
     "signup": "No cal registrar-s’hi.",
     "speed": "Velocitat de reproducció",
     "started": "En curs",
-    "timeline": "Cronologia dels conflictes"
+    "timeline": "Cronologia dels conflictes",
+    "rg21": "30 àudios facilitats per l’editor, en el mateix ordre que els capítols del llibre. Es reprodueixen des d’Internet Archive i no s’emmagatzemen en aquest repositori de GitHub.",
+    "rg22": "Cinc recursos gratuïts. Tria un fitxer per descarregar o obre les guies de lectura interactives.",
+    "rg23": "183 mots i expressions del relat extrets del manuscrit en castellà i etiquetats per capítol. Inclouen termes que reapareixen, equivalències en anglès i els títols exactes dels capítols.",
+    "rg24": "183 targetes per capítol, amb 10 mots útils que reapareixen. El TSV en UTF-8 conté capçaleres d’importació i anversos únics. Importa les targetes com a notes Bàsiques a Anki.",
+    "rg25": "30 moments clau connectats per causa i efecte al llarg de l’adaptació. Revela la trama.",
+    "rg26": "Segueix els objectius, les lleialtats i com circula la informació entre els personatges.",
+    "rg27": "PDF il·lustrat de 19 pàgines en A4: activitats per als 30 capítols, notes, reflexions sobre els personatges i un banc personal de vocabulari.",
+    "rg28": "Fes servir els recursos juntament amb el llibre",
+    "rg29": "Consulta primer els mots i expressions del relat al llibre. Després, llegeix el capítol sense interrupcions, escolta l’àudio en castellà, respon les preguntes del llibre en castellà i torna a les expressions difícils. Importa a Anki només els mots que et siguin útils.",
+    "rg30": "B2 és un objectiu editorial de lectura amb suport, no una certificació oficial. La traducció completa a l’anglès és al llibre, no en aquest web."
   },
   "de": {
     "anki": "Anki / Lernkarten",
@@ -162,7 +192,17 @@ window.ReaderLanguageData = {
     "signup": "Keine Anmeldung erforderlich.",
     "speed": "Wiedergabetempo",
     "started": "Begonnen",
-    "timeline": "Chronologie der Konflikte"
+    "timeline": "Chronologie der Konflikte",
+    "rg21": "30 vom Verlag bereitgestellte Aufnahmen in der Reihenfolge der Buchkapitel. Die Aufnahmen werden aus dem Internet Archive gestreamt und sind nicht in diesem GitHub-Repository gespeichert.",
+    "rg22": "Fünf kostenlose Lernmaterialien. Lade eine Datei herunter oder öffne die interaktiven Lesehilfen.",
+    "rg23": "183 Wörter und Ausdrücke aus dem spanischen Manuskript, den Kapiteln zugeordnet. Mit wiederkehrenden Wörtern, englischen Bedeutungen und den genauen Kapiteltiteln.",
+    "rg24": "183 kapitelbezogene Lernkarten, darunter 10 nützliche wiederkehrende Wörter. Die UTF-8-TSV-Datei enthält Importkopfzeilen und eindeutige Vorderseiten. Importiere die Karten als einfache Notizen in Anki.",
+    "rg25": "30 wichtige Momente der Bearbeitung, die durch Ursache und Wirkung verbunden sind. Enthält Spoiler.",
+    "rg26": "Verfolge Ziele, Loyalitäten und den Informationsfluss zwischen den Figuren.",
+    "rg27": "Illustrierte A4-PDF mit 19 Seiten: Aufgaben zu allen 30 Kapiteln, Notizen, Reflexionen zu den Figuren und ein persönlicher Wortschatz.",
+    "rg28": "Buchexemplar und Lernmaterialien gemeinsam nutzen",
+    "rg29": "Schau dir zunächst die Wörter und Ausdrücke zum Kapitel im Buch an. Lies es dann ohne Unterbrechung, höre die spanische Aufnahme, beantworte die spanischen Fragen im Buch und wiederhole schwierige Ausdrücke. Importiere nur die Wörter in Anki, die dir wirklich helfen.",
+    "rg30": "B2 ist ein redaktionelles Leseziel mit Hilfestellung, keine amtliche Zertifizierung. Die vollständige englische Übersetzung steht im Buch, nicht auf dieser Website."
   },
   "fr": {
     "anki": "Anki / Cartes mémoire",
@@ -203,7 +243,17 @@ window.ReaderLanguageData = {
     "signup": "Sans inscription.",
     "speed": "Vitesse de lecture",
     "started": "En cours",
-    "timeline": "Chronologie des conflits"
+    "timeline": "Chronologie des conflits",
+    "rg21": "30 enregistrements fournis par l’éditeur dans l’ordre des chapitres du livre. Ils sont diffusés depuis Internet Archive et ne sont pas stockés dans ce dépôt GitHub.",
+    "rg22": "Cinq ressources gratuites. Choisissez un fichier à télécharger ou ouvrez les guides de lecture interactifs.",
+    "rg23": "183 mots et expressions du récit tirés du manuscrit espagnol et classés par chapitre. Ils comprennent des termes récurrents, les équivalents anglais et les titres exacts des chapitres.",
+    "rg24": "183 cartes classées par chapitre, dont 10 mots utiles qui reviennent. Le TSV en UTF-8 contient des en-têtes d’importation et des rectos uniques. Importez les cartes comme notes Basiques dans Anki.",
+    "rg25": "30 moments clés de l’adaptation reliés par des liens de cause à effet. Révèle l’intrigue.",
+    "rg26": "Suivez les objectifs, les alliances et la circulation de l’information entre les personnages.",
+    "rg27": "PDF A4 illustré de 19 pages : activités pour les 30 chapitres, notes, réflexions sur les personnages et réserve de vocabulaire personnelle.",
+    "rg28": "Utilisez les ressources avec le livre",
+    "rg29": "Consultez d’abord les mots et expressions du récit dans le livre. Lisez ensuite le chapitre sans interruption, écoutez l’enregistrement espagnol, répondez aux questions du livre en espagnol et revenez sur les expressions difficiles. Importez dans Anki uniquement les mots qui vous sont utiles.",
+    "rg30": "B2 est un objectif éditorial de lecture accompagnée, pas une certification officielle. La traduction anglaise complète figure dans le livre, et non sur ce site."
   },
   "it": {
     "anki": "Anki / Schede",
@@ -244,7 +294,17 @@ window.ReaderLanguageData = {
     "signup": "Non serve registrarsi.",
     "speed": "Velocità di riproduzione",
     "started": "In corso",
-    "timeline": "Cronologia dei conflitti"
+    "timeline": "Cronologia dei conflitti",
+    "rg21": "30 registrazioni fornite dall’editore nello stesso ordine dei capitoli del libro. Sono riprodotte da Internet Archive e non archiviate in questo repository GitHub.",
+    "rg22": "Cinque risorse didattiche gratuite. Scegli un file da scaricare o apri le guide di lettura interattive.",
+    "rg23": "183 parole ed espressioni del racconto tratte dal manoscritto spagnolo e contrassegnate per capitolo. Includono termini ricorrenti, significati inglesi e i titoli esatti dei capitoli.",
+    "rg24": "183 carte suddivise per capitolo, con 10 parole utili ricorrenti. Il file TSV in UTF-8 contiene intestazioni di importazione e fronti univoci. Importa le carte in Anki come note Base.",
+    "rg25": "30 momenti chiave dell’adattamento, collegati secondo rapporti di causa ed effetto. Contiene spoiler.",
+    "rg26": "Segui gli obiettivi, le alleanze e il modo in cui circolano le informazioni tra i personaggi.",
+    "rg27": "PDF illustrato di 19 pagine in A4: attività per tutti i 30 capitoli, appunti, riflessioni sui personaggi e un repertorio personale di vocaboli.",
+    "rg28": "Usa le risorse insieme al libro",
+    "rg29": "Consulta prima le parole ed espressioni del racconto nel libro. Poi leggi il capitolo senza interruzioni, ascolta la registrazione in spagnolo, rispondi alle domande in spagnolo e riprendi le espressioni difficili. Importa in Anki solo le parole che ti sono utili.",
+    "rg30": "Il B2 è un obiettivo editoriale di lettura assistita, non una certificazione ufficiale. La traduzione inglese completa è nel libro, non su questo sito."
   },
   "pt-BR": {
     "anki": "Anki / Cartões de estudo",
@@ -285,7 +345,17 @@ window.ReaderLanguageData = {
     "signup": "Não é preciso se cadastrar.",
     "speed": "Velocidade de reprodução",
     "started": "Em andamento",
-    "timeline": "Cronologia dos conflitos"
+    "timeline": "Cronologia dos conflitos",
+    "rg21": "30 gravações fornecidas pela editora na ordem dos capítulos do livro. O áudio é transmitido pelo Internet Archive e não está hospedado neste repositório do GitHub.",
+    "rg22": "Cinco recursos de estudo gratuitos. Escolha um arquivo para baixar ou abra os guias de leitura interativos.",
+    "rg23": "183 palavras e expressões da história extraídas do manuscrito em espanhol e marcadas por capítulo. Incluem termos recorrentes, significados em inglês e os títulos exatos dos capítulos.",
+    "rg24": "183 cartões específicos por capítulo, incluindo 10 palavras úteis que se repetem. O TSV em UTF-8 tem cabeçalhos de importação e frentes únicas. Importe os cartões como notas do tipo Básico no Anki.",
+    "rg25": "30 momentos essenciais ligados por causa e efeito ao longo da adaptação. Contém spoilers.",
+    "rg26": "Acompanhe os objetivos, as alianças e como as informações circulam entre os personagens.",
+    "rg27": "PDF A4 ilustrado de 19 páginas: atividades para os 30 capítulos, anotações, reflexões sobre os personagens e um banco de vocabulário pessoal.",
+    "rg28": "Use os recursos junto com o livro",
+    "rg29": "Examine primeiro as palavras e expressões da história no livro. Em seguida, leia o capítulo sem interrupções, ouça a gravação em espanhol, responda às perguntas do livro em espanhol e retome as expressões difíceis. Só importe para o Anki as palavras que forem úteis.",
+    "rg30": "B2 é uma meta editorial de leitura com apoio, não uma certificação oficial. A tradução completa em inglês está no livro, não neste site."
   },
   "pt-PT": {
     "anki": "Anki / Cartões de estudo",
@@ -326,7 +396,17 @@ window.ReaderLanguageData = {
     "signup": "Não é necessário registo.",
     "speed": "Velocidade de reprodução",
     "started": "Em curso",
-    "timeline": "Cronologia dos conflitos"
+    "timeline": "Cronologia dos conflitos",
+    "rg21": "30 gravações fornecidas pela editora, na ordem dos capítulos do livro. São reproduzidas a partir do Internet Archive e não estão armazenadas neste repositório do GitHub.",
+    "rg22": "Cinco recursos de estudo gratuitos. Escolhe um ficheiro para descarregar ou abre os guias de leitura interativos.",
+    "rg23": "183 palavras e expressões da história retiradas do manuscrito em espanhol e identificadas por capítulo. Incluem termos recorrentes, significados em inglês e os títulos exatos dos capítulos.",
+    "rg24": "183 cartões específicos por capítulo, incluindo 10 palavras úteis que se repetem. O TSV em UTF-8 inclui cabeçalhos de importação e frentes únicas. Importa os cartões como notas do tipo Básico no Anki.",
+    "rg25": "30 momentos-chave ligados por causa e efeito ao longo da adaptação. Revela a intriga.",
+    "rg26": "Acompanha os objetivos, as alianças e a circulação de informação entre as personagens.",
+    "rg27": "PDF ilustrado de 19 páginas em A4: atividades para os 30 capítulos, apontamentos, reflexões sobre as personagens e um banco pessoal de vocabulário.",
+    "rg28": "Usa os recursos em conjunto com o livro",
+    "rg29": "Consulta primeiro as palavras e expressões da história no livro. Depois lê o capítulo sem interrupções, ouve a gravação em espanhol, responde às perguntas do livro em espanhol e volta às expressões difíceis. Importa para o Anki apenas as palavras que te forem úteis.",
+    "rg30": "B2 é um objetivo editorial de leitura com apoio, não uma certificação oficial. A tradução completa em inglês está no livro, não neste sítio."
   },
   "nl": {
     "anki": "Anki / Flitskaarten",
@@ -367,7 +447,17 @@ window.ReaderLanguageData = {
     "signup": "Registreren is niet nodig.",
     "speed": "Afspeelsnelheid",
     "started": "Bezig",
-    "timeline": "Tijdlijn van de conflicten"
+    "timeline": "Tijdlijn van de conflicten",
+    "rg21": "30 door de uitgever verstrekte opnamen in dezelfde volgorde als de hoofdstukken. De audio wordt gestreamd vanuit het Internet Archive en is niet opgeslagen in deze GitHub-repository.",
+    "rg22": "Vijf gratis leermiddelen. Kies een bestand om te downloaden of open de interactieve leesgidsen.",
+    "rg23": "183 woorden en uitdrukkingen uit het Spaanse manuscript, gelabeld per hoofdstuk. Met terugkerende termen, Engelse betekenissen en de precieze hoofdstuktitels.",
+    "rg24": "183 kaartjes per hoofdstuk, waaronder 10 nuttige terugkerende woorden. Het UTF-8-TSV-bestand heeft importkoppen en unieke voorkanten. Importeer de kaartjes als Basic-notities in Anki.",
+    "rg25": "30 kernmomenten in de bewerking, verbonden door oorzaken en gevolgen. Bevat spoilers.",
+    "rg26": "Volg de doelen, de loyaliteiten en de manier waarop informatie tussen personages circuleert.",
+    "rg27": "Geïllustreerde A4-pdf van 19 pagina’s: opdrachten voor alle 30 hoofdstukken, notities, reflecties over personages en een persoonlijke woordenlijst.",
+    "rg28": "Gebruik de hulpmiddelen samen met het boek",
+    "rg29": "Bekijk eerst de woorden en uitdrukkingen in het boek. Lees daarna het hoofdstuk zonder onderbreking, luister naar de Spaanse opname, beantwoord de vragen in het Spaans en herhaal moeilijke uitdrukkingen. Importeer in Anki alleen de woorden die je echt nodig hebt.",
+    "rg30": "B2 is een redactioneel leesdoel met ondersteuning, geen officiële certificering. De volledige Engelse vertaling staat in het boek, niet op deze site."
   },
   "sv": {
     "anki": "Anki / Minneskort",
@@ -408,7 +498,17 @@ window.ReaderLanguageData = {
     "signup": "Ingen registrering krävs.",
     "speed": "Uppspelningshastighet",
     "started": "Påbörjat",
-    "timeline": "Tidslinje över konflikterna"
+    "timeline": "Tidslinje över konflikterna",
+    "rg21": "30 inspelningar från förlaget, i samma ordning som bokens kapitel. Ljudet strömmas från Internet Archive och lagras inte i det här GitHub-arkivet.",
+    "rg22": "Fem kostnadsfria studiematerial. Välj en fil att ladda ned eller öppna de interaktiva läsguiderna.",
+    "rg23": "183 ord och uttryck ur det spanska manuset, märkta med respektive kapitel. Innehåller återkommande ord, engelska betydelser och exakta kapitelrubriker.",
+    "rg24": "183 kapitelbaserade kort, inklusive 10 användbara ord som återkommer. UTF-8-filen i TSV-format har importrubriker och unika framsidor. Importera korten som Basic-anteckningar i Anki.",
+    "rg25": "30 viktiga händelser som binds samman av orsak och verkan genom bearbetningen. Innehåller avslöjanden.",
+    "rg26": "Följ personernas mål och lojaliteter och hur information sprids mellan dem.",
+    "rg27": "Illustrerad A4-pdf på 19 sidor: uppgifter för alla 30 kapitel, anteckningar, reflektioner om personerna och en egen ordbank.",
+    "rg28": "Använd resurserna tillsammans med boken",
+    "rg29": "Gå först igenom berättelsens ord och uttryck i boken. Läs sedan kapitlet utan avbrott, lyssna på den spanska inspelningen, besvara bokens frågor på spanska och gå tillbaka till svåra uttryck. Importera bara ord som du har nytta av till Anki.",
+    "rg30": "B2 är ett redaktionellt läsmål med stöd, inte ett officiellt intyg. Den fullständiga engelska översättningen finns i boken, inte på webbplatsen."
   },
   "ja": {
     "anki": "Anki・単語カード",
@@ -449,7 +549,17 @@ window.ReaderLanguageData = {
     "signup": "登録は不要です。",
     "speed": "再生速度",
     "started": "途中",
-    "timeline": "対立の年表"
+    "timeline": "対立の年表",
+    "rg21": "出版社が提供した30本の音声を、本の章と同じ順番で並べています。音声は Internet Archive から配信され、この GitHub リポジトリには保存されていません。",
+    "rg22": "無料の学習資料が5種類あります。ファイルを選んでダウンロードするか、対話型の読書ガイドを開いてください。",
+    "rg23": "スペイン語の原稿から選んだ183の語句を章ごとに分類しています。複数章に登場する語句、英語の意味、正確な章の見出しを収録しています。",
+    "rg24": "章別のカード183枚。繰り返し登場する有用な10語を含みます。UTF-8 の TSV ファイルには取り込み用のヘッダーがあり、カードの表面は重複しません。Anki に「基本」タイプのノートとして取り込んでください。",
+    "rg25": "翻案を通して、原因と結果でつながる30の重要な場面をたどります（ネタバレあり）。",
+    "rg26": "登場人物の目的や誰に味方するか、情報がどう伝わるかを確認します。",
+    "rg27": "全19ページのイラスト入り A4 PDF：全30章の練習、メモ、登場人物について考える課題、自分用の単語帳。",
+    "rg28": "本と学習資料を併用する",
+    "rg29": "まず本で物語の語句を確認し、章を通して読みます。次にスペイン語の音声を聞き、本の質問にスペイン語で答え、難しかった表現を見直します。Anki には役に立つ語だけを取り込んでください。",
+    "rg30": "B2 は補助教材を使った読解の編集上の目標であり、公式認定ではありません。完全な英訳はこのサイトではなく、本に収録されています。"
   },
   "nb": {
     "anki": "Anki / Øvingskort",
@@ -490,7 +600,17 @@ window.ReaderLanguageData = {
     "signup": "Ingen registrering nødvendig.",
     "speed": "Avspillingshastighet",
     "started": "Påbegynt",
-    "timeline": "Tidslinje over konfliktene"
+    "timeline": "Tidslinje over konfliktene",
+    "rg21": "30 lydopptak levert av forlaget, i samme rekkefølge som kapitlene i boka. Lyden strømmes fra Internet Archive og lagres ikke i dette GitHub-repositoriet.",
+    "rg22": "Fem gratis læremidler. Velg en fil å laste ned eller åpne de interaktive leseveiledningene.",
+    "rg23": "183 ord og uttrykk fra det spanske manuset med merkelapper for kapittel. Her finner du ord som går igjen, engelske betydninger og nøyaktige kapitteltitler.",
+    "rg24": "183 kort knyttet til bestemte kapitler, blant dem 10 nyttige ord som går igjen. UTF-8-filen i TSV-format har importoverskrifter og unike forsider. Importer kortene som Basic-notater i Anki.",
+    "rg25": "30 viktige hendelser i bearbeidingen koblet sammen gjennom årsak og virkning. Inneholder avsløringer.",
+    "rg26": "Følg målene, lojalitetene og hvordan informasjon sprer seg mellom personene.",
+    "rg27": "Illustrert A4-PDF på 19 sider: aktiviteter til alle 30 kapitlene, notater, refleksjon om personene og en egen ordbank.",
+    "rg28": "Bruk læremidlene sammen med boka",
+    "rg29": "Se først på ordene og uttrykkene fra fortellingen i boka. Les deretter kapitlet uten avbrudd, lytt til det spanske opptaket, svar på spørsmålene i boka på spansk og gå tilbake til vanskelige uttrykk. Importer bare ord du har nytte av, til Anki.",
+    "rg30": "B2 er et redaksjonelt mål for lesing med støtte, ikke en offisiell sertifisering. Hele den engelske oversettelsen står i boka, ikke på dette nettstedet."
   },
   "pl": {
     "anki": "Anki / Fiszki",
@@ -531,7 +651,17 @@ window.ReaderLanguageData = {
     "signup": "Rejestracja nie jest wymagana.",
     "speed": "Prędkość odtwarzania",
     "started": "W trakcie",
-    "timeline": "Chronologia konfliktów"
+    "timeline": "Chronologia konfliktów",
+    "rg21": "30 nagrań udostępnionych przez wydawcę w kolejności rozdziałów książki. Nagrania są odtwarzane z Internet Archive i nie są przechowywane w tym repozytorium GitHub.",
+    "rg22": "Pięć bezpłatnych materiałów do nauki. Wybierz plik do pobrania lub otwórz interaktywne przewodniki po lekturze.",
+    "rg23": "183 słowa i wyrażenia z hiszpańskiego maszynopisu, oznaczone według rozdziałów. Uwzględniono powracające słowa, angielskie znaczenia i dokładne tytuły rozdziałów.",
+    "rg24": "183 fiszki przypisane do poszczególnych rozdziałów, w tym 10 przydatnych słów powracających w tekście. Plik TSV w UTF-8 ma nagłówki importu i niepowtarzalne przody kart. Zaimportuj karty do Anki jako notatki typu Basic.",
+    "rg25": "30 kluczowych momentów powiązanych przyczynowo i skutkowo w całej adaptacji. Zawiera spoilery.",
+    "rg26": "Śledź cele, lojalność i obieg informacji między bohaterami.",
+    "rg27": "Ilustrowany PDF A4 (19 stron): ćwiczenia do wszystkich 30 rozdziałów, notatki, refleksje o bohaterach i własny bank słownictwa.",
+    "rg28": "Korzystaj z materiałów razem z książką",
+    "rg29": "Najpierw zapoznaj się ze słowami i wyrażeniami w książce. Potem przeczytaj rozdział bez przerwy, posłuchaj hiszpańskiego nagrania, odpowiedz po hiszpańsku na pytania z książki i wróć do trudnych wyrażeń. Importuj do Anki tylko te słowa, które Ci się przydadzą.",
+    "rg30": "B2 to redakcyjny cel czytania ze wsparciem, nie oficjalny certyfikat. Pełne angielskie tłumaczenie znajduje się w książce, nie na tej stronie."
   },
   "da": {
     "anki": "Anki / Huskekort",
@@ -572,7 +702,17 @@ window.ReaderLanguageData = {
     "signup": "Ingen tilmelding nødvendig.",
     "speed": "Afspilningshastighed",
     "started": "I gang",
-    "timeline": "Tidslinje over konflikterne"
+    "timeline": "Tidslinje over konflikterne",
+    "rg21": "30 optagelser fra udgiveren, i samme rækkefølge som bogens kapitler. Lyden afspilles fra Internet Archive og ligger ikke i dette GitHub-repository.",
+    "rg22": "Fem gratis læringsressourcer. Vælg en fil at downloade, eller åbn de interaktive læsevejledninger.",
+    "rg23": "183 ord og udtryk fra det spanske manuskript, mærket efter kapitel. Omfatter tilbagevendende ord, engelske betydninger og nøjagtige kapiteloverskrifter.",
+    "rg24": "183 kort til de enkelte kapitler, heraf 10 nyttige ord, der vender tilbage. TSV-filen i UTF-8 har importoverskrifter og unikke forsider. Importér kortene som Basic-noter i Anki.",
+    "rg25": "30 nøglebegivenheder i bearbejdningen, forbundet gennem årsag og virkning. Indeholder spoilere.",
+    "rg26": "Følg personernes mål og loyaliteter, og se, hvordan oplysningerne spredes mellem dem.",
+    "rg27": "Illustreret A4-pdf på 19 sider: aktiviteter til alle 30 kapitler, noter, refleksioner om personerne og en egen ordbank.",
+    "rg28": "Brug materialerne sammen med bogen",
+    "rg29": "Se først på fortællingens ord og udtryk i bogen. Læs derefter kapitlet uden afbrydelser, lyt til den spanske optagelse, besvar bogens spørgsmål på spansk, og vend tilbage til de svære udtryk. Importér kun de ord til Anki, som du har brug for.",
+    "rg30": "B2 er et redaktionelt mål for læsning med støtte, ikke et officielt certifikat. Hele den engelske oversættelse står i bogen, ikke på dette websted."
   },
   "fi": {
     "anki": "Anki / Muistikortit",
@@ -613,6 +753,16 @@ window.ReaderLanguageData = {
     "signup": "Rekisteröitymistä ei tarvita.",
     "speed": "Toistonopeus",
     "started": "Kesken",
-    "timeline": "Ristiriitojen aikajana"
+    "timeline": "Ristiriitojen aikajana",
+    "rg21": "30 kustantajan toimittamaa äänitettä kirjan lukujen mukaisessa järjestyksessä. Äänitteet toistetaan Internet Archivesta, eikä niitä ole tallennettu tähän GitHub-tietovarastoon.",
+    "rg22": "Viisi maksutonta opiskelumateriaalia. Valitse ladattava tiedosto tai avaa interaktiiviset lukuoppaat.",
+    "rg23": "183 espanjankielisestä käsikirjoituksesta poimittua ja lukujen mukaan merkittyä sanaa ja ilmausta. Mukana on toistuvia sanoja, englanninkieliset merkitykset ja lukujen täsmälliset otsikot.",
+    "rg24": "183 lukukohtaista korttia, mukana 10 hyödyllistä toistuvaa sanaa. UTF-8-koodatussa TSV-tiedostossa on tuontiotsikot ja yksilölliset korttien etupuolet. Tuo kortit Ankiin Basic-muistiinpanoina.",
+    "rg25": "30 sovituksen käännekohtaa, joita yhdistävät syyt ja seuraukset. Sisältää juonipaljastuksia.",
+    "rg26": "Seuraa henkilöiden tavoitteita, sitä, kenelle he ovat uskollisia, ja tiedon kulkua heidän välillään.",
+    "rg27": "Kuvitettu 19-sivuinen A4-PDF: tehtäviä kaikkiin 30 lukuun, muistiinpanoja, henkilöhahmojen pohdintaa ja henkilökohtainen sanapankki.",
+    "rg28": "Käytä materiaaleja kirjan rinnalla",
+    "rg29": "Tutustu ensin kirjan sanoihin ja ilmauksiin. Lue sitten luku keskeytyksettä, kuuntele espanjankielinen äänite, vastaa kirjan kysymyksiin espanjaksi ja kertaa vaikeat ilmaukset. Tuo Ankiin vain sinulle hyödylliset sanat.",
+    "rg30": "B2 on toimituksen asettama tuetun lukemisen tavoite, ei virallinen todistus. Koko englanninkielinen käännös on kirjassa, ei tällä sivustolla."
   }
 };
