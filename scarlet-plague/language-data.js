@@ -109,7 +109,10 @@ window.ReaderLanguageData = {
     "faqAnki2": "In Anki’s import screen, choose the file and a note type with Front and Back fields, such as Basic.",
     "faqAnki3": "Use Tab as the field separator; map the first column to Front and the second to Back.",
     "faqAnki4": "Check the preview shows accented Spanish correctly and 53 notes before importing.",
-    "faqAnkiText": "This is a text import file, not an .apkg deck."
+    "faqAnkiText": "This is a text import file, not an .apkg deck.",
+    "faqPrintBody": "Open the printable reading companion, timeline or character map and choose Print / Save as PDF. Answers in the reading companion are in a separate section and stay hidden until opened. Open an answer panel before printing only if you want its answers included.",
+    "faqAudioBody": "Use its Open MP3 link or open the Internet Archive collection. A separate player or saving the MP3 may help when your browser cannot stream it. These external recordings need an internet connection until downloaded.",
+    "faqGrammarBody": "The grammar explanations, extended exercises, answer key and full English support translation are in the book. This website provides the Spanish chapter recordings and supplementary study tools. Use the English support after your first reading in Spanish."
   },
   "es": {
     "auto": "Automático",
@@ -220,7 +223,10 @@ window.ReaderLanguageData = {
     "faqAnki2": "En la pantalla de importación de Anki, elige el archivo y un tipo de nota con los campos Front y Back, como Basic.",
     "faqAnki3": "Usa la tabulación como separador de campos. Asigna la primera columna a Front y la segunda a Back.",
     "faqAnki4": "Antes de importar, comprueba que la vista previa muestra correctamente las tildes del español y que aparecen 53 notas.",
-    "faqAnkiText": "Es un archivo de texto para importar, no un mazo .apkg."
+    "faqAnkiText": "Es un archivo de texto para importar, no un mazo .apkg.",
+    "faqPrintBody": "Abre la guía de lectura imprimible, la cronología o el mapa de personajes y elige Imprimir / Guardar como PDF. En la guía, las respuestas están en una sección aparte y permanecen ocultas hasta que la abras. Abre un panel de respuestas antes de imprimir solo si quieres incluirlas.",
+    "faqAudioBody": "Usa el enlace Abrir MP3 o abre la colección en Internet Archive. Si tu navegador no puede reproducirlo en línea, prueba con otro reproductor o guarda el MP3. Estas grabaciones externas requieren conexión a internet hasta que se descargan.",
+    "faqGrammarBody": "El libro incluye las explicaciones de gramática, los ejercicios ampliados, las soluciones y la traducción completa de apoyo al inglés. En esta web encontrarás las grabaciones de los capítulos en español y herramientas de estudio complementarias. Usa el apoyo en inglés después de tu primera lectura en español."
   },
   "ca": {
     "auto": "Automàtic",
@@ -331,7 +337,10 @@ window.ReaderLanguageData = {
     "faqAnki2": "A la pantalla d’importació d’Anki, tria el fitxer i un tipus de nota amb els camps Front i Back, com ara Basic.",
     "faqAnki3": "Fes servir la tabulació com a separador de camps. Assigna la primera columna a Front i la segona a Back.",
     "faqAnki4": "Abans d’importar, comprova que la previsualització mostra correctament els accents del castellà i que hi ha 53 notes.",
-    "faqAnkiText": "És un fitxer de text per importar, no una baralla .apkg."
+    "faqAnkiText": "És un fitxer de text per importar, no una baralla .apkg.",
+    "faqPrintBody": "Obre la guia de lectura imprimible, la cronologia o el mapa de personatges i tria Imprimeix / Desa com a PDF. Les respostes de la guia són en una secció a part i queden amagades fins que l’obres. Obre un panell de respostes abans d’imprimir només si les vols incloure.",
+    "faqAudioBody": "Fes servir l’enllaç Obre l’MP3 o obre la col·lecció d’Internet Archive. Si el navegador no el pot reproduir en línia, prova un altre reproductor o desa l’MP3. Aquests enregistraments externs requereixen connexió a internet fins que es descarreguen.",
+    "faqGrammarBody": "El llibre inclou les explicacions de gramàtica, els exercicis ampliats, les solucions i la traducció completa de suport a l’anglès. Al web hi trobaràs els enregistraments dels capítols en castellà i eines d’estudi complementàries. Fes servir el suport en anglès després de la primera lectura en castellà."
   },
   "de": {
     "auto": "Automatisch",
@@ -442,7 +451,10 @@ window.ReaderLanguageData = {
     "faqAnki2": "Wähle im Anki-Importdialog die Datei und einen Notiztyp mit den Feldern Front und Back, etwa Basic.",
     "faqAnki3": "Verwende einen Tabulator als Feldtrennzeichen. Ordne die erste Spalte Front und die zweite Back zu.",
     "faqAnki4": "Prüfe vor dem Import, ob die Vorschau spanische Akzente richtig anzeigt und 53 Notizen enthält.",
-    "faqAnkiText": "Dies ist eine Textdatei zum Importieren, kein .apkg-Stapel."
+    "faqAnkiText": "Dies ist eine Textdatei zum Importieren, kein .apkg-Stapel.",
+    "faqPrintBody": "Öffne die druckbare Lesehilfe, die Zeitleiste oder die Figurenübersicht und wähle Drucken / Als PDF speichern. Die Antworten in der Lesehilfe stehen in einem gesonderten Bereich und bleiben verborgen, bis du ihn öffnest. Öffne einen Antwortbereich vor dem Drucken nur, wenn du die Antworten mitdrucken möchtest.",
+    "faqAudioBody": "Nutze den Link MP3 öffnen oder öffne die Sammlung im Internet Archive. Falls der Browser nicht streamen kann, kann ein anderer Player oder das Speichern der MP3 helfen. Die externen Aufnahmen benötigen bis zum Download eine Internetverbindung.",
+    "faqGrammarBody": "Grammatikerklärungen, vertiefende Übungen, Lösungen und die vollständige englische Begleitübersetzung stehen im Buch. Diese Website bietet die spanischen Kapitelaufnahmen und zusätzliche Lernhilfen. Nutze die englische Unterstützung nach dem ersten Lesen auf Spanisch."
   },
   "fr": {
     "auto": "Automatique",
@@ -553,7 +565,10 @@ window.ReaderLanguageData = {
     "faqAnki2": "Dans l’écran d’importation d’Anki, choisissez le fichier et un type de note avec les champs Front et Back, par exemple Basic.",
     "faqAnki3": "Choisissez la tabulation comme séparateur de champs. Associez la première colonne à Front et la deuxième à Back.",
     "faqAnki4": "Avant l’importation, vérifiez que les accents espagnols s’affichent correctement et que l’aperçu compte 53 notes.",
-    "faqAnkiText": "C’est un fichier texte à importer, pas un paquet .apkg."
+    "faqAnkiText": "C’est un fichier texte à importer, pas un paquet .apkg.",
+    "faqPrintBody": "Ouvrez le guide de lecture imprimable, la chronologie ou la carte des personnages, puis choisissez Imprimer / Enregistrer en PDF. Les réponses du guide sont dans une section distincte qui reste masquée tant qu’elle n’est pas ouverte. Ouvrez un panneau de réponses avant d’imprimer seulement si vous voulez les inclure.",
+    "faqAudioBody": "Utilisez le lien Ouvrir le MP3 ou ouvrez la collection d’Internet Archive. Si votre navigateur ne peut pas lire l’audio en ligne, essayez un autre lecteur ou enregistrez le MP3. Ces enregistrements externes nécessitent une connexion Internet tant qu’ils ne sont pas téléchargés.",
+    "faqGrammarBody": "Les explications grammaticales, les exercices approfondis, le corrigé et la traduction anglaise intégrale figurent dans le livre. Ce site propose les enregistrements des chapitres en espagnol et des outils d’étude complémentaires. Consultez l’aide en anglais après votre première lecture en espagnol."
   },
   "it": {
     "auto": "Automatico",
@@ -664,7 +679,10 @@ window.ReaderLanguageData = {
     "faqAnki2": "Nella schermata di importazione di Anki scegli il file e un tipo di nota con i campi Front e Back, come Basic.",
     "faqAnki3": "Usa la tabulazione come separatore. Associa la prima colonna a Front e la seconda a Back.",
     "faqAnki4": "Prima di importare, verifica che l’anteprima mostri correttamente gli accenti spagnoli e 53 note.",
-    "faqAnkiText": "È un file di testo da importare, non un mazzo .apkg."
+    "faqAnkiText": "È un file di testo da importare, non un mazzo .apkg.",
+    "faqPrintBody": "Apri la guida di lettura stampabile, la cronologia o la mappa dei personaggi e scegli Stampa / Salva come PDF. Nella guida le risposte sono in una sezione a parte e restano nascoste finché non la apri. Apri un pannello delle risposte prima di stampare solo se vuoi includerle.",
+    "faqAudioBody": "Usa il link Apri MP3 oppure apri la raccolta su Internet Archive. Se il browser non riesce a riprodurre l’audio in streaming, prova un altro lettore o salva il file MP3. Per queste registrazioni esterne serve una connessione a Internet finché non le scarichi.",
+    "faqGrammarBody": "Le spiegazioni grammaticali, gli esercizi di approfondimento, le soluzioni e la traduzione inglese integrale di supporto si trovano nel libro. Questo sito offre le registrazioni dei capitoli in spagnolo e strumenti di studio integrativi. Usa l’aiuto in inglese dopo la prima lettura in spagnolo."
   },
   "pt-BR": {
     "auto": "Automático",
@@ -775,7 +793,10 @@ window.ReaderLanguageData = {
     "faqAnki2": "Na tela de importação do Anki, escolha o arquivo e um tipo de nota com campos Front e Back, como Basic.",
     "faqAnki3": "Use a tabulação como separador de campos. Associe a primeira coluna a Front e a segunda a Back.",
     "faqAnki4": "Antes de importar, confira se a prévia exibe corretamente os acentos do espanhol e mostra 53 notas.",
-    "faqAnkiText": "É um arquivo de texto para importar, não um baralho .apkg."
+    "faqAnkiText": "É um arquivo de texto para importar, não um baralho .apkg.",
+    "faqPrintBody": "Abra o guia de leitura para imprimir, a linha do tempo ou o mapa de personagens e escolha Imprimir / Salvar como PDF. As respostas do guia estão em uma seção separada e ficam ocultas até você abri-la. Abra um painel de respostas antes de imprimir só se quiser incluí-las.",
+    "faqAudioBody": "Use o link Abrir MP3 ou abra a coleção do Internet Archive. Se o navegador não conseguir reproduzir o áudio online, tente outro player ou salve o MP3. Essas gravações externas precisam de conexão à internet até serem baixadas.",
+    "faqGrammarBody": "As explicações de gramática, os exercícios complementares, o gabarito e a tradução integral de apoio em inglês estão no livro. Este site oferece as gravações dos capítulos em espanhol e ferramentas de estudo suplementares. Use o apoio em inglês depois da primeira leitura em espanhol."
   },
   "pt-PT": {
     "auto": "Automático",
@@ -886,7 +907,10 @@ window.ReaderLanguageData = {
     "faqAnki2": "No ecrã de importação do Anki, escolhe o ficheiro e um tipo de nota com os campos Front e Back, como Basic.",
     "faqAnki3": "Usa a tabulação como separador dos campos. Associa a primeira coluna a Front e a segunda a Back.",
     "faqAnki4": "Antes de importar, confirma que a pré-visualização apresenta corretamente os acentos do espanhol e 53 notas.",
-    "faqAnkiText": "É um ficheiro de texto para importação, não um baralho .apkg."
+    "faqAnkiText": "É um ficheiro de texto para importação, não um baralho .apkg.",
+    "faqPrintBody": "Abre o guia de leitura para impressão, a cronologia ou o mapa de personagens e escolhe Imprimir / Guardar como PDF. As respostas do guia estão numa secção separada e ficam ocultas até a abrires. Abre um painel de respostas antes de imprimir apenas se as quiseres incluir.",
+    "faqAudioBody": "Usa a ligação Abrir MP3 ou abre a coleção de Internet Archive. Se o navegador não conseguir reproduzir o áudio em linha, experimenta outro leitor ou guarda o MP3. Estas gravações externas precisam de ligação à Internet até serem descarregadas.",
+    "faqGrammarBody": "As explicações de gramática, os exercícios complementares, as soluções e a tradução integral de apoio em inglês estão no livro. Este sítio disponibiliza as gravações dos capítulos em espanhol e ferramentas de estudo adicionais. Usa o apoio em inglês depois da primeira leitura em espanhol."
   },
   "nl": {
     "auto": "Automatisch",
@@ -997,7 +1021,10 @@ window.ReaderLanguageData = {
     "faqAnki2": "Kies in het importscherm van Anki het bestand en een notitietype met de velden Front en Back, zoals Basic.",
     "faqAnki3": "Gebruik Tab als veldscheidingsteken. Koppel de eerste kolom aan Front en de tweede aan Back.",
     "faqAnki4": "Controleer vóór het importeren of de Spaanse accenten juist worden getoond en of het voorbeeld 53 notities bevat.",
-    "faqAnkiText": "Dit is een tekstbestand om te importeren, geen .apkg-stapel."
+    "faqAnkiText": "Dit is een tekstbestand om te importeren, geen .apkg-stapel.",
+    "faqPrintBody": "Open de afdrukbare leesgids, tijdlijn of personagekaart en kies Afdrukken / Opslaan als pdf. De antwoorden in de leesgids staan apart en blijven verborgen totdat je ze opent. Open vóór het afdrukken alleen een antwoordpaneel als je de antwoorden wilt opnemen.",
+    "faqAudioBody": "Gebruik de link MP3 openen of open de collectie op Internet Archive. Als je browser de opname niet kan streamen, probeer dan een andere speler of sla de MP3 op. Voor deze externe opnamen heb je internet nodig totdat ze zijn gedownload.",
+    "faqGrammarBody": "De grammaticale uitleg, uitgebreidere oefeningen, antwoorden en volledige Engelse vertaling staan in het boek. Deze website biedt de hoofdstukopnamen in het Spaans en aanvullende studiehulpmiddelen. Gebruik de Engelse ondersteuning nadat je het Spaans een eerste keer hebt gelezen."
   },
   "sv": {
     "auto": "Automatiskt",
@@ -1108,7 +1135,10 @@ window.ReaderLanguageData = {
     "faqAnki2": "Välj filen och en anteckningstyp med fälten Front och Back i Ankis importvy, till exempel Basic.",
     "faqAnki3": "Använd tabb som fältavgränsare. Koppla den första kolumnen till Front och den andra till Back.",
     "faqAnki4": "Kontrollera före importen att förhandsvisningen visar de spanska accenttecknen rätt och innehåller 53 anteckningar.",
-    "faqAnkiText": "Det här är en textfil för import, inte en kortlek i .apkg-format."
+    "faqAnkiText": "Det här är en textfil för import, inte en kortlek i .apkg-format.",
+    "faqPrintBody": "Öppna den utskrivbara läsguiden, tidslinjen eller personkartan och välj Skriv ut / Spara som PDF. Svaren i läsguiden ligger i ett separat avsnitt och visas först när du öppnar det. Öppna en svarspanel före utskrift bara om du vill ha med svaren.",
+    "faqAudioBody": "Använd länken Öppna MP3 eller öppna samlingen på Internet Archive. Om webbläsaren inte kan strömma ljudet, prova en annan spelare eller spara MP3-filen. De externa inspelningarna kräver internetanslutning tills de laddats ner.",
+    "faqGrammarBody": "Grammatikförklaringarna, de fördjupande övningarna, facit och den fullständiga engelska stödöversättningen finns i boken. Här finns de spanska kapitelinspelningarna och kompletterande studieverktyg. Använd det engelska stödet efter den första läsningen på spanska."
   },
   "ja": {
     "auto": "自動",
@@ -1219,7 +1249,10 @@ window.ReaderLanguageData = {
     "faqAnki2": "Ankiの読み込み画面でファイルを選び、Basicなど、FrontとBackを持つノートタイプを指定します。",
     "faqAnki3": "区切り文字にタブを指定し、1列目をFront、2列目をBackに割り当てます。",
     "faqAnki4": "読み込む前に、プレビューでスペイン語のアクセント記号が正しく表示され、ノートが53件あることを確認します。",
-    "faqAnkiText": "読み込み用のテキストファイルで、.apkgデッキではありません。"
+    "faqAnkiText": "読み込み用のテキストファイルで、.apkgデッキではありません。",
+    "faqPrintBody": "印刷用読書ガイド、年表、人物相関図のいずれかを開き、印刷／PDFとして保存を選びます。読書ガイドの解答は別欄にあり、開くまで表示されません。解答も含めたい場合にだけ、印刷前に解答欄を開いてください。",
+    "faqAudioBody": "MP3を開くリンクを使うか、Internet Archiveのコレクションを開いてください。ブラウザーで再生できない場合は、別のプレーヤーを使うか、MP3を保存してみてください。外部の音声は、ダウンロードが済むまでインターネット接続が必要です。",
+    "faqGrammarBody": "文法解説、発展問題、解答、英語の全訳は本に収録されています。このサイトでは、スペイン語の章別音声と補助教材を利用できます。まずスペイン語で読み、その後に英語の補助を使いましょう。"
   },
   "nb": {
     "auto": "Automatisk",
@@ -1330,7 +1363,10 @@ window.ReaderLanguageData = {
     "faqAnki2": "Velg filen og en notattype med feltene Front og Back i importvinduet i Anki, for eksempel Basic.",
     "faqAnki3": "Bruk tabulator som skilletegn. Koble første kolonne til Front og andre kolonne til Back.",
     "faqAnki4": "Før du importerer, sjekk at forhåndsvisningen viser spanske aksenttegn korrekt og inneholder 53 notater.",
-    "faqAnkiText": "Dette er en tekstfil til import, ikke en kortstokk i .apkg-format."
+    "faqAnkiText": "Dette er en tekstfil til import, ikke en kortstokk i .apkg-format.",
+    "faqPrintBody": "Åpne den utskriftsvennlige leseguiden, tidslinjen eller personkartet og velg Skriv ut / Lagre som PDF. Svarene i leseguiden ligger i en egen del og vises først når du åpner den. Åpne et svarfelt før utskrift bare hvis du vil ha med svarene.",
+    "faqAudioBody": "Bruk lenken Åpne MP3, eller åpne samlingen på Internet Archive. Hvis nettleseren ikke kan strømme lyden, kan du prøve en annen spiller eller lagre MP3-filen. Disse eksterne opptakene krever nettilkobling frem til de er lastet ned.",
+    "faqGrammarBody": "Grammatikkforklaringene, de utvidede øvelsene, fasiten og den fullstendige engelske støtteoversettelsen finnes i boka. Dette nettstedet tilbyr de spanske kapittelopptakene og supplerende studieverktøy. Bruk den engelske støtten etter den første lesingen på spansk."
   },
   "pl": {
     "auto": "Automatycznie",
@@ -1441,7 +1477,10 @@ window.ReaderLanguageData = {
     "faqAnki2": "W oknie importu Anki wybierz plik i typ notatki z polami Front i Back, np. Basic.",
     "faqAnki3": "Ustaw tabulator jako separator pól. Przypisz pierwszą kolumnę do Front, a drugą do Back.",
     "faqAnki4": "Przed importem sprawdź, czy podgląd poprawnie wyświetla hiszpańskie znaki diakrytyczne i zawiera 53 notatki.",
-    "faqAnkiText": "To plik tekstowy do importu, a nie talia .apkg."
+    "faqAnkiText": "To plik tekstowy do importu, a nie talia .apkg.",
+    "faqPrintBody": "Otwórz przewodnik do druku, oś czasu lub mapę postaci i wybierz Drukuj / Zapisz jako PDF. Odpowiedzi w przewodniku znajdują się w osobnej sekcji, ukrytej do chwili otwarcia. Otwórz panel odpowiedzi przed drukowaniem tylko wtedy, gdy chcesz je uwzględnić.",
+    "faqAudioBody": "Użyj linku Otwórz MP3 lub otwórz kolekcję w Internet Archive. Jeśli przeglądarka nie odtwarza nagrania online, wypróbuj inny odtwarzacz lub zapisz MP3. Do pobrania tych zewnętrznych nagrań potrzebujesz połączenia z Internetem.",
+    "faqGrammarBody": "Objaśnienia gramatyczne, rozszerzone ćwiczenia, klucz odpowiedzi i pełne tłumaczenie pomocnicze na angielski znajdują się w książce. Na stronie są hiszpańskie nagrania rozdziałów i dodatkowe narzędzia do nauki. Skorzystaj z pomocy po angielsku po pierwszej lekturze po hiszpańsku."
   },
   "da": {
     "auto": "Automatisk",
@@ -1552,7 +1591,10 @@ window.ReaderLanguageData = {
     "faqAnki2": "Vælg filen og en notetype med felterne Front og Back i Ankis importvindue, f.eks. Basic.",
     "faqAnki3": "Brug tabulator som feltseparator. Knyt første kolonne til Front og anden kolonne til Back.",
     "faqAnki4": "Kontrollér før importen, at forhåndsvisningen viser de spanske accenttegn korrekt, og at der er 53 noter.",
-    "faqAnkiText": "Det er en tekstfil til import, ikke et kortsæt i .apkg-format."
+    "faqAnkiText": "Det er en tekstfil til import, ikke et kortsæt i .apkg-format.",
+    "faqPrintBody": "Åbn den udskriftsvenlige læseguide, tidslinjen eller personkortet, og vælg Udskriv / Gem som PDF. Svarene i læseguiden ligger i et separat afsnit og vises først, når du åbner det. Åbn kun et svarpanel før udskrift, hvis du vil have svarene med.",
+    "faqAudioBody": "Brug linket Åbn MP3, eller åbn samlingen på Internet Archive. Hvis browseren ikke kan streame lyden, kan du prøve en anden afspiller eller gemme MP3-filen. Disse eksterne optagelser kræver internetforbindelse, indtil de er downloadet.",
+    "faqGrammarBody": "Grammatikforklaringerne, de uddybende øvelser, facit og den fulde engelske støtteoversættelse findes i bogen. Her finder du de spanske kapiteloptagelser og supplerende studieværktøjer. Brug den engelske støtte efter første gennemlæsning på spansk."
   },
   "fi": {
     "auto": "Automaattinen",
@@ -1663,6 +1705,9 @@ window.ReaderLanguageData = {
     "faqAnki2": "Valitse Ankin tuontinäkymässä tiedosto ja muistilapputyyppi, jossa on Front- ja Back-kentät, esimerkiksi Basic.",
     "faqAnki3": "Käytä sarkainta kenttäerottimena. Yhdistä ensimmäinen sarake Front-kenttään ja toinen Back-kenttään.",
     "faqAnki4": "Tarkista ennen tuontia, että esikatselu näyttää espanjan tarkkeet oikein ja että muistiinpanoja on 53.",
-    "faqAnkiText": "Tämä on tuontiin tarkoitettu tekstitiedosto, ei .apkg-pakka."
+    "faqAnkiText": "Tämä on tuontiin tarkoitettu tekstitiedosto, ei .apkg-pakka.",
+    "faqPrintBody": "Avaa tulostettava lukuopas, aikajana tai henkilökartta ja valitse Tulosta / Tallenna PDF-muodossa. Lukuoppaan vastaukset ovat erillisessä osiossa ja tulevat näkyviin vasta, kun avaat sen. Avaa vastauspaneeli ennen tulostamista vain, jos haluat vastaukset mukaan.",
+    "faqAudioBody": "Käytä Avaa MP3 -linkkiä tai avaa kokoelma Internet Archivessa. Jos selaimesi ei toista ääntä verkosta, kokeile toista soitinta tai tallenna MP3-tiedosto. Ulkoiset tallenteet vaativat verkkoyhteyden, kunnes ne on ladattu.",
+    "faqGrammarBody": "Kielioppiselitykset, laajemmat harjoitukset, vastaukset ja täydellinen englanninkielinen tukikäännös ovat kirjassa. Tällä sivustolla ovat espanjankieliset lukutallenteet ja täydentävät opiskeluvälineet. Käytä englanninkielistä tukea luettuasi ensin espanjaksi."
   }
 };
