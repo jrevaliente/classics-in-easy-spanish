@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html><html lang="en-US"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>The Gold-Bug in Easy Spanish — B1 Companion</title>
 <meta name="description" content="Spanish audio and study resources for The Gold-Bug in Easy Spanish — B1.">
 <style>
@@ -10,29 +10,71 @@ header{display:grid;grid-template-columns:220px 1fr;gap:30px;align-items:center}
 .track{padding:15px 0;border-bottom:1px solid #ddd}.track-title{display:block;margin-bottom:9px}.load{font:inherit;font-weight:bold;background:var(--gold);border:2px solid var(--red);padding:8px 12px;cursor:pointer}.load:disabled{opacity:.65;cursor:wait}.status{margin-left:10px;font-size:.9rem}audio{width:100%;margin-top:8px}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{border:1px solid #c8bda8;padding:16px;background:white}a{color:var(--red);font-weight:bold}
 @media(max-width:700px){header{grid-template-columns:1fr}.cover{max-width:230px}.grid{grid-template-columns:1fr}}
-</style></head><body><div class="wrap"><header><img class="cover" src="./assets/cover-fixed.webp?v=4" alt="The Gold-Bug in Easy Spanish — B1 book cover"><div><div class="eyebrow">Classics in Easy Spanish</div>
-<h1>The Gold-Bug<br><span style="color:var(--red)">in Easy Spanish</span></h1><div class="badge">B1 · SPANISH FROM SPAIN</div>
-<p>Spanish audio and study resources for the Easy Spanish pedagogical retelling.</p><p><b>Edgar Allan Poe</b><br>Adapted by Jose Revaliente</p></div></header>
-<section><h2>Spanish Audio</h2><p>Listen while reading the corresponding chapter in the book. Audio loads only when you choose a chapter.</p>
-<div class="track" data-chapter="1"><b class="track-title">Chapter 1 — El escarabajo de oro</b><button class="load" type="button">Load audio</button><span class="status" aria-live="polite"></span><audio controls preload="none" hidden></audio></div>
-<div class="track" data-chapter="2"><b class="track-title">Chapter 2 — La carta de Legrand</b><button class="load" type="button">Load audio</button><span class="status" aria-live="polite"></span><audio controls preload="none" hidden></audio></div>
-<div class="track" data-chapter="3"><b class="track-title">Chapter 3 — Una expedición nocturna</b><button class="load" type="button">Load audio</button><span class="status" aria-live="polite"></span><audio controls preload="none" hidden></audio></div>
-<div class="track" data-chapter="4"><b class="track-title">Chapter 4 — El cráneo en el árbol</b><button class="load" type="button">Load audio</button><span class="status" aria-live="polite"></span><audio controls preload="none" hidden></audio></div>
-<div class="track" data-chapter="5"><b class="track-title">Chapter 5 — El primer hoyo</b><button class="load" type="button">Load audio</button><span class="status" aria-live="polite"></span><audio controls preload="none" hidden></audio></div>
-<div class="track" data-chapter="6"><b class="track-title">Chapter 6 — El tesoro</b><button class="load" type="button">Load audio</button><span class="status" aria-live="polite"></span><audio controls preload="none" hidden></audio></div>
-<div class="track" data-chapter="7"><b class="track-title">Chapter 7 — El secreto del pergamino</b><button class="load" type="button">Load audio</button><span class="status" aria-live="polite"></span><audio controls preload="none" hidden></audio></div>
-<div class="track" data-chapter="8"><b class="track-title">Chapter 8 — El mensaje cifrado</b><button class="load" type="button">Load audio</button><span class="status" aria-live="polite"></span><audio controls preload="none" hidden></audio></div>
-<div class="track" data-chapter="9"><b class="track-title">Chapter 9 — La silla del diablo</b><button class="load" type="button">Load audio</button><span class="status" aria-live="polite"></span><audio controls preload="none" hidden></audio></div>
+/* Reader preferences share the palette without moving existing links. */
+.reader-preferences{display:flex;justify-content:flex-end;gap:8px;flex-wrap:wrap;margin:0 0 16px}
+.reader-preferences button,.reader-preferences select{font:inherit;min-height:44px;max-width:100%;padding:6px 10px;color:var(--ink);background:var(--paper);border:1px solid var(--red);border-radius:5px;cursor:pointer}
+.reader-preferences [hidden]{display:none}
+:root[data-theme="dark"]{color-scheme:dark;--cream:#201c17;--ink:#f3ead7;--red:#eda398;--paper:#2b251e;--gold:#d6a52a}
+:root[data-theme="dark"] .load,:root[data-theme="dark"] .badge{color:#21170c;border-color:#21170c}
+:root[data-theme="dark"] .card{background:#28221c;border-color:#6d5c4d}
+:root[data-theme="dark"] .track{border-color:#625546}
+</style><script>
+try {
+  const theme = localStorage.getItem("gold-bug-theme");
+  if (theme === "light" || theme === "dark") document.documentElement.dataset.theme = theme;
+  else if (window.matchMedia("(prefers-color-scheme: dark)").matches) document.documentElement.dataset.theme = "dark";
+} catch {}
+</script></head><body><div class="wrap"><div class="reader-preferences"><button id="theme-toggle" type="button" hidden>Dark mode</button><select id="reader-language" aria-label="Language" data-ui-label="language" hidden><option value="" data-ui="auto">Automatic</option><option value="en-US" lang="en-US">English (US)</option><option value="es" lang="es">Español</option><option value="ca" lang="ca">Català</option><option value="de" lang="de">Deutsch</option><option value="fr" lang="fr">Français</option><option value="it" lang="it">Italiano</option><option value="pt-BR" lang="pt-BR">Português (Brasil)</option><option value="pt-PT" lang="pt-PT">Português (Portugal)</option><option value="nl" lang="nl">Nederlands</option><option value="sv" lang="sv">Svenska</option><option value="ja" lang="ja">日本語</option><option value="nb" lang="nb">Norsk bokmål</option><option value="pl" lang="pl">Polski</option><option value="da" lang="da">Dansk</option><option value="fi" lang="fi">Suomi</option></select></div><header><img class="cover" src="./assets/cover-fixed.webp?v=4" alt="The Gold-Bug in Easy Spanish — B1 book cover"><div><div class="eyebrow">Classics in Easy Spanish</div>
+<h1>The Gold-Bug<br><span lang="en-US" style="color:var(--red)">in Easy Spanish</span></h1><div class="badge">B1 · <span data-ui="country">SPANISH FROM SPAIN</span></div>
+<p><span data-ui="intro">Spanish audio and study resources for the Easy Spanish pedagogical retelling.</span></p><p><b>Edgar Allan Poe</b><br><span data-ui="adapt">Adapted by Jose Revaliente</span></p></div></header>
+<section><h2><span data-ui="audioB1">Spanish Audio</span></h2><p><span data-ui="audioHelp">Listen while reading the corresponding chapter in the book. Audio loads only when you choose a chapter.</span></p>
+<div class="track" data-chapter="1"><b class="track-title"><span data-ui="chapterNum" data-n="1">Chapter 1</span> — <span lang="es">El escarabajo de oro</span></b><button class="load" type="button" data-ui="load">Load audio</button><span class="status" aria-live="polite"></span><audio controls preload="none" hidden></audio></div>
+<div class="track" data-chapter="2"><b class="track-title"><span data-ui="chapterNum" data-n="2">Chapter 2</span> — <span lang="es">La carta de Legrand</span></b><button class="load" type="button" data-ui="load">Load audio</button><span class="status" aria-live="polite"></span><audio controls preload="none" hidden></audio></div>
+<div class="track" data-chapter="3"><b class="track-title"><span data-ui="chapterNum" data-n="3">Chapter 3</span> — <span lang="es">Una expedición nocturna</span></b><button class="load" type="button" data-ui="load">Load audio</button><span class="status" aria-live="polite"></span><audio controls preload="none" hidden></audio></div>
+<div class="track" data-chapter="4"><b class="track-title"><span data-ui="chapterNum" data-n="4">Chapter 4</span> — <span lang="es">El cráneo en el árbol</span></b><button class="load" type="button" data-ui="load">Load audio</button><span class="status" aria-live="polite"></span><audio controls preload="none" hidden></audio></div>
+<div class="track" data-chapter="5"><b class="track-title"><span data-ui="chapterNum" data-n="5">Chapter 5</span> — <span lang="es">El primer hoyo</span></b><button class="load" type="button" data-ui="load">Load audio</button><span class="status" aria-live="polite"></span><audio controls preload="none" hidden></audio></div>
+<div class="track" data-chapter="6"><b class="track-title"><span data-ui="chapterNum" data-n="6">Chapter 6</span> — <span lang="es">El tesoro</span></b><button class="load" type="button" data-ui="load">Load audio</button><span class="status" aria-live="polite"></span><audio controls preload="none" hidden></audio></div>
+<div class="track" data-chapter="7"><b class="track-title"><span data-ui="chapterNum" data-n="7">Chapter 7</span> — <span lang="es">El secreto del pergamino</span></b><button class="load" type="button" data-ui="load">Load audio</button><span class="status" aria-live="polite"></span><audio controls preload="none" hidden></audio></div>
+<div class="track" data-chapter="8"><b class="track-title"><span data-ui="chapterNum" data-n="8">Chapter 8</span> — <span lang="es">El mensaje cifrado</span></b><button class="load" type="button" data-ui="load">Load audio</button><span class="status" aria-live="polite"></span><audio controls preload="none" hidden></audio></div>
+<div class="track" data-chapter="9"><b class="track-title"><span data-ui="chapterNum" data-n="9">Chapter 9</span> — <span lang="es">La silla del diablo</span></b><button class="load" type="button" data-ui="load">Load audio</button><span class="status" aria-live="polite"></span><audio controls preload="none" hidden></audio></div>
 </section>
-<section><h2>Study Downloads</h2><div class="grid">
-<div class="card"><h3>Vocabulary CSV</h3><a href="downloads/gold_bug_b1_vocabulary.csv" download>Download CSV</a></div>
-<div class="card"><h3>Anki / Flashcards</h3><a href="downloads/gold_bug_b1_anki.tsv" download>Download TSV</a></div>
-<div class="card"><h3>Clue Chain</h3><a href="downloads/clue_chain.html">Open clue chain</a></div>
-<div class="card"><h3>Character & Clue Map</h3><a href="downloads/character_clue_map.html">Open map</a></div>
-<div class="card"><h3>Printable Reading Companion</h3><a href="downloads/printable_reading_companion.html">Open / print</a></div>
-</div></section><section><h2>How to use it</h2><p>Read first. Listen on a second pass. Use vocabulary and the clue tools only when useful. Story first.</p></section>
-<p>No sign-up required.</p></div>
+<section><h2><span data-ui="downloads">Study Downloads</span></h2><div class="grid">
+<div class="card"><h3><span data-ui="csv">Vocabulary CSV</span></h3><a href="downloads/gold_bug_b1_vocabulary.csv" download><span data-ui="getFile" data-format="CSV">Download CSV</span></a></div>
+<div class="card"><h3><span data-ui="anki">Anki / Flashcards</span></h3><a href="downloads/gold_bug_b1_anki.tsv" download><span data-ui="getFile" data-format="TSV">Download TSV</span></a></div>
+<div class="card"><h3><span data-ui="clueChain">Clue Chain</span></h3><a href="downloads/clue_chain.html"><span data-ui="openClues">Open clue chain</span></a></div>
+<div class="card"><h3><span data-ui="clueMap">Character & Clue Map</span></h3><a href="downloads/character_clue_map.html"><span data-ui="openClueMap">Open map</span></a></div>
+<div class="card"><h3><span data-ui="printable">Printable Reading Companion</span></h3><a href="downloads/printable_reading_companion.html"><span data-ui="openPrint">Open / print</span></a></div>
+</div></section><section><h2><span data-ui="how">How to use it</span></h2><p><span data-ui="howText">Read first. Listen on a second pass. Use vocabulary and the clue tools only when useful. Story first.</span></p></section>
+<p><span data-ui="signup">No sign-up required.</span></p></div>
+<script src="language-data.js?v=1"></script>
+<script src="../shared/reader-language.js?v=1"></script>
 <script>
+const goldEnglish={"dark":"Dark mode","light":"Light mode","loading":"Loading…","retry":"Try again","audioError":"Audio could not be loaded."};
+function goldLabel(node, key) {
+  if (!key) {
+    delete node.dataset.ui;
+    node.textContent = "";
+  } else {
+    node.dataset.ui = key;
+    node.textContent = window.ReaderLanguage?.t(key) ?? goldEnglish[key];
+  }
+}
+(() => {
+  const root = document.documentElement;
+  const button = document.getElementById("theme-toggle");
+  const update = () => {
+    const dark = root.dataset.theme === "dark";
+    button.textContent = window.ReaderLanguage?.t(dark ? "light" : "dark") ?? goldEnglish[dark ? "light" : "dark"];
+  };
+  update();
+  button.hidden = false;
+  document.addEventListener("reader-language-change", update);
+  button.addEventListener("click", () => {
+    root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+    try { localStorage.setItem("gold-bug-theme", root.dataset.theme); } catch {}
+    update();
+  });
+})();
 const audioParts={
 1:["audio-parts/chapter-1.part00","audio-parts/chapter-1.part01","audio-parts/chapter-1.part02"],
 2:["audio-parts/chapter-2.part00","audio-parts/chapter-2.part01","audio-parts/chapter-2.part02"],
@@ -47,7 +89,7 @@ const audioParts={
 const urls=[];
 async function loadAudio(track){
   const chapter=track.dataset.chapter,button=track.querySelector(".load"),status=track.querySelector(".status"),audio=track.querySelector("audio");
-  button.disabled=true;button.textContent="Loading…";status.textContent="";
+  button.disabled=true;goldLabel(button,"loading");goldLabel(status);
   try{
     const buffers=[];
     for(const path of audioParts[chapter]){
@@ -56,10 +98,10 @@ async function loadAudio(track){
       buffers.push(await response.arrayBuffer());
     }
     const url=URL.createObjectURL(new Blob(buffers,{type:"audio/mpeg"}));urls.push(url);
-    audio.src=url;audio.hidden=false;button.remove();status.textContent="";
+    audio.src=url;audio.hidden=false;button.remove();goldLabel(status);
     await audio.play().catch(()=>{});
   }catch(error){
-    button.disabled=false;button.textContent="Try again";status.textContent=" Audio could not be loaded.";
+    button.disabled=false;goldLabel(button,"retry");goldLabel(status,"audioError");
   }
 }
 document.querySelectorAll(".track").forEach(track=>track.querySelector(".load").addEventListener("click",()=>loadAudio(track)));
