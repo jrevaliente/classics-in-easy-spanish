@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-US">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -14,76 +14,81 @@ h1{font-size:clamp(2.4rem,8vw,5rem);margin:.1em 0}
 .kicker{font-family:Arial,sans-serif;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#b82125}
 .card{margin-top:32px;background:#f3c929;border:5px solid #171512;padding:24px}
 a{color:#171512;font-family:Arial,sans-serif;font-weight:700;text-underline-offset:3px}
+
+.reader-preferences{display:flex;justify-content:flex-end;margin:0 0 12px}.reader-preferences select{box-sizing:border-box;font:700 1rem Arial,sans-serif;min-height:44px;padding:6px 10px;max-width:100%;border:2px solid #171512;border-radius:4px;color:#171512;background:#fffaf0}.reader-preferences select[hidden]{display:none}.reader-preferences select:focus-visible,.card a:focus-visible{outline:3px solid #b82125;outline-offset:3px}@media print{.reader-preferences{display:none}}
 </style>
 </head>
 <body>
 <main>
+<div class="reader-preferences"><select id="reader-language" aria-label="Language" data-ui-label="language" hidden><option value="" data-ui="auto">Automatic</option><option value="en-US" lang="en-US">English (US)</option><option value="es" lang="es">Español</option><option value="ca" lang="ca">Català</option><option value="de" lang="de">Deutsch</option><option value="fr" lang="fr">Français</option><option value="it" lang="it">Italiano</option><option value="pt-BR" lang="pt-BR">Português (Brasil)</option><option value="pt-PT" lang="pt-PT">Português (Portugal)</option><option value="nl" lang="nl">Nederlands</option><option value="sv" lang="sv">Svenska</option><option value="ja" lang="ja">日本語</option><option value="nb" lang="nb">Norsk bokmål</option><option value="pl" lang="pl">Polski</option><option value="da" lang="da">Dansk</option><option value="fi" lang="fi">Suomi</option></select></div>
 <section class="hero">
-<p class="kicker">Reader Companions</p>
+<p class="kicker"><span data-ui="catalog0">Reader Companions</span></p>
 <h1>Classics in Easy Spanish</h1>
-<p>Audio and learning resources that accompany the books in the series.</p>
+<p><span data-ui="catalog1">Audio and learning resources that accompany the books in the series.</span></p>
 </section>
-<section class="card"><h2>Spanglish for English Speakers</h2><p>A2–B1 · 18 Spanish–English dialogue recordings · contextual dictionary · Anki flashcards · José Revaliente</p><p><a href="spanglish/">Open the Spanglish Audio & Study Companion →</a></p></section>
-<section class="card"><h2>Speak Reggaeton — Easy Urban Spanish</h2><p>A1–A2 · Puerto Rican expressions · 12 original dialogues · online audio · José Revaliente</p><p><a href="speak-reggaeton/">Open the Speak Reggaeton Audio & Study Companion →</a></p></section>
-<section class="card"><h2>Speak Spanish Like a Local — Spain</h2><p>B1–B2 · Spanish from Spain · 24 dialogues · 144 expressions · José Revaliente</p><p><a href="spain/">Open the Spain Audio & Reader Companion →</a></p></section>
+<section class="card"><h2 id="catalog-book-1" lang="en">Spanglish for English Speakers</h2><p>A2–B1 · <span data-ui="catalog6" data-n="18">18 Spanish–English dialogue recordings</span> · <span data-ui="catalog7">contextual dictionary</span> · <span data-ui="catalog8">Anki flashcards</span> · José Revaliente</p><p><a href="spanglish/" aria-labelledby="catalog-book-1-cta catalog-book-1"><span id="catalog-book-1-cta" data-ui="catalog3">Open the Spanglish Audio & Study Companion →</span></a></p></section>
+<section class="card"><h2 id="catalog-book-2" lang="en">Speak Reggaeton — Easy Urban Spanish</h2><p>A1–A2 · <span data-ui="catalog9">Puerto Rican expressions</span> · <span data-ui="catalog10" data-n="12">12 original dialogues</span> · <span data-ui="catalog11">online audio</span> · José Revaliente</p><p><a href="speak-reggaeton/" aria-labelledby="catalog-book-2-cta catalog-book-2"><span id="catalog-book-2-cta" data-ui="catalog3">Open the Speak Reggaeton Audio & Study Companion →</span></a></p></section>
+<section class="card"><h2 id="catalog-book-3" lang="en">Speak Spanish Like a Local — Spain</h2><p>B1–B2 · <span data-ui="catalog4">Spanish from Spain</span> · <span data-ui="catalog12" data-n="24">24 dialogues</span> · <span data-ui="catalog13" data-n="144">144 expressions</span> · José Revaliente</p><p><a href="spain/" aria-labelledby="catalog-book-3-cta catalog-book-3"><span id="catalog-book-3-cta" data-ui="catalog3">Open the Spain Audio & Reader Companion →</span></a></p></section>
 <section class="card">
-<h2>5 Father Brown Mysteries in Easy Spanish</h2>
-<p>A2 · Spanish from Spain</p>
-<p><a href="father-brown/">Open the Father Brown Reader Companion →</a></p>
-</section>
-<section class="card">
-<h2>The Call of Cthulhu in Easy Spanish</h2>
-<p>B1 · Spanish from Spain</p>
-<p><a href="cthulhu/">Open the Cthulhu Reader Companion →</a></p>
+<h2 id="catalog-book-4" lang="en">5 Father Brown Mysteries in Easy Spanish</h2>
+<p>A2 · <span data-ui="catalog4">Spanish from Spain</span></p>
+<p><a href="father-brown/" aria-labelledby="catalog-book-4-cta catalog-book-4"><span id="catalog-book-4-cta" data-ui="catalog2">Open the Father Brown Reader Companion →</span></a></p>
 </section>
 <section class="card">
-<h2>Lord Arthur Savile's Crime in Easy Spanish</h2>
-<p>B1 · Spanish from Spain</p>
-<p><a href="lord-arthur/">Open the Lord Arthur Reader Companion →</a></p>
+<h2 id="catalog-book-5" lang="en">The Call of Cthulhu in Easy Spanish</h2>
+<p>B1 · <span data-ui="catalog4">Spanish from Spain</span></p>
+<p><a href="cthulhu/" aria-labelledby="catalog-book-5-cta catalog-book-5"><span id="catalog-book-5-cta" data-ui="catalog2">Open the Cthulhu Reader Companion →</span></a></p>
 </section>
 <section class="card">
-<h2>El Clavo in Easy Spanish</h2>
-<p>B1 · Spanish from Spain</p>
-<p><a href="el-clavo/">Open the El Clavo Reader Companion →</a></p>
+<h2 id="catalog-book-6" lang="en">Lord Arthur Savile's Crime in Easy Spanish</h2>
+<p>B1 · <span data-ui="catalog4">Spanish from Spain</span></p>
+<p><a href="lord-arthur/" aria-labelledby="catalog-book-6-cta catalog-book-6"><span id="catalog-book-6-cta" data-ui="catalog2">Open the Lord Arthur Reader Companion →</span></a></p>
 </section>
 <section class="card">
-<h2>The Gold-Bug in Easy Spanish</h2>
-<p>B1 · Spanish from Spain</p>
-<p><a href="gold-bug/">Open the Gold-Bug Reader Companion →</a></p>
+<h2 id="catalog-book-7" lang="en">El Clavo in Easy Spanish</h2>
+<p>B1 · <span data-ui="catalog4">Spanish from Spain</span></p>
+<p><a href="el-clavo/" aria-labelledby="catalog-book-7-cta catalog-book-7"><span id="catalog-book-7-cta" data-ui="catalog2">Open the El Clavo Reader Companion →</span></a></p>
 </section>
 <section class="card">
-<h2>La Barraca in Easy Spanish</h2>
-<p>B1 · Spanish from Spain</p>
-<p><a href="la-barraca/">Open the La Barraca Reader Companion →</a></p>
+<h2 id="catalog-book-8" lang="en">The Gold-Bug in Easy Spanish</h2>
+<p>B1 · <span data-ui="catalog4">Spanish from Spain</span></p>
+<p><a href="gold-bug/" aria-labelledby="catalog-book-8-cta catalog-book-8"><span id="catalog-book-8-cta" data-ui="catalog2">Open the Gold-Bug Reader Companion →</span></a></p>
 </section>
 <section class="card">
-<h2>The Life and Adventures of Santa Claus in Easy Spanish</h2>
-<p>A2 · Spanish from Spain</p>
-<p><a href="santa/">Open the Santa Claus Reader Companion →</a></p>
+<h2 id="catalog-book-9" lang="en">La Barraca in Easy Spanish</h2>
+<p>B1 · <span data-ui="catalog4">Spanish from Spain</span></p>
+<p><a href="la-barraca/" aria-labelledby="catalog-book-9-cta catalog-book-9"><span id="catalog-book-9-cta" data-ui="catalog2">Open the La Barraca Reader Companion →</span></a></p>
 </section>
 <section class="card">
-<h2>La Navidad en las montañas in Easy Spanish</h2>
-<p>B1 · Mexican Spanish</p>
-<p><a href="la-navidad-en-las-montanas/">Open the La Navidad en las montañas Reader Companion →</a></p>
+<h2 id="catalog-book-10" lang="en">The Life and Adventures of Santa Claus in Easy Spanish</h2>
+<p>A2 · <span data-ui="catalog4">Spanish from Spain</span></p>
+<p><a href="santa/" aria-labelledby="catalog-book-10-cta catalog-book-10"><span id="catalog-book-10-cta" data-ui="catalog2">Open the Santa Claus Reader Companion →</span></a></p>
 </section>
 <section class="card">
-<h2>Tristana in Easy Spanish</h2>
-<p>B2 · Spanish from Spain · Benito Pérez Galdós</p>
-<p><a href="tristana/">Open the Tristana Reader Companion →</a></p>
+<h2 id="catalog-book-11" lang="en">La Navidad en las montañas in Easy Spanish</h2>
+<p>B1 · <span data-ui="catalog5">Mexican Spanish</span></p>
+<p><a href="la-navidad-en-las-montanas/" aria-labelledby="catalog-book-11-cta catalog-book-11"><span id="catalog-book-11-cta" data-ui="catalog2">Open the La Navidad en las montañas Reader Companion →</span></a></p>
 </section>
-<section class="card"><h2>El cantar de mio Cid in Easy Spanish</h2><p>B2 · Spanish from Spain · Anonymous · Adapted by José Revaliente</p><p><a href="el-cid/">Open the El cantar de mio Cid Reader Companion →</a></p></section>
 <section class="card">
-<h2>Cuentos de amor in Easy Spanish — Book 1</h2>
-<p>A1–A2 · Spanish from Spain · 19 stories · Emilia Pardo Bazán</p>
-<p><a href="cuentos-de-amor-book-1/">Open the Cuentos de amor Book 1 Reader Companion →</a></p>
+<h2 id="catalog-book-12" lang="en">Tristana in Easy Spanish</h2>
+<p>B2 · <span data-ui="catalog4">Spanish from Spain</span> · Benito Pérez Galdós</p>
+<p><a href="tristana/" aria-labelledby="catalog-book-12-cta catalog-book-12"><span id="catalog-book-12-cta" data-ui="catalog2">Open the Tristana Reader Companion →</span></a></p>
 </section>
-<section class="card"><h2>Cuentos de amor in Easy Spanish — Book 2</h2><p>B1–B2 · Spanish from Spain · 24 stories · Emilia Pardo Bazán</p><p><a href="cuentos-de-amor-book-2/">Open the Cuentos de amor Book 2 Reader Companion →</a></p></section>
-<section class="card"><h2>The Monkey’s Paw in Easy Spanish</h2><p>B1 · Three-part classic short story · Spanish audio · Vocabulary, Anki and printable study tools · W. W. Jacobs</p><p><a href="monkeys-paw/">Open The Monkey’s Paw Audio & Study Companion →</a></p></section>
-<section class="card"><h2>El Lazarillo de Tormes in Easy Spanish</h2><p>B1 target · Spanish from Spain · 18 audio links · Vocabulary, Anki, conflict map and printable reading activities · Anonymous; adapted by José Revaliente</p><p><a href="lazarillo/">Open the El Lazarillo Audio &amp; Study Companion →</a></p></section>
-<section class="card"><h2>La Celestina in Easy Spanish</h2><p>B2 · Spanish from Spain · 30 publisher-provided audio links · Vocabulary, Anki, Conflict Timeline, Character &amp; Conflict Map, Printable Reading Companion · Fernando de Rojas · Adapted by José Revaliente</p><p><a href="la-celestina/">Open the La Celestina Audio &amp; Reader Companion →</a></p></section>
-<section class="card"><h2>The Scarlet Plague in Easy Spanish</h2><p>B1 with support · Spanish from Spain · Six chapter recordings · Vocabulary, Anki and printable reading activities · Jack London · Adapted by José Revaliente</p><p><a href="scarlet-plague/">Open The Scarlet Plague Audio &amp; Study Companion →</a></p></section>
-<section class="card"><p class="kicker">Classics in Easy Catalan</p><h2>Catalan Folktales in Easy Catalan</h2><p>A2 with support + two optional B1 challenges · Ten Catalan recordings · 163 vocabulary entries · Anki, story maps and printable reading activities · Francesc Maspons i Labrós · Adapted by José Revaliente</p><p><a href="classics-in-easy-catalan/">Open the Catalan Folktales Audio &amp; Study Companion →</a></p></section>
-<section class="card"><h2>The Dunwich Horror in Easy Spanish</h2><p>B1 · Spanish from Spain · H. P. Lovecraft · 10 Spanish audio chapters · contextual dictionary, pronunciation and study tools</p><p><a href="dunwich/">Open The Dunwich Horror Reader Companion →</a></p></section>
+<section class="card"><h2 id="catalog-book-13" lang="en">El cantar de mio Cid in Easy Spanish</h2><p>B2 · <span data-ui="catalog4">Spanish from Spain</span> · <span data-ui="catalog14">Anonymous</span> · <span data-ui="adapt">Adapted by José Revaliente</span></p><p><a href="el-cid/" aria-labelledby="catalog-book-13-cta catalog-book-13"><span id="catalog-book-13-cta" data-ui="catalog2">Open the El cantar de mio Cid Reader Companion →</span></a></p></section>
+<section class="card">
+<h2 id="catalog-book-14" lang="en">Cuentos de amor in Easy Spanish — Book 1</h2>
+<p>A1–A2 · <span data-ui="catalog4">Spanish from Spain</span> · <span data-ui="catalog15" data-n="19">19 stories</span> · Emilia Pardo Bazán</p>
+<p><a href="cuentos-de-amor-book-1/" aria-labelledby="catalog-book-14-cta catalog-book-14"><span id="catalog-book-14-cta" data-ui="catalog2">Open the Cuentos de amor Book 1 Reader Companion →</span></a></p>
+</section>
+<section class="card"><h2 id="catalog-book-15" lang="en">Cuentos de amor in Easy Spanish — Book 2</h2><p>B1–B2 · <span data-ui="catalog4">Spanish from Spain</span> · <span data-ui="catalog15" data-n="24">24 stories</span> · Emilia Pardo Bazán</p><p><a href="cuentos-de-amor-book-2/" aria-labelledby="catalog-book-15-cta catalog-book-15"><span id="catalog-book-15-cta" data-ui="catalog2">Open the Cuentos de amor Book 2 Reader Companion →</span></a></p></section>
+<section class="card"><h2 id="catalog-book-16" lang="en">The Monkey’s Paw in Easy Spanish</h2><p>B1 · <span data-ui="catalog16">Three-part classic short story</span> · <span data-ui="catalog17">Spanish audio</span> · <span data-ui="catalog18">Vocabulary, Anki and printable study tools</span> · W. W. Jacobs</p><p><a href="monkeys-paw/" aria-labelledby="catalog-book-16-cta catalog-book-16"><span id="catalog-book-16-cta" data-ui="catalog3">Open The Monkey’s Paw Audio & Study Companion →</span></a></p></section>
+<section class="card"><h2 id="catalog-book-17" lang="en">El Lazarillo de Tormes in Easy Spanish</h2><p><span data-ui="catalog19">B1 target</span> · <span data-ui="catalog4">Spanish from Spain</span> · <span data-ui="catalog20" data-n="18">18 audio links</span> · <span data-ui="catalog29">Vocabulary, Anki, conflict map and printable reading activities</span> · <span data-ui="catalog14">Anonymous</span>; <span data-ui="adapt">adapted by José Revaliente</span></p><p><a href="lazarillo/" aria-labelledby="catalog-book-17-cta catalog-book-17"><span id="catalog-book-17-cta" data-ui="catalog3">Open the El Lazarillo Audio &amp; Study Companion →</span></a></p></section>
+<section class="card"><h2 id="catalog-book-18" lang="en">La Celestina in Easy Spanish</h2><p>B2 · <span data-ui="catalog4">Spanish from Spain</span> · <span data-ui="catalog21" data-n="30">30 publisher-provided audio links</span> · <span data-ui="catalog32">Vocabulary, Anki, Conflict Timeline, Character &amp; Conflict Map, Printable Reading Companion</span> · Fernando de Rojas · <span data-ui="adapt">Adapted by José Revaliente</span></p><p><a href="la-celestina/" aria-labelledby="catalog-book-18-cta catalog-book-18"><span id="catalog-book-18-cta" data-ui="catalog3">Open the La Celestina Audio &amp; Reader Companion →</span></a></p></section>
+<section class="card"><h2 id="catalog-book-19" lang="en">The Scarlet Plague in Easy Spanish</h2><p><span data-ui="catalog22">B1 with support</span> · <span data-ui="catalog4">Spanish from Spain</span> · <span data-ui="catalog23" data-n="6">Six chapter recordings</span> · <span data-ui="catalog30">Vocabulary, Anki and printable reading activities</span> · Jack London · <span data-ui="adapt">Adapted by José Revaliente</span></p><p><a href="scarlet-plague/" aria-labelledby="catalog-book-19-cta catalog-book-19"><span id="catalog-book-19-cta" data-ui="catalog3">Open The Scarlet Plague Audio &amp; Study Companion →</span></a></p></section>
+<section class="card"><p class="kicker">Classics in Easy Catalan</p><h2 id="catalog-book-20" lang="en">Catalan Folktales in Easy Catalan</h2><p><span data-ui="catalog24">A2 with support + two optional B1 challenges</span> · <span data-ui="catalog25" data-n="10">Ten Catalan recordings</span> · <span data-ui="catalog26" data-n="163">163 vocabulary entries</span> · <span data-ui="catalog31">Anki, story maps and printable reading activities</span> · Francesc Maspons i Labrós · <span data-ui="adapt">Adapted by José Revaliente</span></p><p><a href="classics-in-easy-catalan/" aria-labelledby="catalog-book-20-cta catalog-book-20"><span id="catalog-book-20-cta" data-ui="catalog3">Open the Catalan Folktales Audio &amp; Study Companion →</span></a></p></section>
+<section class="card"><h2 id="catalog-book-21" lang="en">The Dunwich Horror in Easy Spanish</h2><p>B1 · <span data-ui="catalog4">Spanish from Spain</span> · H. P. Lovecraft · <span data-ui="catalog27" data-n="10">10 Spanish audio chapters</span> · <span data-ui="catalog28">contextual dictionary, pronunciation and study tools</span></p><p><a href="dunwich/" aria-labelledby="catalog-book-21-cta catalog-book-21"><span id="catalog-book-21-cta" data-ui="catalog2">Open The Dunwich Horror Reader Companion →</span></a></p></section>
 </main>
+<script src="catalog-language-data.js?v=1"></script>
+<script src="shared/reader-language.js?v=1"></script>
 </body>
 </html>

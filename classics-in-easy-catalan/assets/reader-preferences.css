@@ -1,0 +1,14 @@
+.topbar{flex-wrap:wrap}
+.topbar>div{flex-wrap:wrap}
+.topbar .reader-preferences{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:8px;max-width:100%;margin-left:auto}
+.reader-preferences button,.reader-preferences select{min-height:44px;max-width:100%;padding:6px 10px;border:1px solid var(--line);border-radius:4px;background:var(--paper);color:var(--ink);font-weight:600}
+.reader-preferences button:hover{background:var(--soft);color:var(--ink)}
+:root[data-theme="dark"]{--ink:#f8ece1;--red:#f7a6a8;--paper:#201b18;--soft:#302722;--line:#66564e;--muted:#d1bdb2;--gold:#edc677;color-scheme:dark}
+:root[data-theme="dark"] .stats,:root[data-theme="dark"] .flashcard{background:#161211;color:#fff}
+:root[data-theme="dark"] .entry,:root[data-theme="dark"] .card,:root[data-theme="dark"] select,:root[data-theme="dark"] input,:root[data-theme="dark"] .skip{background:#29211e}
+:root[data-theme="dark"] .flashcard button:first-child{color:#171717}
+:root[data-theme="dark"] .button,:root[data-theme="dark"] button:not(.reader-preferences button):not(.flashcard button){background:#942f34;color:#fff}
+:root[data-theme="dark"] a:hover{color:#ffc8c9}
+:root[data-theme="dark"] .button:hover{color:#fff}
+@media(max-width:600px){.topbar .reader-preferences{margin-top:12px;justify-content:flex-start}}
+@media print{.reader-preferences{display:none!important}}
