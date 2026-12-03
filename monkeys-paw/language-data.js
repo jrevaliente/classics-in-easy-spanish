@@ -63,7 +63,17 @@ window.ReaderLanguageData = {
     "s34": "Use cards or written exercises. After reading, explore motivations and the unresolved mystery.",
     "late1": "01 · Read",
     "late2": "02 · Listen",
-    "late3": "03 · Practise"
+    "late3": "03 · Practise",
+    "rg1": "External audio availability depends on Internet Archive. Use a direct MP3 link if the player fails; live playback has not been independently verified in this session.",
+    "rg2": "72 contextual entries extracted from the book’s glossary.",
+    "rg3": "Spanish front, English contextual back, tagged by part.",
+    "rg4": "Practise the 72 Spanish terms directly in your browser, filtered by story part.",
+    "rg5": "Choices, consequences and ambiguity · SPOILERS.",
+    "rg6": "Character motivations and evidence · SPOILERS.",
+    "rg7": "Practice activities before, during and after reading.",
+    "rg8": "Six-page printable worksheet in US Letter format.",
+    "rg9": "Anki import:",
+    "rg10": "choose UTF-8, tab-separated; Basic note type; map Front, Back and Tags. The TSV includes Anki file-header directives."
   },
   "es": {
     "auto": "Automático",
@@ -128,7 +138,17 @@ window.ReaderLanguageData = {
     "s34": "Practica después de leer.",
     "late1": "01 · Lee",
     "late2": "02 · Escuchar los capítulos",
-    "late3": "03 · 04"
+    "late3": "03 · 04",
+    "rg1": "La disponibilidad del audio depende de Internet Archive. Si el reproductor falla, usa el enlace directo al MP3. La reproducción no se ha verificado de forma independiente en esta sesión.",
+    "rg2": "72 entradas contextuales extraídas del glosario del libro.",
+    "rg3": "Anverso en español, reverso contextual en inglés y etiquetas por parte.",
+    "rg4": "Practica las 72 palabras y expresiones en español desde el navegador, con un filtro por parte del relato.",
+    "rg5": "Decisiones, consecuencias y ambigüedad · REVELA LA TRAMA.",
+    "rg6": "Motivaciones de los personajes y pistas del relato · REVELA LA TRAMA.",
+    "rg7": "Actividades para antes, durante y después de la lectura.",
+    "rg8": "Ficha imprimible de seis páginas en formato Carta de EE. UU.",
+    "rg9": "Importación en Anki:",
+    "rg10": "Elige UTF-8, con tabulaciones como separador y el tipo de nota Básica. Asigna los campos Front, Back y Tags. El TSV incluye instrucciones en la cabecera."
   },
   "ca": {
     "auto": "Automàtic",
@@ -193,7 +213,17 @@ window.ReaderLanguageData = {
     "s34": "Practica després de llegir.",
     "late1": "01 · Llegeix",
     "late2": "02 · Escolta els capítols",
-    "late3": "03 · 04"
+    "late3": "03 · 04",
+    "rg1": "La disponibilitat de l’àudio depèn d’Internet Archive. Si el reproductor falla, fes servir l’enllaç directe a l’MP3. La reproducció no s’ha verificat de manera independent en aquesta sessió.",
+    "rg2": "72 entrades contextuals extretes del glossari del llibre.",
+    "rg3": "Anvers en castellà, revers contextual en anglès i etiquetes per part.",
+    "rg4": "Practica els 72 mots i expressions en castellà al navegador i filtra’ls per part del relat.",
+    "rg5": "Decisions, conseqüències i ambigüitat · REVELA LA TRAMA.",
+    "rg6": "Motivacions dels personatges i pistes del relat · REVELA LA TRAMA.",
+    "rg7": "Activitats per fer abans, durant i després de la lectura.",
+    "rg8": "Fitxa imprimible de sis pàgines en format Carta dels EUA.",
+    "rg9": "Importació a Anki:",
+    "rg10": "Tria UTF-8, amb tabulacions com a separador i el tipus de nota Bàsica. Assigna els camps Front, Back i Tags. El TSV inclou instruccions a la capçalera."
   },
   "de": {
     "auto": "Automatisch",
@@ -258,7 +288,17 @@ window.ReaderLanguageData = {
     "s34": "Übe nach dem Lesen.",
     "late1": "01 · Lesen",
     "late2": "02 · Kapitel anhören",
-    "late3": "03 · 04"
+    "late3": "03 · 04",
+    "rg1": "Die Verfügbarkeit der Audiodateien hängt vom Internet Archive ab. Falls der Player nicht funktioniert, nutze den direkten MP3-Link. Die Wiedergabe wurde in dieser Sitzung nicht unabhängig geprüft.",
+    "rg2": "72 kontextbezogene Einträge aus dem Glossar des Buches.",
+    "rg3": "Vorderseite auf Spanisch, Rückseite mit der Bedeutung im Kontext auf Englisch und Schlagwörter für die einzelnen Teile.",
+    "rg4": "Übe die 72 spanischen Begriffe im Browser und filtere nach dem jeweiligen Teil der Geschichte.",
+    "rg5": "Entscheidungen, Folgen und Mehrdeutigkeit · SPOILER.",
+    "rg6": "Motive der Figuren und Hinweise im Text · SPOILER.",
+    "rg7": "Übungen vor, während und nach der Lektüre.",
+    "rg8": "Sechsseitiges Arbeitsblatt zum Ausdrucken im US-Letter-Format.",
+    "rg9": "Import in Anki:",
+    "rg10": "Wähle UTF-8, Tabulatoren als Trennzeichen und den Notiztyp Einfach. Ordne die Felder Front, Back und Tags zu. Die TSV-Datei enthält Importanweisungen in der Kopfzeile."
   },
   "fr": {
     "auto": "Automatique",
@@ -323,7 +363,17 @@ window.ReaderLanguageData = {
     "s34": "Entraînez-vous après la lecture.",
     "late1": "01 · Lire",
     "late2": "02 · Écouter les chapitres",
-    "late3": "03 · 04"
+    "late3": "03 · 04",
+    "rg1": "La disponibilité de l’audio dépend d’Internet Archive. Si le lecteur ne fonctionne pas, utilisez le lien direct vers le MP3. La lecture n’a pas fait l’objet d’une vérification indépendante pendant cette session.",
+    "rg2": "72 entrées en contexte tirées du glossaire du livre.",
+    "rg3": "Recto en espagnol, verso avec le sens en anglais et étiquettes par partie.",
+    "rg4": "Entraînez-vous avec les 72 mots et expressions espagnols dans le navigateur et filtrez-les par partie du récit.",
+    "rg5": "Choix, conséquences et ambiguïté · RÉVÈLE L’INTRIGUE.",
+    "rg6": "Motivations des personnages et indices du récit · RÉVÈLE L’INTRIGUE.",
+    "rg7": "Activités à faire avant, pendant et après la lecture.",
+    "rg8": "Fiche de six pages à imprimer au format Lettre US.",
+    "rg9": "Importation dans Anki :",
+    "rg10": "Choisissez UTF-8, la tabulation comme séparateur et le type de note Basique. Associez les champs Front, Back et Tags. L’en-tête du TSV contient des directives d’importation."
   },
   "it": {
     "auto": "Automatico",
@@ -388,7 +438,17 @@ window.ReaderLanguageData = {
     "s34": "Esercitati dopo la lettura.",
     "late1": "01 · Leggi",
     "late2": "02 · Ascolta i capitoli",
-    "late3": "03 · 04"
+    "late3": "03 · 04",
+    "rg1": "La disponibilità dell’audio dipende da Internet Archive. Se il lettore non funziona, usa il link diretto al file MP3. La riproduzione non è stata verificata in modo indipendente in questa sessione.",
+    "rg2": "72 voci contestualizzate tratte dal glossario del libro.",
+    "rg3": "Fronte in spagnolo, retro con il significato in inglese nel contesto ed etichette per parte.",
+    "rg4": "Esercitati con i 72 termini spagnoli nel browser, filtrandoli per parte del racconto.",
+    "rg5": "Scelte, conseguenze e ambiguità · SPOILER.",
+    "rg6": "Motivazioni dei personaggi e indizi nel testo · SPOILER.",
+    "rg7": "Attività prima, durante e dopo la lettura.",
+    "rg8": "Scheda stampabile di sei pagine in formato Lettera USA.",
+    "rg9": "Importazione in Anki:",
+    "rg10": "Scegli UTF-8, usa la tabulazione come separatore e seleziona il tipo di nota Base. Associa i campi Front, Back e Tags. Il file TSV contiene istruzioni di importazione nell’intestazione."
   },
   "pt-BR": {
     "auto": "Automático",
@@ -453,7 +513,17 @@ window.ReaderLanguageData = {
     "s34": "Pratique depois da leitura.",
     "late1": "01 · Leia",
     "late2": "02 · Ouvir os capítulos",
-    "late3": "03 · 04"
+    "late3": "03 · 04",
+    "rg1": "A disponibilidade do áudio depende do Internet Archive. Se o reprodutor falhar, use o link direto do MP3. A reprodução não foi verificada de forma independente nesta sessão.",
+    "rg2": "72 verbetes contextualizados extraídos do glossário do livro.",
+    "rg3": "Frente em espanhol, verso com o sentido em inglês e etiquetas por parte do livro.",
+    "rg4": "Pratique os 72 termos em espanhol no navegador e filtre-os por parte da história.",
+    "rg5": "Escolhas, consequências e ambiguidade · SPOILERS.",
+    "rg6": "Motivações dos personagens e pistas na história · SPOILERS.",
+    "rg7": "Atividades antes, durante e depois da leitura.",
+    "rg8": "Ficha de seis páginas para impressão em formato Carta dos EUA.",
+    "rg9": "Importação no Anki:",
+    "rg10": "Escolha UTF-8, com tabulação como separador e o tipo de nota Básico. Associe os campos Front, Back e Tags. O TSV inclui instruções de importação no cabeçalho."
   },
   "pt-PT": {
     "auto": "Automático",
@@ -518,7 +588,17 @@ window.ReaderLanguageData = {
     "s34": "Pratica depois da leitura.",
     "late1": "01 · Lê",
     "late2": "02 · Ouvir os capítulos",
-    "late3": "03 · 04"
+    "late3": "03 · 04",
+    "rg1": "A disponibilidade do áudio depende do Internet Archive. Se o leitor falhar, usa a ligação direta para o MP3. A reprodução não foi verificada de forma independente nesta sessão.",
+    "rg2": "72 entradas contextualizadas retiradas do glossário do livro.",
+    "rg3": "Frente em espanhol, verso com o sentido em inglês e etiquetas por parte do livro.",
+    "rg4": "Pratica os 72 termos em espanhol no navegador e filtra-os por parte da história.",
+    "rg5": "Escolhas, consequências e ambiguidade · REVELA A INTRIGA.",
+    "rg6": "Motivações das personagens e pistas na história · REVELA A INTRIGA.",
+    "rg7": "Atividades antes, durante e depois da leitura.",
+    "rg8": "Ficha de seis páginas para imprimir em formato Carta dos EUA.",
+    "rg9": "Importação para o Anki:",
+    "rg10": "Escolhe UTF-8, com a tabulação como separador e o tipo de nota Básico. Associa os campos Front, Back e Tags. O TSV inclui instruções de importação no cabeçalho."
   },
   "nl": {
     "auto": "Automatisch",
@@ -583,7 +663,17 @@ window.ReaderLanguageData = {
     "s34": "Oefen na het lezen.",
     "late1": "01 · Lees",
     "late2": "02 · Hoofdstukken beluisteren",
-    "late3": "03 · 04"
+    "late3": "03 · 04",
+    "rg1": "De beschikbaarheid van de audio hangt af van het Internet Archive. Gebruik bij problemen met de speler de rechtstreekse MP3-link. De afspeelfunctie is in deze sessie niet onafhankelijk getest.",
+    "rg2": "72 woorden en uitdrukkingen in context, uit de woordenlijst van het boek.",
+    "rg3": "Spaans op de voorkant, de betekenis in het Engels op de achterkant en labels per deel.",
+    "rg4": "Oefen de 72 Spaanse termen rechtstreeks in je browser en filter op deel van het verhaal.",
+    "rg5": "Keuzes, gevolgen en dubbelzinnigheid · SPOILERS.",
+    "rg6": "Motieven van personages en aanwijzingen uit het verhaal · SPOILERS.",
+    "rg7": "Oefeningen voor, tijdens en na het lezen.",
+    "rg8": "Afdrukbaar werkblad van zes pagina’s op US Letter-formaat.",
+    "rg9": "Importeren in Anki:",
+    "rg10": "Kies UTF-8, tab als scheidingsteken en het notitietype Basic. Koppel de velden Front, Back en Tags. De kop van het TSV-bestand bevat importinstructies."
   },
   "sv": {
     "auto": "Automatiskt",
@@ -648,7 +738,17 @@ window.ReaderLanguageData = {
     "s34": "Öva efter läsningen.",
     "late1": "01 · Läs",
     "late2": "02 · Lyssna på kapitlen",
-    "late3": "03 · 04"
+    "late3": "03 · 04",
+    "rg1": "Tillgången till ljudet beror på Internet Archive. Använd direktlänken till MP3-filen om spelaren inte fungerar. Uppspelningen har inte kontrollerats oberoende under den här sessionen.",
+    "rg2": "72 uppslagsord med sammanhang från bokens ordlista.",
+    "rg3": "Spanska på framsidan, betydelsen i sammanhanget på engelska på baksidan och etiketter för respektive del.",
+    "rg4": "Öva på de 72 spanska termerna direkt i webbläsaren och filtrera dem efter berättelsens del.",
+    "rg5": "Val, konsekvenser och tvetydighet · SPOILERVARNING.",
+    "rg6": "Personernas motiv och ledtrådar i berättelsen · SPOILERVARNING.",
+    "rg7": "Övningar före, under och efter läsningen.",
+    "rg8": "Utskrivbart arbetsblad på sex sidor i US Letter-format.",
+    "rg9": "Import till Anki:",
+    "rg10": "Välj UTF-8, tabb som avgränsare och anteckningstypen Basic. Koppla fälten Front, Back och Tags. TSV-filen har importinstruktioner i sidhuvudet."
   },
   "ja": {
     "auto": "自動",
@@ -713,7 +813,17 @@ window.ReaderLanguageData = {
     "s34": "読んだ後に練習しましょう。",
     "late1": "01 · 読む・聴く・理解する",
     "late2": "02 · 各章を聴く",
-    "late3": "03 · 04・読み方の手順"
+    "late3": "03 · 04・読み方の手順",
+    "rg1": "音声の提供状況は Internet Archive によります。プレーヤーが動作しない場合は、MP3 の直接リンクをご利用ください。このセッションでは、実際の再生を独立に確認していません。",
+    "rg2": "本の用語集から抜粋した文脈付きの72項目。",
+    "rg3": "カードの表面はスペイン語、裏面は文脈に沿った英語の意味。物語の部ごとにタグが付いています。",
+    "rg4": "スペイン語の72語句をブラウザーで練習できます。物語の部で絞り込めます。",
+    "rg5": "選択、その結果、曖昧さ（ネタバレあり）。",
+    "rg6": "登場人物の動機と手がかり（ネタバレあり）。",
+    "rg7": "読む前、読んでいる途中、読み終えた後に取り組める学習アクティビティ。",
+    "rg8": "US レターサイズで印刷できる全6ページのワークシート。",
+    "rg9": "Anki への取り込み：",
+    "rg10": "文字コードは UTF-8、区切り文字はタブ、ノートタイプは「基本」を選び、Front、Back、Tags を割り当ててください。TSV のヘッダーには取り込み用の指示が含まれています。"
   },
   "nb": {
     "auto": "Automatisk",
@@ -778,7 +888,17 @@ window.ReaderLanguageData = {
     "s34": "Øv etter lesingen.",
     "late1": "01 · Les",
     "late2": "02 · Lytt til kapitlene",
-    "late3": "03 · 04"
+    "late3": "03 · 04",
+    "rg1": "Tilgangen til lyd avhenger av Internet Archive. Bruk den direkte MP3-lenken hvis spilleren ikke fungerer. Avspillingen er ikke kontrollert uavhengig i denne økten.",
+    "rg2": "72 oppslag med kontekst fra ordlisten i boka.",
+    "rg3": "Spansk på forsiden, engelsk betydning i sammenheng på baksiden og merkelapper etter del.",
+    "rg4": "Øv på de 72 spanske ordene og uttrykkene direkte i nettleseren, og filtrer etter del av fortellingen.",
+    "rg5": "Valg, konsekvenser og tvetydighet · INNEHOLDER AVSLØRINGER.",
+    "rg6": "Personenes motiver og spor i fortellingen · INNEHOLDER AVSLØRINGER.",
+    "rg7": "Oppgaver før, under og etter lesingen.",
+    "rg8": "Utskrivbart arbeidsark på seks sider i US Letter-format.",
+    "rg9": "Import til Anki:",
+    "rg10": "Velg UTF-8, tabulator som skilletegn og notattypen Basic. Koble feltene Front, Back og Tags. TSV-filen inneholder importinstruksjoner i toppteksten."
   },
   "pl": {
     "auto": "Automatycznie",
@@ -843,7 +963,17 @@ window.ReaderLanguageData = {
     "s34": "Ćwicz po lekturze.",
     "late1": "01 · Czytaj",
     "late2": "02 · Posłuchaj rozdziałów",
-    "late3": "03 · 04"
+    "late3": "03 · 04",
+    "rg1": "Dostępność nagrań zależy od Internet Archive. Jeśli odtwarzacz nie działa, użyj bezpośredniego linku do MP3. Odtwarzania nie sprawdzono niezależnie w tej sesji.",
+    "rg2": "72 hasła z kontekstem zaczerpnięte ze słowniczka książki.",
+    "rg3": "Na przodzie karty hiszpański, na odwrocie znaczenie w kontekście po angielsku; tagi według części.",
+    "rg4": "Ćwicz 72 hiszpańskie słowa i wyrażenia w przeglądarce, filtrując je według części opowiadania.",
+    "rg5": "Wybory, konsekwencje i niejednoznaczność · SPOILERY.",
+    "rg6": "Motywacje bohaterów i wskazówki z opowiadania · SPOILERY.",
+    "rg7": "Ćwiczenia przed lekturą, w jej trakcie i po niej.",
+    "rg8": "Sześciostronicowa karta pracy do wydruku w formacie US Letter.",
+    "rg9": "Import do Anki:",
+    "rg10": "Wybierz UTF-8, tabulator jako separator i podstawowy typ notatki (Basic). Przypisz pola Front, Back i Tags. Plik TSV zawiera instrukcje importu w nagłówku."
   },
   "da": {
     "auto": "Automatisk",
@@ -908,7 +1038,17 @@ window.ReaderLanguageData = {
     "s34": "Øv efter læsningen.",
     "late1": "01 · Læs",
     "late2": "02 · Lyt til kapitlerne",
-    "late3": "03 · 04"
+    "late3": "03 · 04",
+    "rg1": "Adgangen til lyd afhænger af Internet Archive. Brug det direkte MP3-link, hvis afspilleren ikke virker. Afspilningen er ikke kontrolleret uafhængigt i denne session.",
+    "rg2": "72 opslag med kontekst fra bogens ordliste.",
+    "rg3": "Spansk på forsiden, engelsk betydning i kontekst på bagsiden og mærkater efter del.",
+    "rg4": "Øv de 72 spanske ord og udtryk i browseren, og filtrer efter del af fortællingen.",
+    "rg5": "Valg, konsekvenser og tvetydighed · SPOILERE.",
+    "rg6": "Personernes motiver og spor i fortællingen · SPOILERE.",
+    "rg7": "Øvelser før, under og efter læsningen.",
+    "rg8": "Arbejdsark på seks sider til udskrift i US Letter-format.",
+    "rg9": "Import til Anki:",
+    "rg10": "Vælg UTF-8, tabulator som separator og notetypen Basic. Tilknyt felterne Front, Back og Tags. TSV-filen indeholder importvejledning i sidehovedet."
   },
   "fi": {
     "auto": "Automaattinen",
@@ -973,6 +1113,16 @@ window.ReaderLanguageData = {
     "s34": "Harjoittele lukemisen jälkeen.",
     "late1": "01 · Lue",
     "late2": "02 · Kuuntele luvut",
-    "late3": "03 · 04"
+    "late3": "03 · 04",
+    "rg1": "Äänen saatavuus riippuu Internet Archivesta. Jos soitin ei toimi, käytä suoraa MP3-linkkiä. Äänen toistoa ei ole tarkistettu riippumattomasti tässä istunnossa.",
+    "rg2": "Kirjan sanastosta poimitut 72 hakusanaa ja niiden asiayhteydet.",
+    "rg3": "Kortin etupuolella on espanjankielinen ilmaus ja takana sen merkitys englanniksi. Tunnisteet perustuvat kertomuksen osaan.",
+    "rg4": "Harjoittele 72 espanjankielistä sanaa ja ilmausta selaimessa ja suodata ne kertomuksen osan mukaan.",
+    "rg5": "Valintoja, seurauksia ja monitulkintaisuutta · JUONIPALJASTUKSIA.",
+    "rg6": "Henkilöiden motiiveja ja kertomuksen vihjeitä · JUONIPALJASTUKSIA.",
+    "rg7": "Harjoituksia ennen lukemista, sen aikana ja sen jälkeen.",
+    "rg8": "Kuusisivuinen tulostettava tehtävämoniste US Letter -koossa.",
+    "rg9": "Tuonti Ankiin:",
+    "rg10": "Valitse UTF-8, erottimeksi sarkain ja muistiinpanotyypiksi Basic. Kohdista kentät Front, Back ja Tags. TSV-tiedoston otsake sisältää tuontiohjeet."
   }
 };

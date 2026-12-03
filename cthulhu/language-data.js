@@ -67,7 +67,18 @@ window.ReaderLanguageData = {
     "started": "Started",
     "statusGroup": "{f} Finished · {s} Started · {p} Pending",
     "unitLoop": "Play the unit to set a loop.",
-    "unitNoMatch": "No matching units."
+    "unitNoMatch": "No matching units.",
+    "threeMystery": "Three units · one mystery",
+    "threeStory": "Three story units",
+    "singlePlayer": "Only one player sounds at a time. Listening progress is saved locally in your browser when available.",
+    "dictHelpComplete": "Search in either language. Expand a card for the contextual definition, pronunciation and bilingual example from the revised editorial master. Some examples contain spoilers.",
+    "csvDetails": "51 contextual entries with pronunciation, English meanings and bilingual examples.",
+    "ankiDetails": "51 cards with English meanings, pronunciation and bilingual examples.",
+    "timelineDetails": "Follow the evidence and dates in the three units.",
+    "mapDetails": "Connect the people and documents in the investigation.",
+    "practiceDetails": "38 multiple-choice activities with a separate explained answer key. Print to PDF.",
+    "ankiImport": "Anki: import the TSV as a tab-separated file with Basic note type. Map Front, Back and Tags to the corresponding fields.",
+    "routineDetail": "Read the Spanish story first. Listen at a comfortable pace if helpful. Use the contextual dictionary, timeline and printable exercises to check your understanding. The printed or digital book remains usable without these resources."
   },
   "es": {
     "anki": "Anki / Tarjetas",
@@ -136,7 +147,18 @@ window.ReaderLanguageData = {
     "started": "En curso",
     "statusGroup": "{f} Completado · {s} En curso · {p} Pendiente",
     "unitLoop": "Reproduce la unidad para marcar un bucle.",
-    "unitNoMatch": "No se encontraron unidades."
+    "unitNoMatch": "No se encontraron unidades.",
+    "threeMystery": "Tres unidades · un misterio",
+    "threeStory": "Tres unidades del relato",
+    "singlePlayer": "Solo suena un reproductor a la vez. Si es posible, el progreso de escucha se guarda en tu navegador.",
+    "dictHelpComplete": "Busca en cualquiera de los dos idiomas. Abre una ficha para ver la definición contextual, la pronunciación y el ejemplo bilingüe de la versión editorial revisada. Algunos ejemplos revelan la trama.",
+    "csvDetails": "51 entradas contextuales con pronunciación, significados en inglés y ejemplos bilingües.",
+    "ankiDetails": "51 tarjetas con significados en inglés, pronunciación y ejemplos bilingües.",
+    "timelineDetails": "Sigue las pistas y las fechas de las tres unidades.",
+    "mapDetails": "Relaciona a las personas y los documentos de la investigación.",
+    "practiceDetails": "38 actividades de opción múltiple con soluciones explicadas en una sección aparte. Imprime en PDF.",
+    "ankiImport": "Anki: importa el TSV separado por tabulaciones como nota de tipo Basic. Asigna Front, Back y Tags a los campos correspondientes.",
+    "routineDetail": "Lee primero el relato en español. Si te ayuda, escúchalo a un ritmo cómodo. Usa el diccionario contextual, la cronología y los ejercicios imprimibles para comprobar lo que has entendido. Puedes utilizar el libro impreso o digital sin estos recursos."
   },
   "ca": {
     "anki": "Anki / Targetes",
@@ -205,7 +227,18 @@ window.ReaderLanguageData = {
     "started": "En curs",
     "statusGroup": "{f} Completat · {s} En curs · {p} Pendent",
     "unitLoop": "Reprodueix la unitat per marcar un bucle.",
-    "unitNoMatch": "No s’han trobat unitats."
+    "unitNoMatch": "No s’han trobat unitats.",
+    "threeMystery": "Tres unitats · un misteri",
+    "threeStory": "Tres unitats del relat",
+    "singlePlayer": "Només sona un reproductor alhora. Si és possible, el progrés de l’escolta es desa al navegador.",
+    "dictHelpComplete": "Cerca en qualsevol de les dues llengües. Obre una fitxa per veure la definició contextual, la pronunciació i l’exemple bilingüe de la versió editorial revisada. Alguns exemples revelen la trama.",
+    "csvDetails": "51 entrades contextuals amb pronunciació, significats en anglès i exemples bilingües.",
+    "ankiDetails": "51 targetes amb significats en anglès, pronunciació i exemples bilingües.",
+    "timelineDetails": "Segueix les pistes i les dates de les tres unitats.",
+    "mapDetails": "Relaciona les persones i els documents de la investigació.",
+    "practiceDetails": "38 activitats d’opció múltiple amb solucions explicades en una secció a part. Imprimeix en PDF.",
+    "ankiImport": "Anki: importa el TSV separat per tabulacions com a nota de tipus Basic. Assigna Front, Back i Tags als camps corresponents.",
+    "routineDetail": "Llegeix primer el relat en castellà. Si et va bé, escolta’l a un ritme còmode. Fes servir el diccionari contextual, la cronologia i els exercicis imprimibles per comprovar què has entès. Pots fer servir el llibre imprès o digital sense aquests recursos."
   },
   "de": {
     "anki": "Anki / Lernkarten",
@@ -274,7 +307,18 @@ window.ReaderLanguageData = {
     "started": "Begonnen",
     "statusGroup": "{f} Abgeschlossen · {s} Begonnen · {p} Offen",
     "unitLoop": "Spiele die Einheit ab, um eine Schleife einzustellen.",
-    "unitNoMatch": "Keine passenden Einheiten."
+    "unitNoMatch": "Keine passenden Einheiten.",
+    "threeMystery": "Drei Einheiten · ein Rätsel",
+    "threeStory": "Drei Einheiten der Geschichte",
+    "singlePlayer": "Es spielt immer nur ein Player. Der Hörfortschritt wird nach Möglichkeit lokal im Browser gespeichert.",
+    "dictHelpComplete": "Suche in beiden Sprachen. Öffne eine Karte mit der Bedeutung im Kontext, der Aussprache und einem zweisprachigen Beispiel aus der überarbeiteten Fassung. Einige Beispiele verraten Teile der Handlung.",
+    "csvDetails": "51 Einträge im Kontext mit Aussprache, englischen Bedeutungen und zweisprachigen Beispielen.",
+    "ankiDetails": "51 Lernkarten mit englischen Bedeutungen, Aussprache und zweisprachigen Beispielen.",
+    "timelineDetails": "Verfolge die Hinweise und Daten in den drei Einheiten.",
+    "mapDetails": "Stelle Verbindungen zwischen Personen und Dokumenten der Ermittlungen her.",
+    "practiceDetails": "38 Multiple-Choice-Aufgaben mit separaten, erläuterten Lösungen. Als PDF drucken.",
+    "ankiImport": "Anki: Importiere die tabulatorgetrennte TSV-Datei mit dem Notiztyp Basic. Ordne Front, Back und Tags den entsprechenden Feldern zu.",
+    "routineDetail": "Lies die Geschichte zuerst auf Spanisch. Höre sie bei Bedarf in einem angenehmen Tempo. Überprüfe dein Verständnis mit dem Kontextwörterbuch, der Zeitleiste und den druckbaren Übungen. Das gedruckte oder digitale Buch funktioniert auch ohne diese Materialien."
   },
   "fr": {
     "anki": "Anki / Cartes mémoire",
@@ -343,7 +387,18 @@ window.ReaderLanguageData = {
     "started": "En cours",
     "statusGroup": "{f} Terminé · {s} En cours · {p} À écouter",
     "unitLoop": "Lancez la lecture de l’unité pour définir une boucle.",
-    "unitNoMatch": "Aucune unité trouvée."
+    "unitNoMatch": "Aucune unité trouvée.",
+    "threeMystery": "Trois unités · un mystère",
+    "threeStory": "Trois unités du récit",
+    "singlePlayer": "Un seul lecteur fonctionne à la fois. Si possible, la progression de l’écoute est enregistrée dans votre navigateur.",
+    "dictHelpComplete": "Recherchez dans l’une ou l’autre langue. Ouvrez une fiche pour voir la définition en contexte, la prononciation et un exemple bilingue tiré de la version révisée. Certains exemples dévoilent l’intrigue.",
+    "csvDetails": "51 entrées en contexte avec prononciation, sens en anglais et exemples bilingues.",
+    "ankiDetails": "51 cartes avec sens en anglais, prononciation et exemples bilingues.",
+    "timelineDetails": "Suivez les indices et les dates dans les trois unités.",
+    "mapDetails": "Reliez les personnes et les documents de l’enquête.",
+    "practiceDetails": "38 activités à choix multiple avec corrigé expliqué à part. Imprimez en PDF.",
+    "ankiImport": "Anki : importez le TSV séparé par tabulations avec le type de note Basic. Associez Front, Back et Tags aux champs correspondants.",
+    "routineDetail": "Lisez d’abord le récit en espagnol. Écoutez-le à un rythme confortable si cela vous aide. Vérifiez votre compréhension avec le dictionnaire contextuel, la chronologie et les exercices à imprimer. Le livre papier ou numérique reste utilisable sans ces ressources."
   },
   "it": {
     "anki": "Anki / Schede",
@@ -412,7 +467,18 @@ window.ReaderLanguageData = {
     "started": "In corso",
     "statusGroup": "{f} Completato · {s} In corso · {p} Da ascoltare",
     "unitLoop": "Riproduci l’unità per impostare un loop.",
-    "unitNoMatch": "Nessuna unità trovata."
+    "unitNoMatch": "Nessuna unità trovata.",
+    "threeMystery": "Tre unità · un mistero",
+    "threeStory": "Tre unità del racconto",
+    "singlePlayer": "Funziona un solo lettore alla volta. Quando possibile, i progressi di ascolto vengono salvati nel browser.",
+    "dictHelpComplete": "Cerca in una delle due lingue. Apri una scheda per vedere la definizione contestuale, la pronuncia e un esempio bilingue tratto dalla versione riveduta. Alcuni esempi svelano la trama.",
+    "csvDetails": "51 voci contestuali con pronuncia, significati in inglese ed esempi bilingui.",
+    "ankiDetails": "51 schede con significati in inglese, pronuncia ed esempi bilingui.",
+    "timelineDetails": "Segui gli indizi e le date nelle tre unità.",
+    "mapDetails": "Collega le persone e i documenti dell’indagine.",
+    "practiceDetails": "38 attività a scelta multipla con soluzioni commentate a parte. Stampa in PDF.",
+    "ankiImport": "Anki: importa il TSV con separatore di tabulazione e tipo di nota Basic. Associa Front, Back e Tags ai campi corrispondenti.",
+    "routineDetail": "Leggi prima il racconto in spagnolo. Se ti aiuta, ascoltalo a una velocità comoda. Verifica la comprensione con il dizionario contestuale, la cronologia e gli esercizi stampabili. Puoi usare il libro cartaceo o digitale anche senza queste risorse."
   },
   "pt-BR": {
     "anki": "Anki / Cartões de estudo",
@@ -481,7 +547,18 @@ window.ReaderLanguageData = {
     "started": "Em andamento",
     "statusGroup": "{f} Concluído · {s} Em andamento · {p} Pendente",
     "unitLoop": "Reproduza a unidade para marcar uma repetição.",
-    "unitNoMatch": "Nenhuma unidade encontrada."
+    "unitNoMatch": "Nenhuma unidade encontrada.",
+    "threeMystery": "Três unidades · um mistério",
+    "threeStory": "Três unidades da história",
+    "singlePlayer": "Apenas um player toca por vez. Quando possível, o progresso da escuta é salvo no navegador.",
+    "dictHelpComplete": "Busque em qualquer um dos dois idiomas. Abra uma ficha para ver a definição contextual, a pronúncia e um exemplo bilíngue da versão revisada. Alguns exemplos revelam a trama.",
+    "csvDetails": "51 verbetes em contexto com pronúncia, significados em inglês e exemplos bilíngues.",
+    "ankiDetails": "51 cartões com significados em inglês, pronúncia e exemplos bilíngues.",
+    "timelineDetails": "Acompanhe as pistas e as datas nas três unidades.",
+    "mapDetails": "Relacione as pessoas e os documentos da investigação.",
+    "practiceDetails": "38 atividades de múltipla escolha com gabarito comentado à parte. Imprima em PDF.",
+    "ankiImport": "Anki: importe o TSV separado por tabulação com o tipo de nota Basic. Associe Front, Back e Tags aos campos correspondentes.",
+    "routineDetail": "Leia primeiro o conto em espanhol. Se ajudar, ouça em um ritmo confortável. Use o dicionário contextual, a linha do tempo e os exercícios para imprimir para verificar o que entendeu. O livro impresso ou digital pode ser usado sem esses recursos."
   },
   "pt-PT": {
     "anki": "Anki / Cartões de estudo",
@@ -550,7 +627,18 @@ window.ReaderLanguageData = {
     "started": "Em curso",
     "statusGroup": "{f} Concluído · {s} Em curso · {p} Por ouvir",
     "unitLoop": "Reproduz a unidade para marcar uma repetição.",
-    "unitNoMatch": "Não foram encontradas unidades."
+    "unitNoMatch": "Não foram encontradas unidades.",
+    "threeMystery": "Três unidades · um mistério",
+    "threeStory": "Três unidades do conto",
+    "singlePlayer": "Só toca um leitor de cada vez. Sempre que possível, o progresso da audição é guardado no navegador.",
+    "dictHelpComplete": "Pesquisa em qualquer uma das duas línguas. Abre uma ficha para ver a definição contextual, a pronúncia e um exemplo bilingue da versão revista. Alguns exemplos revelam o enredo.",
+    "csvDetails": "51 entradas em contexto com pronúncia, significados em inglês e exemplos bilingues.",
+    "ankiDetails": "51 cartões com significados em inglês, pronúncia e exemplos bilingues.",
+    "timelineDetails": "Segue as pistas e as datas das três unidades.",
+    "mapDetails": "Relaciona as pessoas e os documentos da investigação.",
+    "practiceDetails": "38 atividades de escolha múltipla com soluções explicadas em separado. Imprime em PDF.",
+    "ankiImport": "Anki: importa o TSV separado por tabulações como nota do tipo Basic. Associa Front, Back e Tags aos campos correspondentes.",
+    "routineDetail": "Lê primeiro o conto em espanhol. Se ajudar, ouve-o a um ritmo confortável. Usa o dicionário contextual, a cronologia e os exercícios para impressão para verificar a compreensão. Podes usar o livro impresso ou digital sem estes recursos."
   },
   "nl": {
     "anki": "Anki / Flitskaarten",
@@ -619,7 +707,18 @@ window.ReaderLanguageData = {
     "started": "Bezig",
     "statusGroup": "{f} Voltooid · {s} Bezig · {p} Nog te luisteren",
     "unitLoop": "Speel de eenheid af om een lus in te stellen.",
-    "unitNoMatch": "Geen eenheden gevonden."
+    "unitNoMatch": "Geen eenheden gevonden.",
+    "threeMystery": "Drie eenheden · één mysterie",
+    "threeStory": "Drie delen van het verhaal",
+    "singlePlayer": "Er speelt maar één speler tegelijk. Indien mogelijk wordt je luistervoortgang lokaal in je browser opgeslagen.",
+    "dictHelpComplete": "Zoek in een van beide talen. Open een kaart voor de betekenis in de context, de uitspraak en een tweetalig voorbeeld uit de herziene versie. Sommige voorbeelden verklappen delen van het verhaal.",
+    "csvDetails": "51 woorden in context met uitspraak, Engelse betekenissen en tweetalige voorbeelden.",
+    "ankiDetails": "51 flitskaarten met Engelse betekenissen, uitspraak en tweetalige voorbeelden.",
+    "timelineDetails": "Volg de aanwijzingen en data in de drie eenheden.",
+    "mapDetails": "Breng de personen en documenten uit het onderzoek met elkaar in verband.",
+    "practiceDetails": "38 meerkeuzeopgaven met apart antwoordenblad met uitleg. Druk af als pdf.",
+    "ankiImport": "Anki: importeer het tabgescheiden TSV-bestand met notitietype Basic. Koppel Front, Back en Tags aan de bijbehorende velden.",
+    "routineDetail": "Lees eerst het Spaanse verhaal. Luister op een prettig tempo als dat helpt. Controleer je begrip met het contextwoordenboek, de tijdlijn en de afdrukbare oefeningen. Het papieren of digitale boek is ook zonder deze hulpmiddelen te gebruiken."
   },
   "sv": {
     "anki": "Anki / Minneskort",
@@ -688,7 +787,18 @@ window.ReaderLanguageData = {
     "started": "Påbörjat",
     "statusGroup": "{f} Klart · {s} Påbörjat · {p} Ej påbörjat",
     "unitLoop": "Spela upp enheten för att ställa in en loop.",
-    "unitNoMatch": "Inga enheter hittades."
+    "unitNoMatch": "Inga enheter hittades.",
+    "threeMystery": "Tre delar · ett mysterium",
+    "threeStory": "Berättelsens tre delar",
+    "singlePlayer": "Bara en spelare spelar upp ljud åt gången. Om möjligt sparas dina framsteg lokalt i webbläsaren.",
+    "dictHelpComplete": "Sök på något av språken. Öppna ett kort för att se betydelsen i sammanhanget, uttalet och ett tvåspråkigt exempel från den reviderade versionen. Vissa exempel avslöjar delar av handlingen.",
+    "csvDetails": "51 uppslagsord i sitt sammanhang med uttal, engelska betydelser och tvåspråkiga exempel.",
+    "ankiDetails": "51 kort med engelska betydelser, uttal och tvåspråkiga exempel.",
+    "timelineDetails": "Följ ledtrådarna och datumen i de tre delarna.",
+    "mapDetails": "Koppla samman personerna och dokumenten i utredningen.",
+    "practiceDetails": "38 flervalsuppgifter med separat facit och förklaringar. Skriv ut som PDF.",
+    "ankiImport": "Anki: importera den tabbseparerade TSV-filen med anteckningstypen Basic. Koppla Front, Back och Tags till motsvarande fält.",
+    "routineDetail": "Läs först berättelsen på spanska. Lyssna i ett behagligt tempo om det hjälper. Använd kontextordboken, tidslinjen och de utskrivbara övningarna för att testa din förståelse. Den tryckta eller digitala boken fungerar även utan resurserna."
   },
   "ja": {
     "anki": "Anki・単語カード",
@@ -757,7 +867,18 @@ window.ReaderLanguageData = {
     "started": "途中",
     "statusGroup": "{f} 聴き終わり · {s} 途中 · {p} 未再生",
     "unitLoop": "ユニットを再生して繰り返し区間を設定してください。",
-    "unitNoMatch": "該当するユニットはありません。"
+    "unitNoMatch": "該当するユニットはありません。",
+    "threeMystery": "3つのユニット、1つの謎",
+    "threeStory": "物語の3つのユニット",
+    "singlePlayer": "同時に再生できるのは1つのプレーヤーだけです。可能な場合は、再生の進捗がお使いのブラウザーに保存されます。",
+    "dictHelpComplete": "どちらの言語でも検索できます。カードを開くと、文脈に沿った定義、発音、改訂版の対訳例が表示されます。一部の例にネタバレが含まれます。",
+    "csvDetails": "文脈に沿った51項目。発音、英語の意味、対訳例付き。",
+    "ankiDetails": "英語の意味、発音、対訳例が入った51枚のカード。",
+    "timelineDetails": "3つのユニットに登場する手がかりと日付をたどりましょう。",
+    "mapDetails": "調査に関わる人物と資料のつながりを確認しましょう。",
+    "practiceDetails": "解説付きの解答を別に収録した38問の選択式問題。PDFで印刷できます。",
+    "ankiImport": "Anki：タブ区切りのTSVをBasicノートタイプで読み込みます。Front、Back、Tagsを対応する項目に割り当ててください。",
+    "routineDetail": "まずスペイン語で物語を読みましょう。役に立つ場合は、無理のない速度で音声を聞いてください。文脈辞典、年表、印刷用練習問題で理解度を確認できます。紙の本も電子書籍も、これらの資料なしで使えます。"
   },
   "nb": {
     "anki": "Anki / Øvingskort",
@@ -826,7 +947,18 @@ window.ReaderLanguageData = {
     "started": "Påbegynt",
     "statusGroup": "{f} Fullført · {s} Påbegynt · {p} Ikke påbegynt",
     "unitLoop": "Spill av enheten for å sette opp gjentakelse.",
-    "unitNoMatch": "Ingen enheter funnet."
+    "unitNoMatch": "Ingen enheter funnet.",
+    "threeMystery": "Tre deler · ett mysterium",
+    "threeStory": "Fortellingens tre deler",
+    "singlePlayer": "Bare én spiller spiller av om gangen. Når det er mulig, lagres lyttefremdriften lokalt i nettleseren.",
+    "dictHelpComplete": "Søk på ett av språkene. Åpne et kort for å se betydningen i sammenheng, uttalen og et tospråklig eksempel fra den reviderte versjonen. Noen eksempler røper deler av handlingen.",
+    "csvDetails": "51 oppslag i kontekst med uttale, engelske betydninger og tospråklige eksempler.",
+    "ankiDetails": "51 kort med engelske betydninger, uttale og tospråklige eksempler.",
+    "timelineDetails": "Følg sporene og datoene i de tre delene.",
+    "mapDetails": "Knytt sammen personene og dokumentene i undersøkelsen.",
+    "practiceDetails": "38 flervalgsoppgaver med separat fasit og forklaringer. Skriv ut som PDF.",
+    "ankiImport": "Anki: importer den tabulatorseparerte TSV-filen med notattypen Basic. Koble Front, Back og Tags til de respektive feltene.",
+    "routineDetail": "Les først fortellingen på spansk. Lytt i et behagelig tempo hvis det hjelper. Bruk kontekstordboken, tidslinjen og de utskriftsvennlige øvelsene til å sjekke forståelsen. Den trykte eller digitale boka kan brukes uten disse ressursene."
   },
   "pl": {
     "anki": "Anki / Fiszki",
@@ -895,7 +1027,18 @@ window.ReaderLanguageData = {
     "started": "W trakcie",
     "statusGroup": "{f} Ukończony · {s} W trakcie · {p} Do przesłuchania",
     "unitLoop": "Odtwórz jednostkę, aby ustawić pętlę.",
-    "unitNoMatch": "Nie znaleziono jednostek."
+    "unitNoMatch": "Nie znaleziono jednostek.",
+    "threeMystery": "Trzy części · jedna tajemnica",
+    "threeStory": "Trzy części opowiadania",
+    "singlePlayer": "Dźwięk jest odtwarzany tylko w jednym odtwarzaczu naraz. W miarę możliwości postęp słuchania jest zapisywany lokalnie w przeglądarce.",
+    "dictHelpComplete": "Szukaj w dowolnym z dwóch języków. Otwórz kartę, aby zobaczyć znaczenie w kontekście, wymowę i dwujęzyczny przykład z poprawionej wersji. Niektóre przykłady zdradzają fabułę.",
+    "csvDetails": "51 haseł w kontekście z wymową, angielskimi znaczeniami i dwujęzycznymi przykładami.",
+    "ankiDetails": "51 fiszek z angielskimi znaczeniami, wymową i dwujęzycznymi przykładami.",
+    "timelineDetails": "Prześledź wskazówki i daty w trzech częściach.",
+    "mapDetails": "Połącz osoby i dokumenty związane ze śledztwem.",
+    "practiceDetails": "38 zadań wielokrotnego wyboru z oddzielnym kluczem odpowiedzi z objaśnieniami. Wydrukuj do PDF.",
+    "ankiImport": "Anki: zaimportuj plik TSV rozdzielany tabulatorami jako notatkę typu Basic. Przypisz Front, Back i Tags do odpowiednich pól.",
+    "routineDetail": "Najpierw przeczytaj opowiadanie po hiszpańsku. Jeśli to pomaga, posłuchaj go w wygodnym tempie. Sprawdź zrozumienie za pomocą słownika kontekstowego, osi czasu i ćwiczeń do wydruku. Z książki drukowanej lub cyfrowej można korzystać bez tych materiałów."
   },
   "da": {
     "anki": "Anki / Huskekort",
@@ -964,7 +1107,18 @@ window.ReaderLanguageData = {
     "started": "I gang",
     "statusGroup": "{f} Afsluttet · {s} I gang · {p} Ikke påbegyndt",
     "unitLoop": "Afspil enheden for at indstille gentagelse.",
-    "unitNoMatch": "Ingen enheder fundet."
+    "unitNoMatch": "Ingen enheder fundet.",
+    "threeMystery": "Tre dele · ét mysterium",
+    "threeStory": "Fortællingens tre dele",
+    "singlePlayer": "Kun én afspiller spiller ad gangen. Når det er muligt, gemmes dine fremskridt lokalt i browseren.",
+    "dictHelpComplete": "Søg på et af de to sprog. Åbn et kort for at se betydningen i sammenhæng, udtalen og et tosproget eksempel fra den reviderede udgave. Nogle eksempler afslører dele af handlingen.",
+    "csvDetails": "51 opslag i kontekst med udtale, engelske betydninger og tosprogede eksempler.",
+    "ankiDetails": "51 kort med engelske betydninger, udtale og tosprogede eksempler.",
+    "timelineDetails": "Følg sporene og datoerne i de tre dele.",
+    "mapDetails": "Find sammenhængen mellem personerne og dokumenterne i efterforskningen.",
+    "practiceDetails": "38 flervalgsopgaver med separat facit og forklaringer. Udskriv som PDF.",
+    "ankiImport": "Anki: importér den tabulatorseparerede TSV-fil med notetypen Basic. Knyt Front, Back og Tags til de tilsvarende felter.",
+    "routineDetail": "Læs først fortællingen på spansk. Lyt i et behageligt tempo, hvis det hjælper. Tjek din forståelse med kontekstordbogen, tidslinjen og de udskriftsvenlige øvelser. Den trykte eller digitale bog kan også bruges uden ressourcerne."
   },
   "fi": {
     "anki": "Anki / Muistikortit",
@@ -1033,6 +1187,17 @@ window.ReaderLanguageData = {
     "started": "Kesken",
     "statusGroup": "{f} Kuunneltu · {s} Kesken · {p} Kuuntelematta",
     "unitLoop": "Toista yksikkö, jotta voit asettaa silmukan.",
-    "unitNoMatch": "Yksiköitä ei löytynyt."
+    "unitNoMatch": "Yksiköitä ei löytynyt.",
+    "threeMystery": "Kolme osaa · yksi arvoitus",
+    "threeStory": "Tarinan kolme osaa",
+    "singlePlayer": "Vain yksi soitin toistaa ääntä kerrallaan. Kuuntelun eteneminen tallentuu selaimeen, jos se on mahdollista.",
+    "dictHelpComplete": "Hae kummalla tahansa kielellä. Avaa kortti nähdäksesi merkityksen asiayhteydessä, ääntämyksen ja kaksikielisen esimerkin tarkistetusta versiosta. Osa esimerkeistä paljastaa juonta.",
+    "csvDetails": "51 hakusanaa asiayhteyksineen, ääntämyksineen, englanninkielisine merkityksineen ja kaksikielisine esimerkkeineen.",
+    "ankiDetails": "51 muistikorttia, joissa on englanninkieliset merkitykset, ääntämys ja kaksikieliset esimerkit.",
+    "timelineDetails": "Seuraa vihjeitä ja päivämääriä kolmessa osassa.",
+    "mapDetails": "Yhdistä tutkinnan henkilöt ja asiakirjat toisiinsa.",
+    "practiceDetails": "38 monivalintatehtävää ja erilliset perustellut vastaukset. Tulosta PDF-tiedostoksi.",
+    "ankiImport": "Anki: tuo sarkaineroteltu TSV-tiedosto muistilapputyypillä Basic. Yhdistä Front, Back ja Tags vastaaviin kenttiin.",
+    "routineDetail": "Lue tarina ensin espanjaksi. Kuuntele sopivalla nopeudella, jos siitä on apua. Tarkista ymmärtämäsi asiayhteyssanakirjan, aikajanan ja tulostettavien harjoitusten avulla. Painettua tai digitaalista kirjaa voi käyttää ilman näitä materiaaleja."
   }
 };

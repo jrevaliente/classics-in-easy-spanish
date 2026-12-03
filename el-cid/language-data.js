@@ -1,6 +1,8 @@
 /* Translations of this companion interface, not editions of the book. */
 window.ReaderLanguageData = {
   "en-US": {
+    "archiveLink": "Original audio archive ↗",
+    "vocabVersion": "B2 EN-US · Synchronized study vocabulary · November 2026.",
     "language": "Language",
     "dark": "Dark mode",
     "light": "Light mode",
@@ -80,6 +82,8 @@ window.ReaderLanguageData = {
     "credits": "Companion study materials."
   },
   "es": {
+    "archiveLink": "Archivo original de audio ↗",
+    "vocabVersion": "B2 EN-US · Vocabulario de estudio sincronizado · noviembre de 2026.",
     "language": "Idioma",
     "dark": "Modo oscuro",
     "light": "Modo claro",
@@ -159,6 +163,8 @@ window.ReaderLanguageData = {
     "credits": "Materiales de apoyo a la lectura."
   },
   "ca": {
+    "archiveLink": "Arxiu original d’àudio ↗",
+    "vocabVersion": "B2 EN-US · Vocabulari d’estudi sincronitzat · novembre de 2026.",
     "language": "Idioma",
     "dark": "Mode fosc",
     "light": "Mode clar",
@@ -238,6 +244,8 @@ window.ReaderLanguageData = {
     "credits": "Materials de suport a la lectura."
   },
   "de": {
+    "archiveLink": "Originales Audioarchiv ↗",
+    "vocabVersion": "B2 EN-US · Abgestimmter Lernwortschatz · November 2026.",
     "language": "Sprache",
     "dark": "Dunkelmodus",
     "light": "Hellmodus",
@@ -317,6 +325,8 @@ window.ReaderLanguageData = {
     "credits": "Begleitende Lernmaterialien."
   },
   "fr": {
+    "archiveLink": "Archive audio d’origine ↗",
+    "vocabVersion": "B2 EN-US · Vocabulaire d’étude synchronisé · novembre 2026.",
     "language": "Langue",
     "dark": "Mode sombre",
     "light": "Mode clair",
@@ -396,6 +406,8 @@ window.ReaderLanguageData = {
     "credits": "Ressources d’accompagnement."
   },
   "it": {
+    "archiveLink": "Archivio audio originale ↗",
+    "vocabVersion": "B2 EN-US · Vocabolario di studio sincronizzato · novembre 2026.",
     "language": "Lingua",
     "dark": "Tema scuro",
     "light": "Tema chiaro",
@@ -475,6 +487,8 @@ window.ReaderLanguageData = {
     "credits": "Materiali di lettura complementari."
   },
   "pt-BR": {
+    "archiveLink": "Arquivo de áudio original ↗",
+    "vocabVersion": "B2 EN-US · Vocabulário de estudo sincronizado · novembro de 2026.",
     "language": "Idioma",
     "dark": "Modo escuro",
     "light": "Modo claro",
@@ -554,6 +568,8 @@ window.ReaderLanguageData = {
     "credits": "Materiais de apoio à leitura."
   },
   "pt-PT": {
+    "archiveLink": "Arquivo de áudio original ↗",
+    "vocabVersion": "B2 EN-US · Vocabulário de estudo sincronizado · novembro de 2026.",
     "language": "Idioma",
     "dark": "Modo escuro",
     "light": "Modo claro",
@@ -633,6 +649,8 @@ window.ReaderLanguageData = {
     "credits": "Materiais de apoio à leitura."
   },
   "nl": {
+    "archiveLink": "Oorspronkelijk audioarchief ↗",
+    "vocabVersion": "B2 EN-US · Gesynchroniseerde leerwoordenschat · november 2026.",
     "language": "Taal",
     "dark": "Donkere modus",
     "light": "Lichte modus",
@@ -712,6 +730,8 @@ window.ReaderLanguageData = {
     "credits": "Aanvullend studiemateriaal."
   },
   "sv": {
+    "archiveLink": "Ursprungligt ljudarkiv ↗",
+    "vocabVersion": "B2 EN-US · Synkroniserat studieordförråd · november 2026.",
     "language": "Språk",
     "dark": "Mörkt läge",
     "light": "Ljust läge",
@@ -791,6 +811,8 @@ window.ReaderLanguageData = {
     "credits": "Kompletterande studiematerial."
   },
   "ja": {
+    "archiveLink": "元の音声アーカイブ ↗",
+    "vocabVersion": "B2 EN-US · 本編と連動した学習語彙 · 2026年11月。",
     "language": "言語",
     "dark": "ダークモード",
     "light": "ライトモード",
@@ -870,6 +892,8 @@ window.ReaderLanguageData = {
     "credits": "読書補助教材。"
   },
   "nb": {
+    "archiveLink": "Opprinnelig lydarkiv ↗",
+    "vocabVersion": "B2 EN-US · Synkronisert studieordforråd · november 2026.",
     "language": "Språk",
     "dark": "Mørk modus",
     "light": "Lys modus",
@@ -949,6 +973,8 @@ window.ReaderLanguageData = {
     "credits": "Supplerende studiemateriell."
   },
   "pl": {
+    "archiveLink": "Oryginalne archiwum nagrań ↗",
+    "vocabVersion": "B2 EN-US · Zsynchronizowane słownictwo do nauki · listopad 2026.",
     "language": "Język",
     "dark": "Tryb ciemny",
     "light": "Tryb jasny",
@@ -1028,6 +1054,8 @@ window.ReaderLanguageData = {
     "credits": "Materiały uzupełniające do lektury."
   },
   "da": {
+    "archiveLink": "Oprindeligt lydarkiv ↗",
+    "vocabVersion": "B2 EN-US · Synkroniseret studieordforråd · november 2026.",
     "language": "Sprog",
     "dark": "Mørk tilstand",
     "light": "Lys tilstand",
@@ -1107,6 +1135,8 @@ window.ReaderLanguageData = {
     "credits": "Supplerende studiemateriale."
   },
   "fi": {
+    "archiveLink": "Alkuperäinen ääniarkisto ↗",
+    "vocabVersion": "B2 EN-US · Synkronoitu opiskelusanasto · marraskuu 2026.",
     "language": "Kieli",
     "dark": "Tumma tila",
     "light": "Vaalea tila",

@@ -73,7 +73,16 @@ window.ReaderLanguageData={
     "s43": "How to use this companion",
     "s44": "Read the chapter first. Listen at 1×, or 0.85× for extra support. Find the documented key terms, answer the printable prompts, then replay at 1× and ask which facts remain uncertain.",
     "s45": "Audio is hosted externally by Internet Archive. These materials supplement the book; they do not reproduce the entire manuscript.",
-    "s46": "Other books"
+    "s46": "Other books",
+    "webProse0": "These original teaching dialogues explore switching languages, English-derived Spanish forms and regional meaning. Spanglish is not one uniform way of speaking; the examples are learning scenes, not transcripts of a single community.",
+    "webProse1": "Regional Spanish comparisons are labeled separately from English-derived contact forms. Definitions and examples follow the source-aware dictionary in the book.",
+    "webProse2": "Documented English-derived Spanish forms and separate regional comparisons, with contextual examples and source links.",
+    "webProse3": "UTF-8 tab-separated study cards ready to import into Anki.",
+    "webProse4": "The sequence of communication challenges across 18 constructed learning scenes.",
+    "webProse5": "Ana, Miguel and the information gaps behind the scenes.",
+    "webProse6": "A structured printable study worksheet for every chapter.",
+    "webProse7": "The original host of the 18 MP3 files; no duplicate audio files occupy GitHub.",
+    "webProse8": "The conflict timeline maps fictional communication problems, not historical events. For linguistic and cultural history, consult the book's cited source notes."
   },
   "es": {
     "language": "Idioma",
@@ -148,7 +157,16 @@ window.ReaderLanguageData={
     "s43": "Guía de estudio",
     "s44": "Lee el capítulo correspondiente y repite los fragmentos que necesites.",
     "s45": "Alojado en Internet Archive. Lee el capítulo correspondiente y repite los fragmentos que necesites.",
-    "s46": "Otras guías de lectura"
+    "s46": "Otras guías de lectura",
+    "webProse0": "Estos diálogos didácticos originales exploran la alternancia de lenguas, las formas del español derivadas del inglés y los significados regionales. No hay una única manera de hablar espanglish: son escenas didácticas, no transcripciones de una sola comunidad.",
+    "webProse1": "Las comparaciones regionales del español se distinguen de las formas de contacto derivadas del inglés. Las definiciones y ejemplos siguen el diccionario del libro, que indica sus fuentes.",
+    "webProse2": "Formas documentadas del español derivadas del inglés y comparaciones regionales por separado, con ejemplos en contexto y enlaces a las fuentes.",
+    "webProse3": "Tarjetas de estudio en UTF-8 separadas por tabulaciones, listas para importar en Anki.",
+    "webProse4": "La secuencia de dificultades de comunicación en 18 escenas didácticas creadas para el libro.",
+    "webProse5": "Ana, Miguel y la información que falta en cada escena.",
+    "webProse6": "Una ficha de estudio estructurada e imprimible para cada capítulo.",
+    "webProse7": "Alojamiento original de los 18 archivos MP3. No se guardan copias de audio en GitHub.",
+    "webProse8": "La cronología recoge problemas de comunicación ficticios, no hechos históricos. Para conocer la historia lingüística y cultural, consulta en el libro las notas de las fuentes citadas."
   },
   "ca": {
     "language": "Idioma",
@@ -223,7 +241,16 @@ window.ReaderLanguageData={
     "s43": "Guia d’estudi",
     "s44": "Llegeix el capítol corresponent i repeteix els fragments que et calgui.",
     "s45": "Allotjat a Internet Archive. Llegeix el capítol corresponent i repeteix els fragments que et calgui.",
-    "s46": "Altres guies de lectura"
+    "s46": "Altres guies de lectura",
+    "webProse0": "Aquests diàlegs didàctics originals exploren l’alternança de llengües, les formes del castellà derivades de l’anglès i els significats regionals. No hi ha una única manera de parlar espanglish: són escenes didàctiques, no transcripcions d’una sola comunitat.",
+    "webProse1": "Les comparacions regionals del castellà es distingeixen de les formes de contacte derivades de l’anglès. Les definicions i els exemples segueixen el diccionari del llibre, que n’indica les fonts.",
+    "webProse2": "Formes documentades del castellà derivades de l’anglès i comparacions regionals per separat, amb exemples en context i enllaços a les fonts.",
+    "webProse3": "Targetes d’estudi en UTF-8 separades per tabulacions, llestes per importar a Anki.",
+    "webProse4": "La seqüència de dificultats de comunicació en 18 escenes didàctiques creades per al llibre.",
+    "webProse5": "L’Ana, en Miguel i la informació que falta a cada escena.",
+    "webProse6": "Una fitxa d’estudi estructurada i imprimible per a cada capítol.",
+    "webProse7": "Allotjament original dels 18 fitxers MP3. No es desen còpies dels àudios a GitHub.",
+    "webProse8": "La cronologia recull problemes de comunicació ficticis, no fets històrics. Per conèixer la història lingüística i cultural, consulta les notes de les fonts citades al llibre."
   },
   "de": {
     "language": "Sprache",
@@ -298,7 +325,16 @@ window.ReaderLanguageData={
     "s43": "Lernanleitung",
     "s44": "Lies das passende Kapitel und wiederhole bei Bedarf kurze Abschnitte.",
     "s45": "Gehostet beim Internet Archive. Lies das passende Kapitel und wiederhole bei Bedarf kurze Abschnitte.",
-    "s46": "Weitere Lesehilfen"
+    "s46": "Weitere Lesehilfen",
+    "webProse0": "Diese eigens erstellten Lerndialoge zeigen Sprachwechsel, spanische Formen englischen Ursprungs und regionale Bedeutungen. Spanglish ist keine einheitliche Sprechweise: Die Szenen wurden zum Lernen geschrieben und sind keine Mitschriften aus einer einzelnen Gemeinschaft.",
+    "webProse1": "Regionale Vergleiche werden getrennt von spanischen Kontaktformen englischen Ursprungs gekennzeichnet. Definitionen und Beispiele folgen dem Wörterbuch des Buches mit seinen Quellenangaben.",
+    "webProse2": "Belegte spanische Formen englischen Ursprungs und getrennte regionale Vergleiche mit Kontextbeispielen und Links zu Quellen.",
+    "webProse3": "Lernkarten als tabulatorgetrennte UTF-8-Datei, fertig für den Anki-Import.",
+    "webProse4": "Die Abfolge von Kommunikationsproblemen in 18 eigens verfassten Lernszenen.",
+    "webProse5": "Ana, Miguel und die fehlenden Informationen hinter den Szenen.",
+    "webProse6": "Ein strukturiertes, druckbares Arbeitsblatt pro Kapitel.",
+    "webProse7": "Originalspeicherort der 18 MP3-Dateien. Auf GitHub liegen keine Audiokopien.",
+    "webProse8": "Die Zeitleiste zeigt fiktive Kommunikationsprobleme, keine historischen Ereignisse. Zur Sprach- und Kulturgeschichte siehe die Quellenhinweise im Buch."
   },
   "fr": {
     "language": "Langue",
@@ -373,7 +409,16 @@ window.ReaderLanguageData={
     "s43": "Guide d’étude",
     "s44": "Lisez le chapitre correspondant et réécoutez les passages difficiles.",
     "s45": "Hébergé par Internet Archive. Lisez le chapitre correspondant et réécoutez les passages difficiles.",
-    "s46": "Autres guides de lecture"
+    "s46": "Autres guides de lecture",
+    "webProse0": "Ces dialogues pédagogiques originaux explorent l’alternance entre les langues, les formes espagnoles issues de l’anglais et les sens régionaux. Le spanglish n’est pas une façon uniforme de parler : ces scènes ont été conçues pour l’apprentissage et ne sont pas les transcriptions d’une seule communauté.",
+    "webProse1": "Les comparaisons régionales sont indiquées séparément des formes espagnoles issues du contact avec l’anglais. Les définitions et exemples suivent le dictionnaire documenté du livre.",
+    "webProse2": "Formes espagnoles attestées issues de l’anglais et comparaisons régionales distinctes, avec exemples en contexte et liens vers les sources.",
+    "webProse3": "Fiches de révision au format UTF-8 tabulé, prêtes à être importées dans Anki.",
+    "webProse4": "La succession des difficultés de communication dans 18 scènes pédagogiques originales.",
+    "webProse5": "Ana, Miguel et les informations qui manquent dans chaque scène.",
+    "webProse6": "Une fiche d’étude structurée et imprimable pour chaque chapitre.",
+    "webProse7": "Hébergement d’origine des 18 MP3. Aucun double de ces fichiers audio n’est stocké sur GitHub.",
+    "webProse8": "La chronologie décrit des problèmes de communication fictifs, pas des événements historiques. Pour l’histoire linguistique et culturelle, consultez les notes sur les sources citées dans le livre."
   },
   "it": {
     "language": "Lingua",
@@ -448,7 +493,16 @@ window.ReaderLanguageData={
     "s43": "Guida allo studio",
     "s44": "Leggi il capitolo corrispondente e riascolta i passaggi difficili.",
     "s45": "Ospitato su Internet Archive. Leggi il capitolo corrispondente e riascolta i passaggi difficili.",
-    "s46": "Altre guide alla lettura"
+    "s46": "Altre guide alla lettura",
+    "webProse0": "Questi dialoghi didattici originali esplorano l’alternanza tra lingue, le forme spagnole di origine inglese e i significati regionali. Lo spanglish non è un modo uniforme di parlare: sono scene didattiche, non trascrizioni di una sola comunità.",
+    "webProse1": "I confronti regionali sono segnalati separatamente dalle forme spagnole dovute al contatto con l’inglese. Definizioni ed esempi seguono il dizionario documentato del libro.",
+    "webProse2": "Forme spagnole documentate di origine inglese, con confronti regionali separati, esempi in contesto e link alle fonti.",
+    "webProse3": "Schede di studio UTF-8 separate da tabulazioni, pronte da importare in Anki.",
+    "webProse4": "La sequenza delle difficoltà di comunicazione in 18 scene didattiche originali.",
+    "webProse5": "Ana, Miguel e le informazioni mancanti in ogni scena.",
+    "webProse6": "Una scheda di studio strutturata e stampabile per ogni capitolo.",
+    "webProse7": "Il sito che ospita i 18 MP3 originali. Su GitHub non sono archiviate copie audio.",
+    "webProse8": "La cronologia descrive problemi di comunicazione immaginari, non eventi storici. Per la storia linguistica e culturale, consulta le note alle fonti citate nel libro."
   },
   "pt-BR": {
     "language": "Idioma",
@@ -523,7 +577,16 @@ window.ReaderLanguageData={
     "s43": "Guia de estudo",
     "s44": "Leia o capítulo correspondente e ouça novamente os trechos difíceis.",
     "s45": "Hospedado no Internet Archive. Leia o capítulo correspondente e ouça novamente os trechos difíceis.",
-    "s46": "Outros guias de leitura"
+    "s46": "Outros guias de leitura",
+    "webProse0": "Estes diálogos didáticos originais exploram a alternância entre línguas, as formas do espanhol derivadas do inglês e os sentidos regionais. O espanglês não é uma maneira uniforme de falar: são cenas didáticas, não transcrições de uma única comunidade.",
+    "webProse1": "As comparações regionais são identificadas separadamente das formas espanholas resultantes do contato com o inglês. As definições e os exemplos seguem o dicionário do livro, que indica suas fontes.",
+    "webProse2": "Formas espanholas documentadas de origem inglesa e comparações regionais separadas, com exemplos em contexto e links para as fontes.",
+    "webProse3": "Cartões de estudo em UTF-8 separados por tabulação, prontos para importar no Anki.",
+    "webProse4": "A sequência de desafios de comunicação em 18 cenas didáticas criadas para o livro.",
+    "webProse5": "Ana, Miguel e as informações que faltam em cada cena.",
+    "webProse6": "Uma ficha de estudo estruturada e imprimível para cada capítulo.",
+    "webProse7": "Hospedagem original dos 18 MP3. Não há cópias dos áudios no GitHub.",
+    "webProse8": "A linha do tempo mostra problemas de comunicação fictícios, não eventos históricos. Para a história linguística e cultural, consulte as notas das fontes citadas no livro."
   },
   "pt-PT": {
     "language": "Idioma",
@@ -598,7 +661,16 @@ window.ReaderLanguageData={
     "s43": "Guia de estudo",
     "s44": "Lê o capítulo correspondente e volta a ouvir as passagens difíceis.",
     "s45": "Alojado no Internet Archive. Lê o capítulo correspondente e volta a ouvir as passagens difíceis.",
-    "s46": "Outros guias de leitura"
+    "s46": "Outros guias de leitura",
+    "webProse0": "Estes diálogos didáticos originais exploram a alternância entre línguas, as formas do espanhol derivadas do inglês e os sentidos regionais. O espanglês não é uma maneira uniforme de falar: são cenas didáticas, não transcrições de uma única comunidade.",
+    "webProse1": "As comparações regionais são identificadas separadamente das formas espanholas resultantes do contacto com o inglês. As definições e os exemplos seguem o dicionário do livro, que indica as suas fontes.",
+    "webProse2": "Formas espanholas documentadas de origem inglesa e comparações regionais separadas, com exemplos em contexto e ligações para as fontes.",
+    "webProse3": "Cartões de estudo em UTF-8 separados por tabulações, prontos a importar no Anki.",
+    "webProse4": "A sequência de desafios de comunicação em 18 cenas didáticas criadas para o livro.",
+    "webProse5": "Ana, Miguel e as informações que faltam em cada cena.",
+    "webProse6": "Uma ficha de estudo estruturada e imprimível para cada capítulo.",
+    "webProse7": "Alojamento original dos 18 MP3. Não há cópias dos áudios no GitHub.",
+    "webProse8": "A cronologia mostra problemas de comunicação fictícios, não acontecimentos históricos. Para a história linguística e cultural, consulte as notas das fontes citadas no livro."
   },
   "nl": {
     "language": "Taal",
@@ -673,7 +745,16 @@ window.ReaderLanguageData={
     "s43": "Studiegids",
     "s44": "Lees het bijbehorende hoofdstuk en luister moeilijke stukjes opnieuw.",
     "s45": "Gehost door Internet Archive. Lees het bijbehorende hoofdstuk en luister moeilijke stukjes opnieuw.",
-    "s46": "Andere leesgidsen"
+    "s46": "Andere leesgidsen",
+    "webProse0": "Deze originele leerdialogen verkennen het wisselen tussen talen, Spaanse vormen die uit het Engels komen en regionale betekenissen. Spanglish is geen uniforme manier van spreken: dit zijn leerscènes, geen transcripties van één gemeenschap.",
+    "webProse1": "Regionale vergelijkingen staan los van Spaanse vormen die door taalcontact uit het Engels zijn ontstaan. De definities en voorbeelden volgen het woordenboek met bronvermelding in het boek.",
+    "webProse2": "Gedocumenteerde Spaanse vormen uit het Engels en afzonderlijke regionale vergelijkingen, met contextvoorbeelden en bronlinks.",
+    "webProse3": "Studiekaarten in een tabgescheiden UTF-8-bestand, klaar om in Anki te importeren.",
+    "webProse4": "De opeenvolgende communicatieproblemen in 18 speciaal geschreven leerscènes.",
+    "webProse5": "Ana, Miguel en de informatie die in de scènes ontbreekt.",
+    "webProse6": "Voor elk hoofdstuk een gestructureerd, afdrukbaar werkblad.",
+    "webProse7": "De oorspronkelijke host van de 18 MP3-bestanden. GitHub bewaart geen audiokopieën.",
+    "webProse8": "De tijdlijn toont fictieve communicatieproblemen, geen historische gebeurtenissen. Zie voor taal- en cultuurgeschiedenis de bronverwijzingen in het boek."
   },
   "sv": {
     "language": "Språk",
@@ -748,7 +829,16 @@ window.ReaderLanguageData={
     "s43": "Studieguide",
     "s44": "Läs motsvarande kapitel och lyssna om vid behov.",
     "s45": "Ljudet finns på Internet Archive. Läs motsvarande kapitel och lyssna om vid behov.",
-    "s46": "Andra läsguider"
+    "s46": "Andra läsguider",
+    "webProse0": "De här nyskrivna övningsdialogerna tar upp språkväxling, spanska former av engelskt ursprung och regionala betydelser. Spanglish är inte ett enhetligt sätt att tala: scenerna har skrivits för undervisning, inte transkriberats från en enda talgemenskap.",
+    "webProse1": "Regionala jämförelser märks separat från spanska former som har uppstått i kontakt med engelskan. Definitionerna och exemplen följer den källbelagda ordlistan i boken.",
+    "webProse2": "Belagda spanska former från engelskan och separata regionala jämförelser, med exempel i sitt sammanhang och källänkar.",
+    "webProse3": "Övningskort i en tabbseparerad UTF-8-fil, klara att importera i Anki.",
+    "webProse4": "Följden av kommunikationsproblem i 18 specialskrivna övningsscener.",
+    "webProse5": "Ana, Miguel och informationen som saknas i scenerna.",
+    "webProse6": "Ett strukturerat, utskrivbart arbetsblad för varje kapitel.",
+    "webProse7": "De 18 MP3-filerna finns hos den ursprungliga värden. Inga ljudkopior lagras på GitHub.",
+    "webProse8": "Tidslinjen visar påhittade kommunikationsproblem, inte historiska händelser. Läs källnoterna i boken för språk- och kulturhistoria."
   },
   "ja": {
     "language": "言語",
@@ -823,7 +913,16 @@ window.ReaderLanguageData={
     "s43": "学習ガイド",
     "s44": "対応する章を読み、必要な箇所を繰り返し聞きましょう。",
     "s45": "Internet Archive に収録. 対応する章を読み、必要な箇所を繰り返し聞きましょう。",
-    "s46": "ほかの読書ガイド"
+    "s46": "ほかの読書ガイド",
+    "webProse0": "オリジナルの学習用会話を通じて、言語の切り替え、英語に由来するスペイン語の語形、地域による意味の違いを学びます。スパングリッシュは単一の話し方ではありません。例は学習用の場面であり、特定の共同体の会話を文字に起こしたものではありません。",
+    "webProse1": "スペイン語の地域差と、英語との接触によって生まれた語形は、別々に示しています。定義と用例は、出典を示した本の辞書に基づいています。",
+    "webProse2": "用例と出典リンク付きで、実際に使われる英語由来のスペイン語の語形と、別枠の地域比較を掲載しています。",
+    "webProse3": "Ankiにインポートできる、UTF-8のタブ区切り学習カードです。",
+    "webProse4": "学習用に書かれた18の場面で、コミュニケーション上の課題を順にたどります。",
+    "webProse5": "アナとミゲル、そして各場面で足りない情報を確認します。",
+    "webProse6": "各章に対応した、印刷できる学習用ワークシートです。",
+    "webProse7": "全18曲のMP3の元の配信先です。GitHubに音声の複製は保存されていません。",
+    "webProse8": "進行表が示すのは架空のコミュニケーション上の問題であり、歴史上の出来事ではありません。言語や文化の歴史については、本の出典注を参照してください。"
   },
   "nb": {
     "language": "Språk",
@@ -898,7 +997,16 @@ window.ReaderLanguageData={
     "s43": "Studieveiledning",
     "s44": "Les det tilsvarende kapittelet og spill vanskelige partier på nytt.",
     "s45": "Lyd på Internet Archive. Les det tilsvarende kapittelet og spill vanskelige partier på nytt.",
-    "s46": "Andre leseguider"
+    "s46": "Andre leseguider",
+    "webProse0": "Disse nyskrevne læringsdialogene utforsker språkbytte, spanske former fra engelsk og regionale betydninger. Spanglish er ikke én ensartet måte å snakke på: scenene er skrevet for læring og er ikke avskrifter fra ett enkelt språksamfunn.",
+    "webProse1": "Regionale sammenlikninger er merket separat fra spanske former som kommer av kontakt med engelsk. Definisjoner og eksempler følger den kildebelagte ordlisten i boken.",
+    "webProse2": "Dokumenterte spanske former fra engelsk og separate regionale sammenlikninger, med eksempler i kontekst og kildelenker.",
+    "webProse3": "Læringskort i en tabulatordelt UTF-8-fil, klare til å importeres i Anki.",
+    "webProse4": "Rekkefølgen av kommunikasjonsutfordringer i 18 konstruerte læringsscener.",
+    "webProse5": "Ana, Miguel og informasjonen som mangler i scenene.",
+    "webProse6": "Ett strukturert, utskrivbart arbeidsark for hvert kapittel.",
+    "webProse7": "Det opprinnelige vertsstedet for de 18 MP3-filene. Ingen lydkopier ligger på GitHub.",
+    "webProse8": "Tidslinjen viser oppdiktede kommunikasjonsproblemer, ikke historiske hendelser. Se kildehenvisningene i boken for språk- og kulturhistorie."
   },
   "pl": {
     "language": "Język",
@@ -973,7 +1081,16 @@ window.ReaderLanguageData={
     "s43": "Przewodnik do nauki",
     "s44": "Przeczytaj odpowiedni rozdział i w razie potrzeby odtwórz krótkie fragmenty ponownie.",
     "s45": "Na serwerach Internet Archive. Przeczytaj odpowiedni rozdział i w razie potrzeby odtwórz krótkie fragmenty ponownie.",
-    "s46": "Inne przewodniki"
+    "s46": "Inne przewodniki",
+    "webProse0": "Te autorskie dialogi edukacyjne pokazują przełączanie się między językami, hiszpańskie formy pochodzenia angielskiego i znaczenia regionalne. Spanglish nie jest jednolitym sposobem mówienia: to scenki do nauki, a nie transkrypcje wypowiedzi jednej społeczności.",
+    "webProse1": "Porównania regionalne oznaczono osobno od hiszpańskich form powstałych pod wpływem angielskiego. Definicje i przykłady są zgodne ze słownikiem w książce, który podaje źródła.",
+    "webProse2": "Udokumentowane hiszpańskie formy pochodzenia angielskiego oraz osobne porównania regionalne z przykładami w kontekście i linkami do źródeł.",
+    "webProse3": "Fiszki w formacie UTF-8 z polami oddzielonymi tabulatorami, gotowe do importu do Anki.",
+    "webProse4": "Kolejne wyzwania komunikacyjne w 18 opracowanych w tym celu scenkach edukacyjnych.",
+    "webProse5": "Ana, Miguel i informacje, których brakuje w poszczególnych scenkach.",
+    "webProse6": "Uporządkowana karta pracy do wydruku do każdego rozdziału.",
+    "webProse7": "Oryginalne miejsce udostępniania 18 plików MP3. Kopii nagrań nie ma w serwisie GitHub.",
+    "webProse8": "Oś czasu przedstawia fikcyjne problemy komunikacyjne, nie wydarzenia historyczne. Informacji o historii języka i kultury szukaj w przypisach do źródeł w książce."
   },
   "da": {
     "language": "Sprog",
@@ -1048,7 +1165,16 @@ window.ReaderLanguageData={
     "s43": "Studievejledning",
     "s44": "Læs det tilsvarende kapitel, og genafspil korte passager efter behov.",
     "s45": "Lyd hos Internet Archive. Læs det tilsvarende kapitel, og genafspil korte passager efter behov.",
-    "s46": "Andre læseguider"
+    "s46": "Andre læseguider",
+    "webProse0": "Disse originale øvedialoger undersøger sprogskift, spanske former afledt af engelsk og regionale betydninger. Spanglish er ikke én ensartet måde at tale på: eksemplerne er skrevet til brug i undervisningen og er ikke afskrifter fra ét sprogsamfund.",
+    "webProse1": "Regionale sammenligninger er markeret særskilt fra spanske former opstået gennem kontakt med engelsk. Definitionerne og eksemplerne følger ordbogen med kildeangivelser i bogen.",
+    "webProse2": "Dokumenterede spanske former fra engelsk og særskilte regionale sammenligninger med eksempler i kontekst og kildelinks.",
+    "webProse3": "Øvekort i en tabulatorsepareret UTF-8-fil, klar til import i Anki.",
+    "webProse4": "Rækken af kommunikationsudfordringer i 18 konstruerede øvescener.",
+    "webProse5": "Ana, Miguel og de oplysninger, der mangler i scenerne.",
+    "webProse6": "Et struktureret arbejdsark til udskrift for hvert kapitel.",
+    "webProse7": "Det oprindelige værtssted for de 18 MP3-filer. GitHub lagrer ingen kopier af lydfilerne.",
+    "webProse8": "Tidslinjen viser fiktive kommunikationsproblemer, ikke historiske begivenheder. Se bogens kildenoter for sprog- og kulturhistorie."
   },
   "fi": {
     "language": "Kieli",
@@ -1123,6 +1249,15 @@ window.ReaderLanguageData={
     "s43": "Opiskeluopas",
     "s44": "Lue vastaava luku ja kuuntele lyhyet kohdat tarvittaessa uudelleen.",
     "s45": "Äänitteet Internet Archivessa. Lue vastaava luku ja kuuntele lyhyet kohdat tarvittaessa uudelleen.",
-    "s46": "Muut lukuoppaat"
+    "s46": "Muut lukuoppaat",
+    "webProse0": "Alkuperäisissä opetuskeskusteluissa tarkastellaan kielten vaihtelua, englannista peräisin olevia espanjan muotoja ja alueellisia merkityksiä. Spanglish ei ole yksi yhtenäinen puhetapa: esimerkit on laadittu oppimista varten, eikä niitä ole litteroitu yhden yhteisön puheesta.",
+    "webProse1": "Alueelliset vertailut on merkitty erikseen englannin vaikutuksesta syntyneistä espanjan muodoista. Määritelmät ja esimerkit noudattavat kirjan lähteistettyä sanakirjaa.",
+    "webProse2": "Dokumentoituja englannista peräisin olevia espanjan muotoja ja erillisiä aluevertailuja, käyttöesimerkkejä ja lähdelinkkejä.",
+    "webProse3": "Ankiin valmiit opiskelukortit UTF-8-tiedostona, jossa kentät on erotettu sarkaimilla.",
+    "webProse4": "Viestintähaasteiden eteneminen 18:ssä oppimista varten laaditussa kohtauksessa.",
+    "webProse5": "Ana, Miguel ja kohtauksista puuttuvat tiedot.",
+    "webProse6": "Jokaiseen lukuun jäsennelty, tulostettava tehtäväarkki.",
+    "webProse7": "Kaikkien 18 MP3-tiedoston alkuperäinen tallennuspaikka. GitHubissa ei säilytetä äänitiedostojen kopioita.",
+    "webProse8": "Aikajana kuvaa kuvitteellisia viestintäongelmia, ei historiallisia tapahtumia. Kielen ja kulttuurin historiasta voit lukea kirjan lähdeviitteistä."
   }
 };

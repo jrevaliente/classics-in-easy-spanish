@@ -47,7 +47,17 @@ window.ReaderLanguageData = {
     "s18": "Printable Reader Companion",
     "s19": "Companion PDF",
     "s20": "How to read with the companion",
-    "s21": "First read a chapter in Spanish without interruption; then listen to the same chapter, review challenging words, and record one observation about the story. The timeline and character map contain spoilers and are best consulted after the relevant chapters."
+    "s21": "First read a chapter in Spanish without interruption; then listen to the same chapter, review challenging words, and record one observation about the story. The timeline and character map contain spoilers and are best consulted after the relevant chapters.",
+    "rg11": "View the",
+    "rg12": "Internet Archive collection ↗",
+    "rg13": ". If a player fails to load, choose “Open MP3”. Availability and playback depend on the external host.",
+    "rg14": "145 contextual entries with English translations and Spanish definitions.",
+    "rg15": "145 import-ready cards for spaced repetition.",
+    "rg16": "Understand the story’s changing conflicts; plot spoilers.",
+    "rg17": "Relationships, power and competing hopes; plot spoilers.",
+    "rg18": "Reflective questions for all 29 original chapters.",
+    "rg19": "A 33-page print-ready note-taking booklet.",
+    "rg20": "The B2 level is an internal editorial assessment, not an official CEFR certification. This companion does not substitute for the book; the availability of the site does not establish that the book or its linked audio is publication-ready."
   },
   "es": {
     "auto": "Automático",
@@ -96,7 +106,17 @@ window.ReaderLanguageData = {
     "s18": "Guía de lectura imprimible",
     "s19": "Guía de lectura en PDF",
     "s20": "Cómo usar la guía",
-    "s21": "Lee primero un capítulo en español. Escucha la grabación correspondiente. Haz pausas y repite los pasajes difíciles. La cronología y el mapa de personajes contienen spoilers."
+    "s21": "Lee primero un capítulo en español. Escucha la grabación correspondiente. Haz pausas y repite los pasajes difíciles. La cronología y el mapa de personajes contienen spoilers.",
+    "rg11": "Consulta la",
+    "rg12": "colección de Internet Archive ↗",
+    "rg13": ". Si un reproductor no carga, elige «Abrir MP3». La disponibilidad y la reproducción dependen del alojamiento externo.",
+    "rg14": "145 entradas contextuales con traducciones al inglés y definiciones en español.",
+    "rg15": "145 tarjetas listas para importar y repasar con repetición espaciada.",
+    "rg16": "Entiende cómo evolucionan los conflictos del relato. Revela la trama.",
+    "rg17": "Relaciones, poder y esperanzas enfrentadas. Revela la trama.",
+    "rg18": "Preguntas de reflexión para los 29 capítulos originales.",
+    "rg19": "Cuaderno de 33 páginas para tomar notas, listo para imprimir.",
+    "rg20": "El nivel B2 es una valoración editorial interna, no una certificación oficial del MCER. Esta web complementa el libro y no lo sustituye. Que esté disponible no significa que el libro o el audio enlazado estén listos para publicarse."
   },
   "ca": {
     "auto": "Automàtic",
@@ -145,7 +165,17 @@ window.ReaderLanguageData = {
     "s18": "Guia de lectura imprimible",
     "s19": "Guia de lectura en PDF",
     "s20": "Com s’utilitza la guia",
-    "s21": "Llegeix primer un capítol en espanyol. Escolta l’enregistrament corresponent. Fes pauses i repeteix els passatges difícils. La cronologia i el mapa de personatges revelen detalls de la trama."
+    "s21": "Llegeix primer un capítol en espanyol. Escolta l’enregistrament corresponent. Fes pauses i repeteix els passatges difícils. La cronologia i el mapa de personatges revelen detalls de la trama.",
+    "rg11": "Consulta la",
+    "rg12": "col·lecció d’Internet Archive ↗",
+    "rg13": ". Si un reproductor no es carrega, tria «Obre l’MP3». La disponibilitat i la reproducció depenen de l’allotjament extern.",
+    "rg14": "145 entrades contextuals amb traduccions a l’anglès i definicions en castellà.",
+    "rg15": "145 targetes llestes per importar i repassar amb repetició espaiada.",
+    "rg16": "Entén com evolucionen els conflictes del relat. Revela la trama.",
+    "rg17": "Relacions, poder i esperances enfrontades. Revela la trama.",
+    "rg18": "Preguntes de reflexió per als 29 capítols originals.",
+    "rg19": "Quadern de 33 pàgines per prendre notes, llest per imprimir.",
+    "rg20": "El nivell B2 és una valoració editorial interna, no una certificació oficial del MECR. Aquest web complementa el llibre i no el substitueix. Que estigui disponible no vol dir que el llibre o l’àudio enllaçat es puguin publicar."
   },
   "de": {
     "auto": "Automatisch",
@@ -194,7 +224,17 @@ window.ReaderLanguageData = {
     "s18": "Lesehilfe zum Ausdrucken",
     "s19": "Lesehilfe als PDF",
     "s20": "So nutzt du die Lesehilfe",
-    "s21": "Lies zuerst ein Kapitel auf Spanisch. Höre die passende Aufnahme. Halte an und wiederhole schwierige Stellen. Zeitleiste und Figurenübersicht verraten Teile der Handlung."
+    "s21": "Lies zuerst ein Kapitel auf Spanisch. Höre die passende Aufnahme. Halte an und wiederhole schwierige Stellen. Zeitleiste und Figurenübersicht verraten Teile der Handlung.",
+    "rg11": "Hier geht es zur",
+    "rg12": "Sammlung im Internet Archive ↗",
+    "rg13": ". Falls ein Player nicht lädt, wähle „MP3 öffnen“. Verfügbarkeit und Wiedergabe hängen vom externen Anbieter ab.",
+    "rg14": "145 kontextbezogene Einträge mit englischen Übersetzungen und spanischen Definitionen.",
+    "rg15": "145 importfertige Lernkarten für das Lernen mit verteilten Wiederholungen.",
+    "rg16": "Verfolge, wie sich die Konflikte der Geschichte entwickeln. Enthält Spoiler.",
+    "rg17": "Beziehungen, Macht und konkurrierende Hoffnungen. Enthält Spoiler.",
+    "rg18": "Fragen zum Nachdenken zu allen 29 ursprünglichen Kapiteln.",
+    "rg19": "Druckfertiges Notizheft mit 33 Seiten.",
+    "rg20": "Das Niveau B2 beruht auf einer redaktionellen Einschätzung und ist keine offizielle GER-Zertifizierung. Diese Website ergänzt das Buch, ersetzt es aber nicht. Ihre Verfügbarkeit bedeutet nicht, dass das Buch oder die verlinkten Aufnahmen veröffentlichungsreif sind."
   },
   "fr": {
     "auto": "Automatique",
@@ -243,7 +283,17 @@ window.ReaderLanguageData = {
     "s18": "Guide de lecture imprimable",
     "s19": "Guide de lecture en PDF",
     "s20": "Comment utiliser le guide",
-    "s21": "Lisez d’abord un chapitre en espagnol. Écoutez l’enregistrement correspondant. Mettez en pause et réécoutez les passages difficiles. La chronologie et la carte des personnages révèlent des éléments de l’intrigue."
+    "s21": "Lisez d’abord un chapitre en espagnol. Écoutez l’enregistrement correspondant. Mettez en pause et réécoutez les passages difficiles. La chronologie et la carte des personnages révèlent des éléments de l’intrigue.",
+    "rg11": "Consultez la",
+    "rg12": "collection Internet Archive ↗",
+    "rg13": ". Si un lecteur ne se charge pas, sélectionnez « Ouvrir le MP3 ». La disponibilité et la lecture dépendent de l’hébergeur externe.",
+    "rg14": "145 entrées en contexte avec traductions anglaises et définitions espagnoles.",
+    "rg15": "145 cartes prêtes à importer pour la répétition espacée.",
+    "rg16": "Comprenez comment évoluent les conflits du récit. Révèle l’intrigue.",
+    "rg17": "Relations, pouvoir et espoirs opposés. Révèle l’intrigue.",
+    "rg18": "Questions de réflexion pour les 29 chapitres originaux.",
+    "rg19": "Cahier de prise de notes de 33 pages prêt à imprimer.",
+    "rg20": "Le niveau B2 est une évaluation éditoriale interne, pas une certification officielle du CECRL. Ce site accompagne le livre sans le remplacer. Sa mise en ligne ne signifie pas que le livre ou les enregistrements liés sont prêts à être publiés."
   },
   "it": {
     "auto": "Automatico",
@@ -292,7 +342,17 @@ window.ReaderLanguageData = {
     "s18": "Guida alla lettura stampabile",
     "s19": "Guida alla lettura in PDF",
     "s20": "Come usare la guida",
-    "s21": "Leggi prima un capitolo in spagnolo. Ascolta la registrazione corrispondente. Metti in pausa e riascolta i passaggi difficili. Cronologia e mappa dei personaggi contengono spoiler."
+    "s21": "Leggi prima un capitolo in spagnolo. Ascolta la registrazione corrispondente. Metti in pausa e riascolta i passaggi difficili. Cronologia e mappa dei personaggi contengono spoiler.",
+    "rg11": "Consulta la",
+    "rg12": "raccolta di Internet Archive ↗",
+    "rg13": ". Se un lettore non si carica, seleziona «Apri MP3». La disponibilità e la riproduzione dipendono dal servizio esterno.",
+    "rg14": "145 voci contestualizzate con traduzioni in inglese e definizioni in spagnolo.",
+    "rg15": "145 carte pronte da importare per la ripetizione dilazionata.",
+    "rg16": "Scopri come cambiano i conflitti della storia. Contiene spoiler.",
+    "rg17": "Relazioni, potere e aspirazioni contrastanti. Contiene spoiler.",
+    "rg18": "Domande di riflessione per tutti i 29 capitoli originali.",
+    "rg19": "Quaderno di 33 pagine per prendere appunti, pronto da stampare.",
+    "rg20": "Il livello B2 è una valutazione editoriale interna, non una certificazione ufficiale del QCER. Questo sito accompagna il libro senza sostituirlo. La sua disponibilità non significa che il libro o gli audio collegati siano pronti per la pubblicazione."
   },
   "pt-BR": {
     "auto": "Automático",
@@ -341,7 +401,17 @@ window.ReaderLanguageData = {
     "s18": "Guia de leitura para imprimir",
     "s19": "Guia de leitura em PDF",
     "s20": "Como usar o guia",
-    "s21": "Leia primeiro um capítulo em espanhol. Ouça a gravação correspondente. Pause e repita os trechos difíceis. A cronologia e o mapa de personagens contêm spoilers."
+    "s21": "Leia primeiro um capítulo em espanhol. Ouça a gravação correspondente. Pause e repita os trechos difíceis. A cronologia e o mapa de personagens contêm spoilers.",
+    "rg11": "Veja a",
+    "rg12": "coleção do Internet Archive ↗",
+    "rg13": ". Se um reprodutor não carregar, selecione “Abrir MP3”. A disponibilidade e a reprodução dependem do serviço externo.",
+    "rg14": "145 verbetes contextualizados com traduções em inglês e definições em espanhol.",
+    "rg15": "145 cartões prontos para importar e revisar com repetição espaçada.",
+    "rg16": "Entenda como os conflitos do enredo mudam. Contém spoilers.",
+    "rg17": "Relações, poder e expectativas conflitantes. Contém spoilers.",
+    "rg18": "Perguntas de reflexão para os 29 capítulos originais.",
+    "rg19": "Caderno de anotações de 33 páginas pronto para imprimir.",
+    "rg20": "O nível B2 é uma avaliação editorial interna, não uma certificação oficial do QECR. Este site é um complemento e não substitui o livro. Sua disponibilidade não significa que o livro ou o áudio vinculado estejam prontos para publicação."
   },
   "pt-PT": {
     "auto": "Automático",
@@ -390,7 +460,17 @@ window.ReaderLanguageData = {
     "s18": "Guia de leitura para impressão",
     "s19": "Guia de leitura em PDF",
     "s20": "Como usar o guia",
-    "s21": "Lê primeiro um capítulo em espanhol. Ouve a gravação correspondente. Faz pausas e repete as passagens difíceis. A cronologia e o mapa de personagens revelam detalhes da trama."
+    "s21": "Lê primeiro um capítulo em espanhol. Ouve a gravação correspondente. Faz pausas e repete as passagens difíceis. A cronologia e o mapa de personagens revelam detalhes da trama.",
+    "rg11": "Consulta a",
+    "rg12": "coleção do Internet Archive ↗",
+    "rg13": ". Se um leitor não carregar, seleciona «Abrir MP3». A disponibilidade e a reprodução dependem do serviço externo.",
+    "rg14": "145 entradas contextualizadas com traduções em inglês e definições em espanhol.",
+    "rg15": "145 cartões prontos a importar e rever com repetição espaçada.",
+    "rg16": "Percebe como evoluem os conflitos da história. Revela a intriga.",
+    "rg17": "Relações, poder e expectativas opostas. Revela a intriga.",
+    "rg18": "Perguntas de reflexão para os 29 capítulos originais.",
+    "rg19": "Caderno de apontamentos de 33 páginas, pronto a imprimir.",
+    "rg20": "O nível B2 é uma avaliação editorial interna, não uma certificação oficial do QECR. Este sítio complementa o livro e não o substitui. Estar disponível não significa que o livro ou os áudios associados estejam prontos para publicação."
   },
   "nl": {
     "auto": "Automatisch",
@@ -439,7 +519,17 @@ window.ReaderLanguageData = {
     "s18": "Afdrukbare leesgids",
     "s19": "Leesgids als PDF",
     "s20": "Zo gebruik je de gids",
-    "s21": "Lees eerst een hoofdstuk in het Spaans. Luister naar de bijbehorende opname. Pauzeer en herhaal lastige passages. De tijdlijn en het personageschema bevatten spoilers."
+    "s21": "Lees eerst een hoofdstuk in het Spaans. Luister naar de bijbehorende opname. Pauzeer en herhaal lastige passages. De tijdlijn en het personageschema bevatten spoilers.",
+    "rg11": "Bekijk de",
+    "rg12": "collectie van het Internet Archive ↗",
+    "rg13": ". Kies ‘MP3 openen’ als een speler niet laadt. De beschikbaarheid en het afspelen zijn afhankelijk van de externe dienst.",
+    "rg14": "145 woorden en uitdrukkingen in context met Engelse vertalingen en Spaanse definities.",
+    "rg15": "145 kaartjes om te importeren en gespreid te herhalen.",
+    "rg16": "Begrijp hoe de conflicten in het verhaal veranderen. Bevat spoilers.",
+    "rg17": "Relaties, macht en botsende verwachtingen. Bevat spoilers.",
+    "rg18": "Reflectievragen bij alle 29 oorspronkelijke hoofdstukken.",
+    "rg19": "Afdrukklaar notitieboek van 33 pagina’s.",
+    "rg20": "Het B2-niveau is een interne redactionele inschatting, geen officiële ERK-certificering. Deze site vult het boek aan, maar vervangt het niet. Dat de site online staat, betekent niet dat het boek of de gekoppelde audio klaar zijn voor publicatie."
   },
   "sv": {
     "auto": "Automatiskt",
@@ -488,7 +578,17 @@ window.ReaderLanguageData = {
     "s18": "Utskrivbar läsguide",
     "s19": "Läsguide som PDF",
     "s20": "Så använder du guiden",
-    "s21": "Läs först ett kapitel på spanska. Lyssna på motsvarande inspelning. Pausa och spela upp svåra avsnitt igen. Tidslinjen och personöversikten avslöjar delar av handlingen."
+    "s21": "Läs först ett kapitel på spanska. Lyssna på motsvarande inspelning. Pausa och spela upp svåra avsnitt igen. Tidslinjen och personöversikten avslöjar delar av handlingen.",
+    "rg11": "Se",
+    "rg12": "samlingen på Internet Archive ↗",
+    "rg13": ". Om spelaren inte laddas, välj ”Öppna MP3”. Tillgång och uppspelning beror på den externa tjänsten.",
+    "rg14": "145 uppslagsord med sammanhang, engelska översättningar och spanska definitioner.",
+    "rg15": "145 färdiga kort att importera för repetition med mellanrum.",
+    "rg16": "Se hur berättelsens konflikter förändras. Innehåller avslöjanden.",
+    "rg17": "Relationer, makt och motstridiga förhoppningar. Innehåller avslöjanden.",
+    "rg18": "Reflektionsfrågor till alla 29 originalkapitel.",
+    "rg19": "Utskriftsklart anteckningshäfte på 33 sidor.",
+    "rg20": "B2 är en intern redaktionell bedömning, inte ett officiellt GERS-intyg. Webbplatsen kompletterar boken men ersätter den inte. Att webbplatsen är tillgänglig betyder inte att boken eller de länkade ljudfilerna är klara för publicering."
   },
   "ja": {
     "auto": "自動",
@@ -537,7 +637,17 @@ window.ReaderLanguageData = {
     "s18": "印刷用読書ガイド",
     "s19": "読書ガイド（PDF）",
     "s20": "ガイドの使い方",
-    "s21": "まずスペイン語で一章を読みましょう。 該当する録音を聴き、難しい箇所では一時停止して聴き直しましょう。 年表と相関図にはネタバレがあります。"
+    "s21": "まずスペイン語で一章を読みましょう。 該当する録音を聴き、難しい箇所では一時停止して聴き直しましょう。 年表と相関図にはネタバレがあります。",
+    "rg11": "音声の一覧：",
+    "rg12": "Internet Archive のコレクション ↗",
+    "rg13": "。プレーヤーが読み込まれない場合は「MP3 を開く」を選んでください。提供状況と再生は外部サービスに依存します。",
+    "rg14": "英訳とスペイン語の定義が付いた、文脈付きの145項目。",
+    "rg15": "間隔反復学習に使える、取り込み可能な145枚のカード。",
+    "rg16": "物語の対立がどう変化するかを理解します（ネタバレあり）。",
+    "rg17": "人間関係、権力、対立する期待（ネタバレあり）。",
+    "rg18": "原作全29章について考えるための質問。",
+    "rg19": "印刷して使える、全33ページのノート用冊子。",
+    "rg20": "B2 は編集部による目安であり、CEFR の公式認定ではありません。このサイトは本の補助教材です。サイトが利用できることは、本やリンク先の音声が公開準備済みであることを意味しません。"
   },
   "nb": {
     "auto": "Automatisk",
@@ -586,7 +696,17 @@ window.ReaderLanguageData = {
     "s18": "Utskriftsvennlig leseguide",
     "s19": "Leseguide i PDF",
     "s20": "Slik bruker du guiden",
-    "s21": "Les først et kapittel på spansk. Lytt til den tilsvarende innspillingen. Sett på pause og spill vanskelige partier på nytt. Tidslinjen og personoversikten røper deler av handlingen."
+    "s21": "Les først et kapittel på spansk. Lytt til den tilsvarende innspillingen. Sett på pause og spill vanskelige partier på nytt. Tidslinjen og personoversikten røper deler av handlingen.",
+    "rg11": "Se",
+    "rg12": "samlingen på Internet Archive ↗",
+    "rg13": ". Velg «Åpne MP3» hvis en spiller ikke lastes inn. Tilgang og avspilling avhenger av den eksterne tjenesten.",
+    "rg14": "145 oppslag med kontekst, engelske oversettelser og spanske definisjoner.",
+    "rg15": "145 kort klare til import og repetisjon med mellomrom.",
+    "rg16": "Se hvordan konfliktene i fortellingen utvikler seg. Inneholder avsløringer.",
+    "rg17": "Forhold, makt og motstridende håp. Inneholder avsløringer.",
+    "rg18": "Refleksjonsspørsmål til alle de 29 opprinnelige kapitlene.",
+    "rg19": "Utskriftsklart notathefte på 33 sider.",
+    "rg20": "B2 er en intern redaksjonell vurdering, ikke en offisiell sertifisering etter det felles europeiske rammeverket. Nettstedet supplerer boka, men erstatter den ikke. At nettstedet er tilgjengelig, betyr ikke at boka eller den lenkede lyden er klar for publisering."
   },
   "pl": {
     "auto": "Automatycznie",
@@ -635,7 +755,17 @@ window.ReaderLanguageData = {
     "s18": "Przewodnik do lektury do druku",
     "s19": "Przewodnik do lektury w PDF",
     "s20": "Jak korzystać z przewodnika",
-    "s21": "Najpierw przeczytaj rozdział po hiszpańsku. Posłuchaj odpowiedniego nagrania. Zatrzymuj je i odtwarzaj trudne fragmenty ponownie. Oś czasu i mapa postaci zdradzają elementy fabuły."
+    "s21": "Najpierw przeczytaj rozdział po hiszpańsku. Posłuchaj odpowiedniego nagrania. Zatrzymuj je i odtwarzaj trudne fragmenty ponownie. Oś czasu i mapa postaci zdradzają elementy fabuły.",
+    "rg11": "Zobacz",
+    "rg12": "kolekcję w Internet Archive ↗",
+    "rg13": ". Jeśli odtwarzacz się nie ładuje, wybierz „Otwórz MP3”. Dostępność i odtwarzanie zależą od zewnętrznego serwisu.",
+    "rg14": "145 haseł z kontekstem, angielskimi tłumaczeniami i hiszpańskimi definicjami.",
+    "rg15": "145 fiszek gotowych do importu i powtórek w odstępach.",
+    "rg16": "Zobacz, jak zmieniają się konflikty w fabule. Zawiera spoilery.",
+    "rg17": "Relacje, władza i sprzeczne nadzieje. Zawiera spoilery.",
+    "rg18": "Pytania do refleksji nad wszystkimi 29 oryginalnymi rozdziałami.",
+    "rg19": "33-stronicowy zeszyt do notatek, gotowy do wydruku.",
+    "rg20": "Poziom B2 to wewnętrzna ocena redakcyjna, a nie oficjalny certyfikat ESOKJ. Witryna jest dodatkiem do książki i jej nie zastępuje. To, że jest dostępna, nie oznacza, że książka lub podlinkowane nagrania są gotowe do publikacji."
   },
   "da": {
     "auto": "Automatisk",
@@ -684,7 +814,17 @@ window.ReaderLanguageData = {
     "s18": "Læseguide til udskrift",
     "s19": "Læseguide som PDF",
     "s20": "Sådan bruger du guiden",
-    "s21": "Læs først et kapitel på spansk. Lyt til den tilsvarende optagelse. Sæt på pause og gentag svære passager. Tidslinjen og personoversigten afslører dele af handlingen."
+    "s21": "Læs først et kapitel på spansk. Lyt til den tilsvarende optagelse. Sæt på pause og gentag svære passager. Tidslinjen og personoversigten afslører dele af handlingen.",
+    "rg11": "Se",
+    "rg12": "samlingen på Internet Archive ↗",
+    "rg13": ". Hvis en afspiller ikke indlæses, skal du vælge »Åbn MP3«. Tilgængelighed og afspilning afhænger af den eksterne tjeneste.",
+    "rg14": "145 opslag med kontekst, engelske oversættelser og spanske definitioner.",
+    "rg15": "145 kort, der er klar til import og repetition med mellemrum.",
+    "rg16": "Se, hvordan fortællingens konflikter udvikler sig. Indeholder spoilere.",
+    "rg17": "Relationer, magt og modstridende forhåbninger. Indeholder spoilere.",
+    "rg18": "Refleksionsspørgsmål til alle 29 originalkapitler.",
+    "rg19": "Udskriftsklart notehæfte på 33 sider.",
+    "rg20": "B2 er en intern redaktionel vurdering, ikke et officielt CEFR-certifikat. Webstedet supplerer bogen, men erstatter den ikke. At webstedet er tilgængeligt, betyder ikke, at bogen eller de linkede optagelser er klar til udgivelse."
   },
   "fi": {
     "auto": "Automaattinen",
@@ -733,6 +873,16 @@ window.ReaderLanguageData = {
     "s18": "Tulostettava lukuopas",
     "s19": "Lukuopas PDF-tiedostona",
     "s20": "Oppaan käyttö",
-    "s21": "Lue ensin yksi luku espanjaksi. Kuuntele vastaava äänite. Pysäytä ja kuuntele vaikeat kohdat uudelleen. Aikajana ja henkilökartta sisältävät juonipaljastuksia."
+    "s21": "Lue ensin yksi luku espanjaksi. Kuuntele vastaava äänite. Pysäytä ja kuuntele vaikeat kohdat uudelleen. Aikajana ja henkilökartta sisältävät juonipaljastuksia.",
+    "rg11": "Katso",
+    "rg12": "Internet Archiven kokoelma ↗",
+    "rg13": ". Jos soitin ei lataudu, valitse ”Avaa MP3”. Saatavuus ja toisto riippuvat ulkopuolisesta palvelusta.",
+    "rg14": "145 sanaa asiayhteyksineen, englanninkieliset käännökset ja espanjankieliset määritelmät.",
+    "rg15": "145 tuontivalmista muistikorttia jaksotettuun kertaukseen.",
+    "rg16": "Seuraa, miten kertomuksen ristiriidat muuttuvat. Sisältää juonipaljastuksia.",
+    "rg17": "Ihmissuhteita, valtaa ja toistensa kanssa ristiriidassa olevia toiveita. Sisältää juonipaljastuksia.",
+    "rg18": "Pohdintakysymyksiä alkuperäisteoksen kaikkiin 29 lukuun.",
+    "rg19": "Valmiiksi tulostettava 33-sivuinen muistiinpanovihko.",
+    "rg20": "B2 on toimituksen sisäinen arvio, ei eurooppalaisen viitekehyksen mukainen virallinen todistus. Sivusto täydentää kirjaa, mutta ei korvaa sitä. Sivuston saatavuus ei tarkoita, että kirja tai linkitetyt äänitteet olisivat valmiita julkaistaviksi."
   }
 };
