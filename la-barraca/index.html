@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html><html lang="en-US"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>La Barraca in Easy Spanish — B1 Companion</title>
 <meta name="description" content="Spanish audio and study resources for La Barraca in Easy Spanish — B1.">
 <style>
@@ -11,27 +11,46 @@ header{display:grid;grid-template-columns:220px 1fr;gap:30px;align-items:center}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{border:1px solid #c8bda8;padding:16px;background:white}a{color:var(--red);font-weight:bold}
 code{font-family:Consolas,monospace;font-size:.92em}
 @media(max-width:700px){header{grid-template-columns:1fr}.cover{max-width:230px}.grid{grid-template-columns:1fr}}
-</style></head><body><div class="wrap"><header><img class="cover" src="assets/cover.jpg?v=3" alt="La Barraca in Easy Spanish — B1 book cover"><div><div class="eyebrow">Classics in Easy Spanish</div>
-<h1>La Barraca<br><span style="color:var(--red)">in Easy Spanish</span></h1><div class="badge">B1 · SPANISH FROM SPAIN</div>
-<p>Spanish audio and study resources for the Easy Spanish pedagogical adaptation.</p><p><b>Vicente Blasco Ibáñez</b><br>Adapted by José Revaliente</p></div></header>
-<section><h2>Spanish Audio</h2><p>Listen while reading the corresponding chapter in the book.</p>
-<div class="track"><b>Chapter 1</b><audio controls preload="metadata"><source src="audio/C1.mp3?v=3" type="audio/mpeg">Your browser does not support MP3 audio.</audio></div>
-<div class="track"><b>Chapter 2</b><audio controls preload="metadata"><source src="audio/C2.mp3?v=3" type="audio/mpeg">Your browser does not support MP3 audio.</audio></div>
-<div class="track"><b>Chapter 3</b><audio controls preload="metadata"><source src="audio/C3.mp3?v=3" type="audio/mpeg">Your browser does not support MP3 audio.</audio></div>
-<div class="track"><b>Chapter 4</b><audio controls preload="metadata"><source src="audio/C4.mp3?v=3" type="audio/mpeg">Your browser does not support MP3 audio.</audio></div>
-<div class="track"><b>Chapter 5</b><audio controls preload="metadata"><source src="audio/C5.mp3?v=3" type="audio/mpeg">Your browser does not support MP3 audio.</audio></div>
-<div class="track"><b>Chapter 6</b><audio controls preload="metadata"><source src="audio/C6.mp3?v=3" type="audio/mpeg">Your browser does not support MP3 audio.</audio></div>
-<div class="track"><b>Chapter 7</b><audio controls preload="metadata"><source src="audio/C7.mp3?v=3" type="audio/mpeg">Your browser does not support MP3 audio.</audio></div>
-<div class="track"><b>Chapter 8</b><audio controls preload="metadata"><source src="audio/C8.mp3?v=3" type="audio/mpeg">Your browser does not support MP3 audio.</audio></div>
-<div class="track"><b>Chapter 9</b><audio controls preload="metadata"><source src="audio/C9.mp3?v=3" type="audio/mpeg">Your browser does not support MP3 audio.</audio></div>
-<div class="track"><b>Chapter 10</b><audio controls preload="metadata"><source src="audio/C10.mp3?v=3" type="audio/mpeg">Your browser does not support MP3 audio.</audio></div>
+</style><style>
+.reader-preferences{display:flex;justify-content:flex-end;align-items:center;gap:8px;flex-wrap:wrap;max-width:100%}
+.reader-preferences button,.reader-preferences select{font:inherit;min-height:44px;padding:6px 10px;border-radius:5px;max-width:100%;color:var(--ink);background:var(--paper);border:1px solid var(--red);cursor:pointer}
+.reader-preferences [hidden]{display:none!important}
+@media print{.reader-preferences{display:none}}
+</style><style>
+:root[data-theme=dark]{color-scheme:dark;--cream:#201c17;--paper:#2b251e;--ink:#f3ead7;--red:#eda398;--line:#766759}
+:root[data-theme=dark] body{background:var(--cream);color:var(--ink)}
+:root[data-theme=dark] .card,:root[data-theme=dark] .track,:root[data-theme=dark] .audio-pending,:root[data-theme=dark] .notice,:root[data-theme=dark] input,:root[data-theme=dark] select{background:var(--paper);color:var(--ink);border-color:var(--line)}
+:root[data-theme=dark] .spoiler{color:#ffc2b6}
+:root[data-theme=dark] .badge{color:#241a11;border-color:#241a11}
+</style></head><body><div class="wrap"><div class="reader-preferences"><button class="theme-toggle" id="theme-toggle" type="button" hidden>Dark mode</button><select class="theme-toggle reader-language" id="reader-language" aria-label="Language" data-ui-label="language" hidden><option value="" data-ui="auto">Automatic</option><option value="en-US" lang="en-US">English (US)</option><option value="es" lang="es">Español</option><option value="ca" lang="ca">Català</option><option value="de" lang="de">Deutsch</option><option value="fr" lang="fr">Français</option><option value="it" lang="it">Italiano</option><option value="pt-BR" lang="pt-BR">Português (Brasil)</option><option value="pt-PT" lang="pt-PT">Português (Portugal)</option><option value="nl" lang="nl">Nederlands</option><option value="sv" lang="sv">Svenska</option><option value="ja" lang="ja">日本語</option><option value="nb" lang="nb">Norsk bokmål</option><option value="pl" lang="pl">Polski</option><option value="da" lang="da">Dansk</option><option value="fi" lang="fi">Suomi</option></select></div><header><img class="cover" src="assets/cover.jpg?v=3" alt="La Barraca in Easy Spanish — B1 book cover"><div><div class="eyebrow">Classics in Easy Spanish</div>
+<h1>La Barraca<br><span style="color:var(--red)">in Easy Spanish</span></h1><div class="badge">B1 · <span data-ui="country">SPANISH FROM SPAIN</span></div>
+<p><span data-ui="genericIntro">Spanish audio and study resources for the Easy Spanish pedagogical adaptation.</span></p><p><b>Vicente Blasco Ibáñez</b><br><span data-ui="author">Adapted by José Revaliente</span></p></div></header>
+<section><h2><span data-ui="audioB1">Spanish Audio</span></h2><p><span data-ui="extra7">Listen while reading the corresponding chapter in the book.</span></p>
+<div class="track"><b><span data-ui="chapterNum" data-n="1">Chapter 1</span></b><audio controls preload="metadata"><source src="audio/C1.mp3?v=3" type="audio/mpeg">Your browser does not support MP3 audio.</audio></div>
+<div class="track"><b><span data-ui="chapterNum" data-n="2">Chapter 2</span></b><audio controls preload="metadata"><source src="audio/C2.mp3?v=3" type="audio/mpeg">Your browser does not support MP3 audio.</audio></div>
+<div class="track"><b><span data-ui="chapterNum" data-n="3">Chapter 3</span></b><audio controls preload="metadata"><source src="audio/C3.mp3?v=3" type="audio/mpeg">Your browser does not support MP3 audio.</audio></div>
+<div class="track"><b><span data-ui="chapterNum" data-n="4">Chapter 4</span></b><audio controls preload="metadata"><source src="audio/C4.mp3?v=3" type="audio/mpeg">Your browser does not support MP3 audio.</audio></div>
+<div class="track"><b><span data-ui="chapterNum" data-n="5">Chapter 5</span></b><audio controls preload="metadata"><source src="audio/C5.mp3?v=3" type="audio/mpeg">Your browser does not support MP3 audio.</audio></div>
+<div class="track"><b><span data-ui="chapterNum" data-n="6">Chapter 6</span></b><audio controls preload="metadata"><source src="audio/C6.mp3?v=3" type="audio/mpeg">Your browser does not support MP3 audio.</audio></div>
+<div class="track"><b><span data-ui="chapterNum" data-n="7">Chapter 7</span></b><audio controls preload="metadata"><source src="audio/C7.mp3?v=3" type="audio/mpeg">Your browser does not support MP3 audio.</audio></div>
+<div class="track"><b><span data-ui="chapterNum" data-n="8">Chapter 8</span></b><audio controls preload="metadata"><source src="audio/C8.mp3?v=3" type="audio/mpeg">Your browser does not support MP3 audio.</audio></div>
+<div class="track"><b><span data-ui="chapterNum" data-n="9">Chapter 9</span></b><audio controls preload="metadata"><source src="audio/C9.mp3?v=3" type="audio/mpeg">Your browser does not support MP3 audio.</audio></div>
+<div class="track"><b><span data-ui="chapterNum" data-n="10">Chapter 10</span></b><audio controls preload="metadata"><source src="audio/C10.mp3?v=3" type="audio/mpeg">Your browser does not support MP3 audio.</audio></div>
 </section>
-<section><h2>Study Downloads</h2><div class="grid">
-<div class="card"><h3>Vocabulary CSV</h3><a href="downloads/la_barraca_b1_vocabulary.csv" download>Download CSV</a></div>
-<div class="card"><h3>Anki / Flashcards</h3><a href="downloads/la_barraca_b1_anki.tsv" download>Download TSV</a></div>
-<div class="card"><h3>Conflict Timeline</h3><a href="downloads/conflict_timeline.html">Open timeline</a></div>
-<div class="card"><h3>Character & Conflict Map</h3><a href="downloads/character_conflict_map.html">Open map</a></div>
-<div class="card"><h3>Printable Reading Companion</h3><a href="downloads/printable_reading_companion.html">Open / print</a></div>
+<section><h2><span data-ui="downloads">Study Downloads</span></h2><div class="grid">
+<div class="card"><h3><span data-ui="csv">Vocabulary CSV</span></h3><a href="downloads/la_barraca_b1_vocabulary.csv" download><span data-ui="getFile" data-format="CSV">Download CSV</span></a></div>
+<div class="card"><h3><span data-ui="anki">Anki / Flashcards</span></h3><a href="downloads/la_barraca_b1_anki.tsv" download><span data-ui="getFile" data-format="TSV">Download TSV</span></a></div>
+<div class="card"><h3><span data-ui="timeline">Conflict Timeline</span></h3><a href="downloads/conflict_timeline.html"><span data-ui="openTimeline">Open timeline</span></a></div>
+<div class="card"><h3><span data-ui="map">Character & Conflict Map</span></h3><a href="downloads/character_conflict_map.html"><span data-ui="openClueMap">Open map</span></a></div>
+<div class="card"><h3><span data-ui="printable">Printable Reading Companion</span></h3><a href="downloads/printable_reading_companion.html"><span data-ui="openPrint">Open / print</span></a></div>
 </div></section>
-<section><h2>How to use it</h2><p>Read first. Listen on a second pass. Use vocabulary and the conflict tools only when useful. Story first.</p></section>
-<p>No sign-up required.</p></div></body></html>
+<section><h2><span data-ui="how">How to use it</span></h2><p><span data-ui="howText">Read first. Listen on a second pass. Use vocabulary and the conflict tools only when useful. Story first.</span></p></section>
+<p><span data-ui="signup">No sign-up required.</span></p></div><script src="language-data.js?v=1"></script><script src="../shared/reader-language.js?v=1"></script><script>
+const readerText=(key, fallback, args={})=>window.ReaderLanguage?.t(key,args)??fallback;
+</script><script>
+(()=>{const root=document.documentElement,b=document.getElementById('theme-toggle');
+const draw=()=>{const dark=root.dataset.theme==='dark';b.textContent=dark?readerText('light','Light mode'):readerText('dark','Dark mode');b.setAttribute('aria-pressed',String(dark));};
+try{const t=localStorage.getItem('reader-theme-la-barraca');if(t==='dark'||t==='light')root.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: dark)').matches)root.dataset.theme='dark';}catch{}
+b.hidden=false;draw();b.addEventListener('click',()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem('reader-theme-la-barraca',root.dataset.theme)}catch{}draw()});
+document.addEventListener('reader-language-change',draw);})();
+</script></body></html>
