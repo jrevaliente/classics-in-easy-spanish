@@ -2,13 +2,15 @@
   'use strict';
   const $ = id => document.getElementById(id);
   const fold = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLocaleLowerCase().replace(/[’']/g, "'");
+  const t=(key,fallback,params={})=>window.ReaderLanguage?.t(key,params)??fallback;
+  let playing=null;
   const audios = [...document.querySelectorAll('audio')];
   $('speed').addEventListener('change', () => audios.forEach(a => { a.playbackRate = Number($('speed').value); }));
   audios.forEach(a => {
     a.addEventListener('play', () => {
       audios.forEach(other => { if (other !== a) other.pause(); });
       a.playbackRate = Number($('speed').value);
-      $('now-playing').textContent = 'Playing: ' + a.getAttribute('aria-label');
+      playing=a; updatePlaying();
     });
     a.addEventListener('error', () => { a.closest('.track').querySelector('.audio-error').hidden = false; });
   });
@@ -35,17 +37,17 @@
   function renderCard() {
     $('flash-answer').hidden = true; $('flash-answer').replaceChildren();
     $('reveal').setAttribute('aria-expanded', 'false');
-    $('reveal').textContent = 'Reveal answer';
+    $('reveal').textContent = t('reveal','Reveal answer');
     ['reveal','previous','next','shuffle'].forEach(id => { $(id).disabled = !cards.length; });
     if (!cards.length) {
-      $('flash-word').textContent = 'No cards match your filters.';
-      $('flash-progress').textContent = '0 cards'; return;
+      $('flash-word').textContent = t('c54','No cards match your filters.'); $('flash-word').lang=document.documentElement.lang;
+      updateProgress(); return;
     }
     const v = cards[index];
     const reverse = $('direction').value === 'en-ca';
     $('flash-word').textContent = reverse ? v.meaning : v.word;
     $('flash-word').lang = reverse ? 'en' : 'ca';
-    $('flash-progress').textContent = `Card ${index + 1} of ${cards.length}`;
+    updateProgress();
     $('flash-answer').append(para(reverse ? v.word : v.meaning, reverse ? 'ca' : 'en'), para(v.pos), para('Story form: ' + v.form, 'ca'), para(v.context), para(v.example, 'ca', 'example'), para('Chapter(s): ' + v.chapters.join(', ')));
   }
   function filter() {
@@ -53,7 +55,7 @@
     cards = entries.filter(v => (!chapter || v.chapters.includes(chapter)) && (!query || v.search.includes(query)));
     const selected = new Set(cards);
     entries.forEach(v => { v.el.hidden = !selected.has(v); });
-    $('results').textContent = `Showing ${cards.length} of ${entries.length} entries`;
+    updateResults();
     $('no-results').hidden = cards.length > 0;
     index = 0; renderCard();
   }
@@ -65,7 +67,7 @@
   $('reveal').addEventListener('click', () => {
     const show = $('flash-answer').hidden; $('flash-answer').hidden = !show;
     $('reveal').setAttribute('aria-expanded', String(show));
-    $('reveal').textContent = show ? 'Hide answer' : 'Reveal answer';
+    $('reveal').textContent = show ? t('hide','Hide answer') : t('reveal','Reveal answer');
   });
   $('next').addEventListener('click', () => { index = (index + 1) % cards.length; renderCard(); });
   $('previous').addEventListener('click', () => { index = (index - 1 + cards.length) % cards.length; renderCard(); });
@@ -74,4 +76,48 @@
     index = 0; renderCard();
   });
   renderCard();
+
+  function updateProgress() {
+    const n=cards.length?index+1:0, total=cards.length;
+    $('flash-progress').textContent=t('c49',total?`Card ${n} of ${total}`:'0 cards',{n,total});
+  }
+  function updateResults() {
+    const n=cards.length, total=entries.length;
+    $('results').textContent=t('c48',`Showing ${n} of ${total} entries`,{n,total});
+  }
+  function updatePlaying() {
+    const label = playing?.getAttribute('aria-label');
+    $('now-playing').textContent=label
+      ?t('c25','Playing: '+label,{title:label})
+      :t('c24','Select a story to begin.');
+  }
+  const theme=$('theme-toggle'),root=document.documentElement;
+  function themeLabel() {
+    const dark=root.dataset.theme==='dark';
+    theme.textContent=t(dark?'light':'dark',dark?'Light mode':'Dark mode');
+    theme.setAttribute('aria-pressed', String(dark));
+  }
+  theme.hidden=false;
+  theme.onclick=()=>{
+    const value=root.dataset.theme==='dark'?'light':'dark';
+    root.dataset.theme=value;
+    try { localStorage.setItem('catalan-folktales-theme',value); } catch {}
+    themeLabel();
+  };
+  function localizedLabels() {
+    audios.forEach(a=>{
+      const track=a.closest('.track');
+      const n=track.id.split('-').at(-1);
+      const title=track.querySelector('h3').textContent;
+      a.setAttribute('aria-label',t('chapterNum','Chapter '+n,{n})+': '+title);
+    });
+    themeLabel(); updatePlaying(); updateResults(); updateProgress();
+    if(!cards.length){
+      $('flash-word').textContent=t('c54','No cards match your filters.');
+      $('flash-word').lang=root.lang;
+    }
+    $('reveal').textContent=$('flash-answer').hidden?t('reveal','Reveal answer'):t('hide','Hide answer');
+  }
+  document.addEventListener('reader-language-change',localizedLabels);
+  localizedLabels();
 })();

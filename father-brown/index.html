@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-US">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -33,78 +33,100 @@ audio{width:100%;margin-top:12px}
 .note{font-size:.9rem;color:#544735;border-top:1px solid var(--rule);margin-top:30px;padding-top:14px}
 a{color:#6f0f15;text-underline-offset:3px}
 @media(max-width:650px){.resources{grid-template-columns:1fr}}
+.reader-preferences{display:flex;justify-content:flex-end;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 16px}
+.reader-preferences button,.reader-preferences select{font:inherit;min-height:44px;max-width:100%;padding:6px 10px;color:#211b17;background:#fffdf8;border:1px solid #8d1f16;border-radius:5px;cursor:pointer}
+.reader-preferences [hidden]{display:none!important}
+:root[data-reader-theme="dark"]{color-scheme:dark;--cream:#201c17;--paper:#2b251e;--white:#2b251e;--ink:#f3ead7;--red:#eda398;--line:#6d5c4d;--rule:#867362;--blue:#274f6e;--yellow:#d6a52a;--card:#28221c;--bg:#201c17;--muted:#d8ccbb}
+:root[data-reader-theme="dark"] body{background:#201c17;color:#f3ead7}
+:root[data-reader-theme="dark"] .reader-preferences button,:root[data-reader-theme="dark"] .reader-preferences select{color:#f3ead7;background:#28221c;border-color:#eda398}
+:root[data-reader-theme="dark"] .track,:root[data-reader-theme="dark"] .resource,:root[data-reader-theme="dark"] .card,:root[data-reader-theme="dark"] .hero,:root[data-reader-theme="dark"] .section,:root[data-reader-theme="dark"] section{background:#28221c;color:#f3ead7;border-color:#6d5c4d}
+:root[data-reader-theme="dark"] .notice,:root[data-reader-theme="dark"] .pill{background:#393026;color:#f3ead7;border-color:#867362}
+:root[data-reader-theme="dark"] .track p,:root[data-reader-theme="dark"] .small,:root[data-reader-theme="dark"] .note,:root[data-reader-theme="dark"] .audio-status,:root[data-reader-theme="dark"] .footer,:root[data-reader-theme="dark"] .resource p{color:#e0d3bf}
+:root[data-reader-theme="dark"] a,:root[data-reader-theme="dark"] .direct a{color:#ffc4a9}
+:root[data-reader-theme="dark"] a.button{background:#eda398;color:#211b17}
+:root[data-reader-theme="dark"] .number,:root[data-reader-theme="dark"] .badge{color:#211b17;background:#d6a52a}
+@media print{.reader-preferences{display:none!important}}
 </style>
-</head>
+<script>
+(() => {try {const saved=localStorage.getItem("father-brown-reader-theme");if(saved==="light"||saved==="dark")document.documentElement.dataset.readerTheme=saved;else if(matchMedia("(prefers-color-scheme: dark)").matches)document.documentElement.dataset.readerTheme="dark";} catch {}})();
+</script></head>
 <body>
-<main class="wrap">
+<main class="wrap"><div class="reader-preferences"><button id="reader-theme" type="button" hidden>Dark mode</button><select id="reader-language" aria-label="Language" data-ui-label="language" hidden><option value="" data-ui="auto">Automatic</option><option value="en-US" lang="en-US">English (US)</option><option value="es" lang="es">Español</option><option value="ca" lang="ca">Català</option><option value="de" lang="de">Deutsch</option><option value="fr" lang="fr">Français</option><option value="it" lang="it">Italiano</option><option value="pt-BR" lang="pt-BR">Português (Brasil)</option><option value="pt-PT" lang="pt-PT">Português (Portugal)</option><option value="nl" lang="nl">Nederlands</option><option value="sv" lang="sv">Svenska</option><option value="ja" lang="ja">日本語</option><option value="nb" lang="nb">Norsk bokmål</option><option value="pl" lang="pl">Polski</option><option value="da" lang="da">Dansk</option><option value="fi" lang="fi">Suomi</option></select></div>
 <section class="hero">
 <p class="kicker">Classics in Easy Spanish</p>
-<h1>Father Brown<br>Reader Companion</h1>
-<p><span class="badge">A2 · Spanish from Spain</span></p>
-<p>Companion resources for <em>5 Father Brown Mysteries in Easy Spanish</em>. Listen to the same Spanish story text you read in the book, then use the vocabulary and printable Case Files when useful.</p>
+<h1>Father Brown<br><span data-ui="reader">Reader Companion</span></h1>
+<p><span class="badge">A2 · <span data-ui="country">Spanish from Spain</span></span></p>
+<p><span data-ui="fatherIntro">Companion resources for</span> <em>5 Father Brown Mysteries in Easy Spanish</em>. <span data-ui="fatherLead">Listen to the same Spanish story text you read in the book, then use the vocabulary and printable Case Files when useful.</span></p>
 </section>
 
 <section class="section">
-<h2>Spanish Audio</h2>
+<h2><span data-ui="spanishAudioBare">Spanish Audio</span></h2>
 
 <article class="track" id="story-01">
-<div class="track-head"><span class="number">1</span><div><h3>La cruz azul</h3><p>26:13 · Spanish audio</p></div></div>
-<audio controls preload="none" src="audio/story-01-la-cruz-azul.mp3">Your browser does not support HTML5 audio.</audio>
-<p class="direct"><a href="audio/story-01-la-cruz-azul.mp3">Open audio file</a></p>
+<div class="track-head"><span class="number">1</span><div><h3 lang="es">La cruz azul</h3><p>26:13 · <span data-ui="spanishAudioBare">Spanish audio</span></p></div></div>
+<audio controls preload="none" src="audio/story-01-la-cruz-azul.mp3"><span data-ui="noAudio">Your browser does not support HTML5 audio.</span></audio>
+<p class="direct"><a href="audio/story-01-la-cruz-azul.mp3"><span data-ui="openAudio">Open audio file</span></a></p>
 </article>
 
 <article class="track" id="story-02">
-<div class="track-head"><span class="number">2</span><div><h3>Los pasos extraños</h3><p>26:39 · Spanish audio</p></div></div>
-<audio controls preload="none" src="audio/story-02-los-pasos-extranos.mp3">Your browser does not support HTML5 audio.</audio>
-<p class="direct"><a href="audio/story-02-los-pasos-extranos.mp3">Open audio file</a></p>
+<div class="track-head"><span class="number">2</span><div><h3 lang="es">Los pasos extraños</h3><p>26:39 · <span data-ui="spanishAudioBare">Spanish audio</span></p></div></div>
+<audio controls preload="none" src="audio/story-02-los-pasos-extranos.mp3"><span data-ui="noAudio">Your browser does not support HTML5 audio.</span></audio>
+<p class="direct"><a href="audio/story-02-los-pasos-extranos.mp3"><span data-ui="openAudio">Open audio file</span></a></p>
 </article>
 
 <article class="track" id="story-03">
-<div class="track-head"><span class="number">3</span><div><h3>Las estrellas voladoras</h3><p>25:28 · Spanish audio</p></div></div>
-<audio controls preload="none" src="audio/story-03-las-estrellas-voladoras.mp3">Your browser does not support HTML5 audio.</audio>
-<p class="direct"><a href="audio/story-03-las-estrellas-voladoras.mp3">Open audio file</a></p>
+<div class="track-head"><span class="number">3</span><div><h3 lang="es">Las estrellas voladoras</h3><p>25:28 · <span data-ui="spanishAudioBare">Spanish audio</span></p></div></div>
+<audio controls preload="none" src="audio/story-03-las-estrellas-voladoras.mp3"><span data-ui="noAudio">Your browser does not support HTML5 audio.</span></audio>
+<p class="direct"><a href="audio/story-03-las-estrellas-voladoras.mp3"><span data-ui="openAudio">Open audio file</span></a></p>
 </article>
 
 <article class="track" id="story-04">
-<div class="track-head"><span class="number">4</span><div><h3>El hombre invisible</h3><p>25:02 · Spanish audio</p></div></div>
-<audio controls preload="none" src="audio/story-04-el-hombre-invisible.mp3">Your browser does not support HTML5 audio.</audio>
-<p class="direct"><a href="audio/story-04-el-hombre-invisible.mp3">Open audio file</a></p>
+<div class="track-head"><span class="number">4</span><div><h3 lang="es">El hombre invisible</h3><p>25:02 · <span data-ui="spanishAudioBare">Spanish audio</span></p></div></div>
+<audio controls preload="none" src="audio/story-04-el-hombre-invisible.mp3"><span data-ui="noAudio">Your browser does not support HTML5 audio.</span></audio>
+<p class="direct"><a href="audio/story-04-el-hombre-invisible.mp3"><span data-ui="openAudio">Open audio file</span></a></p>
 </article>
 
 <article class="track" id="story-05">
-<div class="track-head"><span class="number">5</span><div><h3>El honor de Israel Gow</h3><p>26:16 · Spanish audio</p></div></div>
-<audio controls preload="none" src="audio/story-05-el-honor-de-israel-gow.mp3">Your browser does not support HTML5 audio.</audio>
-<p class="direct"><a href="audio/story-05-el-honor-de-israel-gow.mp3">Open audio file</a></p>
+<div class="track-head"><span class="number">5</span><div><h3 lang="es">El honor de Israel Gow</h3><p>26:16 · <span data-ui="spanishAudioBare">Spanish audio</span></p></div></div>
+<audio controls preload="none" src="audio/story-05-el-honor-de-israel-gow.mp3"><span data-ui="noAudio">Your browser does not support HTML5 audio.</span></audio>
+<p class="direct"><a href="audio/story-05-el-honor-de-israel-gow.mp3"><span data-ui="openAudio">Open audio file</span></a></p>
 </article>
 </section>
 
 <section class="section">
-<h2>Downloads</h2>
+<h2><span data-ui="downloads">Downloads</span></h2>
 <div class="resources">
 <div class="resource" id="vocabulary">
-<h3>Vocabulary Deck</h3>
-<p><a href="downloads/FB01_DIGITAL_VOCABULARY_DECK_V1.csv">CSV vocabulary deck</a></p>
-<p><a href="downloads/FB01_DIGITAL_VOCABULARY_DECK_V1_ANKI.tsv">Anki / TSV version</a></p>
+<h3><span data-ui="csv">Vocabulary Deck</span></h3>
+<p><a href="downloads/FB01_DIGITAL_VOCABULARY_DECK_V1.csv"><span data-ui="csv">CSV vocabulary deck</span></a></p>
+<p><a href="downloads/FB01_DIGITAL_VOCABULARY_DECK_V1_ANKI.tsv"><span data-ui="anki">Anki / TSV version</span></a></p>
 </div>
 <div class="resource" id="case-files">
-<h3>Printable Case Files</h3>
-<p><a href="downloads/FB01_FATHER_BROWN_CASE_FILES_V1_US_LETTER.pdf">Download the five Case Files (PDF)</a></p>
+<h3><span data-ui="caseFiles">Printable Case Files</span></h3>
+<p><a href="downloads/FB01_FATHER_BROWN_CASE_FILES_V1_US_LETTER.pdf"><span data-ui="casePdf">Download the five Case Files (PDF)</span></a></p>
 </div>
 </div>
 </section>
 
 <section class="section steps">
-<h2>Use the Companion in Five Steps</h2>
+<h2><span data-ui="fiveSteps">Use the Companion in Five Steps</span></h2>
 <ol>
-<li>Read the Spanish story first.</li>
-<li>Write your theory before checking the solution.</li>
-<li>Listen while following the same Spanish text.</li>
-<li>Review only the vocabulary you actually need.</li>
-<li>Read the story again.</li>
+<li><span data-ui="caseStep1">Read the Spanish story first.</span></li>
+<li><span data-ui="caseStep2">Write your theory before checking the solution.</span></li>
+<li><span data-ui="caseStep3">Listen while following the same Spanish text.</span></li>
+<li><span data-ui="caseStep4">Review only the vocabulary you actually need.</span></li>
+<li><span data-ui="caseStep5">Read the story again.</span></li>
 </ol>
 </section>
 
-<p class="note">No sign-up is required for these core companion resources. This companion supports the Easy Spanish retellings in the book.</p>
+<p class="note"><span data-ui="footerNoSign">No sign-up is required for these core companion resources. This companion supports the Easy Spanish retellings in the book.</span></p>
 </main>
-</body>
+<script src="language-data.js?v=1"></script><script src="../shared/reader-language.js?v=1"></script><script>
+(() => {
+ const root=document.documentElement,button=document.getElementById("reader-theme");
+ const refresh=()=>{const dark=root.dataset.readerTheme==="dark";button.textContent=window.ReaderLanguage?.t(dark?"light":"dark")??(dark?"Light mode":"Dark mode");button.setAttribute("aria-pressed",String(dark));};
+ button.hidden=false;refresh();document.addEventListener("reader-language-change",refresh);
+ button.addEventListener("click",()=>{const theme=root.dataset.readerTheme==="dark"?"light":"dark";root.dataset.readerTheme=theme;try {localStorage.setItem("father-brown-reader-theme",theme);} catch {}refresh();});
+})();
+</script></body>
 </html>
