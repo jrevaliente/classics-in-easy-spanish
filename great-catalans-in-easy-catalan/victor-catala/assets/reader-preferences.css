@@ -1,0 +1,7 @@
+/* Keep language and theme controls together; let the navigation wrap on mobile. */
+.reader-preferences{display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap;max-width:100%}
+.reader-preferences .theme-toggle{min-height:44px;max-width:100%}
+.reader-preferences select{font:inherit}
+.reader-preferences [hidden]{display:none!important}
+html[lang="ca"] .nav a small{display:none}
+@media(max-width:420px){.reader-preferences{flex-basis:100%;justify-content:flex-end}}
