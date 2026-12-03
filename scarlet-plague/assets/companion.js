@@ -15,21 +15,24 @@ const count=document.getElementById('vocab-count'),empty=document.getElementById
 const word=document.getElementById('flash-word'),meaning=document.getElementById('flash-meaning'),progress=document.getElementById('flash-progress');
 const reveal=document.getElementById('flash-reveal'),next=document.getElementById('flash-next'),shuffle=document.getElementById('flash-shuffle');
 let cards=entries.slice(),position=0;
+const t=(...args)=>window.cReaderText(...args);
 const showCard=()=>{
  const valid=cards.length>0;[reveal,next,shuffle].forEach(b=>b.disabled=!valid);
- document.getElementById('flash-empty').hidden=valid;meaning.hidden=true;reveal.setAttribute('aria-expanded','false');reveal.textContent='Reveal meaning';
- word.textContent=valid?cards[position].word:'No matching cards';meaning.textContent=valid?cards[position].meaning:'';
- progress.textContent=valid?'Card '+(position+1)+' of '+cards.length+' · Chapter '+cards[position].chapter:'0 cards';
+ document.getElementById('flash-empty').hidden=valid;meaning.hidden=true;reveal.setAttribute('aria-expanded','false');reveal.textContent=t('u36');
+ word.textContent=valid?cards[position].word:t('u40');meaning.textContent=valid?cards[position].meaning:'';
+ progress.textContent=valid?t('u42',{n:(position+1)+' / '+cards.length})+' · '+t('chapterNum',{n:cards[position].chapter}):t('u41',{n:0});
 };
 const filter=()=>{
  const key=normal(search.value.trim());
  const matches=entries.map(r=>(!chapter.value||r.chapter===chapter.value)&&normal(r.word+' '+r.meaning).includes(key));
  document.querySelectorAll('.glossary-entry').forEach((el,i)=>el.hidden=!matches[i]);
- cards=entries.filter((_,i)=>matches[i]);position=0;count.textContent=cards.length+' of 53 entries';empty.hidden=cards.length!==0;showCard();
+ cards=entries.filter((_,i)=>matches[i]);position=0;count.textContent=t('entries',{n:cards.length+' / '+entries.length});empty.hidden=cards.length!==0;showCard();
 };
 search.addEventListener('input',filter);chapter.addEventListener('change',filter);
-reveal.addEventListener('click',()=>{meaning.hidden=!meaning.hidden;reveal.setAttribute('aria-expanded',String(!meaning.hidden));reveal.textContent=meaning.hidden?'Reveal meaning':'Hide meaning';});
+reveal.addEventListener('click',()=>{meaning.hidden=!meaning.hidden;reveal.setAttribute('aria-expanded',String(!meaning.hidden));reveal.textContent=t(meaning.hidden?'u36':'u37');});
 next.addEventListener('click',()=>{position=(position+1)%cards.length;showCard();});
 shuffle.addEventListener('click',()=>{for(let i=cards.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[cards[i],cards[j]]=[cards[j],cards[i]];}position=0;showCard();});
 showCard();
+const refresh=()=>{const opened=!meaning.hidden;showCard();meaning.hidden=!opened;reveal.setAttribute('aria-expanded',String(opened));reveal.textContent=t(opened?'u37':'u36');count.textContent=t('entries',{n:cards.length+' / '+entries.length});};
+refresh(); document.addEventListener('reader-language-change',refresh);
 })();
