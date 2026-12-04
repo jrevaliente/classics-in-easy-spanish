@@ -1,5 +1,5 @@
 {
-  "sourceRevision": "AHj4eMQXP4gaWqyiMEHzrlVEcgxqK9E7Kwdc3NJ3kAFqSFjZ-6Xm-Nxjf3cnFDtW46tnv2jMcLiEUwlxv6yt3LGIHNxt8UmfPJcfVmwFYBk",
+  "sourceRevision": "AHj4eMQr_t3PmfOsait_egSARqzAzqoFx9wkY5GeiXFPCwlcaBVS6uY6ODGWQtJVJ-KzF1x1eS234W2PTq4vWO2_lhkyxajMP4hYE0hFAwc",
   "questions": [
     {
       "chapter": 1,
@@ -7,20 +7,20 @@
       "question": "¿Qué detalles del camino y del paisaje hacen que el viajero sienta que está entrando en un lugar aislado y extraño?",
       "options": [
         "a) Los bosques, los barrancos y las casas aisladas.",
-        "b) Las calles llenas de tiendas y viajeros.",
-        "c) Los grandes campos abiertos y las casas nuevas."
+        "b) El camino junto al río y las casas agrupadas alrededor de la iglesia.",
+        "c) Las colinas abiertas y los caminos que llevan a varios pueblos."
       ],
       "correct": "a) Los bosques, los barrancos y las casas aisladas.",
-      "explanation": "The narrowing road, wooded hills, ravines and isolated houses create the impression of entering a closed-off place."
+      "explanation": "The winding road, wooded hills, ravines and isolated houses create the impression of entering a closed-off place."
     },
     {
       "chapter": 1,
       "id": "01-02",
       "question": "¿Por qué la mala fama de Dunwich no depende únicamente del aspecto actual del pueblo?",
       "options": [
-        "a) Porque el pueblo es demasiado moderno.",
+        "a) Porque el estado de las casas explica por sí solo el miedo de los viajeros.",
         "b) Porque las historias antiguas hablan de ritos, ruidos y desapariciones.",
-        "c) Porque todos los vecinos han contado lo ocurrido en 1928."
+        "c) Porque las historias del pueblo empezaron después del horror de 1928."
       ],
       "correct": "b) Porque las historias antiguas hablan de ritos, ruidos y desapariciones.",
       "explanation": "The reputation comes from a long history of strange events and local traditions, not just the decaying buildings."
@@ -30,8 +30,8 @@
       "id": "01-03",
       "question": "Al final de la unidad, ¿qué sabemos del horror de 1928 y qué información sigue sin explicarse?",
       "options": [
-        "a) Se sabe quién causó el horror y cómo terminó.",
-        "b) Se sabe que no ocurrió nada extraño.",
+        "a) Se sabe qué ocurrió en las colinas, pero no por qué se retiraron los carteles.",
+        "b) Se sabe que los vecinos huyeron durante el suceso, pero no qué ocurrió después.",
         "c) Se sabe que ocurrió algo terrible, pero todavía no se sabe qué fue."
       ],
       "correct": "c) Se sabe que ocurrió algo terrible, pero todavía no se sabe qué fue.",
@@ -42,9 +42,9 @@
       "id": "02-01",
       "question": "¿Qué sabemos sobre el padre de Wilbur al final de la unidad y qué información sigue sin conocerse?",
       "options": [
-        "a) Su padre es un vecino conocido.",
+        "a) El abuelo dice quién es su padre, pero los vecinos dudan de sus palabras.",
         "b) Su identidad es desconocida; el abuelo anuncia que un hijo de Lavinia llamará a su padre.",
-        "c) Su padre vive con la familia en la granja."
+        "c) Los vecinos conocen al padre, aunque el abuelo evita hablar de él."
       ],
       "correct": "b) Su identidad es desconocida; el abuelo anuncia que un hijo de Lavinia llamará a su padre.",
       "explanation": "Old Whateley makes a prediction about Sentinel Hill, but he does not identify the father."
@@ -54,8 +54,8 @@
       "id": "02-02",
       "question": "¿Qué detalles muestran que Wilbur se desarrolla de una manera anormal durante su primer año de vida?",
       "options": [
-        "a) Crece al mismo ritmo que los demás niños.",
-        "b) No aprende a hablar ni a caminar durante años.",
+        "a) Crece muy deprisa, pero aprende a hablar después de cumplir varios años.",
+        "b) Aprende pronto a hablar, aunque todavía no puede caminar al cumplir un año.",
         "c) Crece muy deprisa, camina pronto y habla antes de cumplir un año."
       ],
       "correct": "c) Crece muy deprisa, camina pronto y habla antes de cumplir un año.",
@@ -67,8 +67,8 @@
       "question": "¿Por qué las continuas compras de ganado de los Whateley resultan extrañas para los vecinos?",
       "options": [
         "a) Compran muchas vacas, pero apenas aumenta el número visible y algunas tienen heridas.",
-        "b) Venden todas las vacas en el mercado.",
-        "c) Dejan de comprar ganado al nacer Wilbur."
+        "b) El número de vacas aumenta mucho, aunque los vecinos apenas ven a Wilbur.",
+        "c) Compran ganado principalmente cuando los animales anteriores se venden."
       ],
       "correct": "a) Compran muchas vacas, pero apenas aumenta el número visible y algunas tienen heridas.",
       "explanation": "The repeated purchases do not produce a visibly larger herd, and unusual injuries add to the mystery."
@@ -78,8 +78,8 @@
       "id": "03-01",
       "question": "¿Qué cambios hace Old Whateley en la casa y por qué esos cambios aumentan la inquietud de los vecinos?",
       "options": [
-        "a) Abre todas las ventanas para recibir visitas.",
-        "b) Construye una casa nueva en el pueblo.",
+        "a) Repara el cobertizo y deja la planta superior abierta para guardar herramientas.",
+        "b) Cierra las habitaciones de abajo y utiliza la planta superior como vivienda.",
         "c) Cierra ventanas y modifica el piso superior con una puerta y una pasarela."
       ],
       "correct": "c) Cierra ventanas y modifica el piso superior con una puerta y una pasarela.",
@@ -91,8 +91,8 @@
       "question": "¿Qué relación encuentran los personajes entre el olor del cobertizo, la planta superior de la casa y los círculos de piedra?",
       "options": [
         "a) El mismo olor aparece en los tres lugares.",
-        "b) Los tres lugares están llenos de flores.",
-        "c) El olor solo se nota lejos de la granja."
+        "b) El olor del cobertizo es distinto del que baja desde la planta superior.",
+        "c) El olor se repite en la casa y el cobertizo, pero no cerca de las piedras."
       ],
       "correct": "a) El mismo olor aparece en los tres lugares.",
       "explanation": "The recurring odor connects the shed, the closed upper rooms and the ritual landscape."
@@ -102,9 +102,9 @@
       "id": "03-03",
       "question": "¿Por qué la llegada de periodistas en 1917 cambia la situación de la familia Whateley, aunque todavía no explique lo que ocurre en la casa?",
       "options": [
-        "a) Los periodistas explican por completo el misterio.",
+        "a) Los periodistas confirman el origen del olor, aunque no identifican los ruidos.",
         "b) La familia atrae atención exterior, pero la causa sigue sin conocerse.",
-        "c) Los periodistas compran la propiedad."
+        "c) La atención exterior hace que los vecinos dejen de sospechar de la familia."
       ],
       "correct": "b) La familia atrae atención exterior, pero la causa sigue sin conocerse.",
       "explanation": "Outside observers record unusual details without discovering what is happening inside."
@@ -115,8 +115,8 @@
       "question": "¿Qué instrucciones concretas deja Old Whateley a Wilbur antes de morir y qué problema intenta evitar con ellas?",
       "options": [
         "a) Dar más espacio y alimento a la presencia, controlar su crecimiento y completar las instrucciones de la página 751.",
-        "b) Vender la casa y marcharse del pueblo.",
-        "c) Abrir la casa a todos los vecinos y abandonar los libros."
+        "b) Mantener cerrada la planta superior y dejar de alimentar aquello que crece.",
+        "c) Trasladar la presencia a las colinas antes de buscar el texto del libro."
       ],
       "correct": "a) Dar más espacio y alimento a la presencia, controlar su crecimiento y completar las instrucciones de la página 751.",
       "explanation": "Old Whateley wants Wilbur to maintain control of the growing presence and complete the work associated with Yog-Sothoth."
@@ -126,21 +126,21 @@
       "id": "04-02",
       "question": "¿Por qué la página 751 se convierte en una necesidad importante para Wilbur al final de la unidad?",
       "options": [
-        "a) Contiene la dirección de un comprador de ganado.",
-        "b) Es una página del diario de Lavinia.",
+        "a) Contiene las instrucciones para reorganizar los cobertizos de la granja.",
+        "b) Contiene una explicación de lo sucedido con Lavinia.",
         "c) Contiene una parte necesaria de las instrucciones del abuelo."
       ],
       "correct": "c) Contiene una parte necesaria de las instrucciones del abuelo.",
-      "explanation": "The page is a concrete requirement for the unfinished work; Wilbur needs its missing information."
+      "explanation": "The page contains the text needed for the chant described by Old Whateley, so it becomes a concrete requirement for Wilbur."
     },
     {
       "chapter": 4,
       "id": "04-03",
       "question": "¿Cómo cambia la situación de Wilbur desde la muerte de su abuelo hasta la desaparición de Lavinia y las obras de 1927?",
       "options": [
-        "a) Lavinia y el abuelo se trasladan a Arkham.",
+        "a) Después de la muerte del abuelo, Lavinia asume el cuidado de la presencia.",
         "b) Tras la muerte del abuelo y la desaparición de Lavinia, Wilbur queda solo y reorganiza la propiedad.",
-        "c) Wilbur deja la granja en manos de sus vecinos."
+        "c) Wilbur se instala en Arkham y deja sus libros en la granja."
       ],
       "correct": "b) Tras la muerte del abuelo y la desaparición de Lavinia, Wilbur queda solo y reorganiza la propiedad.",
       "explanation": "The death and disappearance leave Wilbur responsible for the household and its concealed activities."
@@ -150,9 +150,9 @@
       "id": "05-01",
       "question": "¿Por qué viaja Wilbur a la Universidad de Miskatonic y qué problema tiene su propia copia del libro?",
       "options": [
-        "a) Busca trabajo en la universidad.",
+        "a) Necesita comparar dos ediciones completas para comprobar una traducción.",
         "b) Necesita consultar el Necronomicon completo porque su versión inglesa está incompleta.",
-        "c) Quiere entregar su copia completa a la biblioteca."
+        "c) Busca una versión inglesa porque su ejemplar latino está incompleto."
       ],
       "correct": "b) Necesita consultar el Necronomicon completo porque su versión inglesa está incompleta.",
       "explanation": "The missing passage in the Dee version is the reason Wilbur seeks the university's complete Latin copy."
@@ -163,8 +163,8 @@
       "question": "¿Qué descubre Armitage en el Necronomicon que hace que empiece a relacionar el texto con Wilbur y con los hechos de Dunwich?",
       "options": [
         "a) Lee sobre seres de fuera, Yog-Sothoth, la puerta y una posible descendencia no humana.",
-        "b) Encuentra un informe sobre el precio del ganado.",
-        "c) Descubre que el libro no tiene relación con Dunwich."
+        "b) Lee una descripción de las ceremonias humanas, sin relación con seres de fuera.",
+        "c) Encuentra instrucciones para cerrar una puerta, sin referencia a descendencia."
       ],
       "correct": "a) Lee sobre seres de fuera, Yog-Sothoth, la puerta y una posible descendencia no humana.",
       "explanation": "The passage makes Armitage connect the unusual claims in the book with Wilbur and the strange events in Dunwich."
@@ -174,8 +174,8 @@
       "id": "05-03",
       "question": "¿Por qué la negativa de Armitage a prestar el libro no resuelve el problema y aumenta su preocupación?",
       "options": [
-        "a) Wilbur decide olvidar el libro.",
-        "b) Armitage entrega el libro a otro vecino.",
+        "a) Wilbur ya tiene el pasaje completo y sólo necesita permiso para copiarlo.",
+        "b) Armitage cree que Wilbur no comprende el texto y dejará de buscarlo.",
         "c) Wilbur sigue necesitando el pasaje y podría intentar conseguirlo de otra manera."
       ],
       "correct": "c) Wilbur sigue necesitando el pasaje y podría intentar conseguirlo de otra manera.",
@@ -186,8 +186,8 @@
       "id": "06-01",
       "question": "¿Qué pruebas hacen pensar a Armitage que Wilbur ha entrado en la biblioteca para conseguir el Necronomicon?",
       "options": [
-        "a) Wilbur presenta una solicitud de préstamo por escrito.",
-        "b) La biblioteca está abierta al público durante el día.",
+        "a) Los guardias encuentran el libro fuera de la biblioteca y buscan a Wilbur.",
+        "b) El perro descubre a Wilbur en la entrada antes de que suene la alarma.",
         "c) La alarma, la ventana abierta y el saco vacío apuntan a una entrada nocturna para conseguir el libro."
       ],
       "correct": "c) La alarma, la ventana abierta y el saco vacío apuntan a una entrada nocturna para conseguir el libro.",
@@ -198,9 +198,9 @@
       "id": "06-02",
       "question": "¿Qué cambia en la interpretación de Armitage después de ver el cuerpo de Wilbur sin la ropa que siempre lo ocultaba?",
       "options": [
-        "a) Cree que Wilbur era un hombre corriente.",
+        "a) Cree que los rasgos extraños del cuerpo se deben sólo a las heridas del perro.",
         "b) Comprende que Wilbur no era completamente humano.",
-        "c) Decide que los rumores sobre la granja eran falsos."
+        "c) Comprende que los rumores sobre el crecimiento de Wilbur eran exagerados."
       ],
       "correct": "b) Comprende que Wilbur no era completamente humano.",
       "explanation": "The concealed anatomy confirms that Armitage's earlier suspicions were insufficient to explain Wilbur's nature."
@@ -211,8 +211,8 @@
       "question": "¿Por qué la muerte de Wilbur crea un nuevo peligro relacionado con la granja de Dunwich?",
       "options": [
         "a) La presencia escondida se queda sin quien la alimente y cuide.",
-        "b) Los vecinos pierden el acceso a la biblioteca.",
-        "c) La granja queda protegida para siempre."
+        "b) La muerte de Wilbur impide que Armitage vuelva a estudiar el Necronomicon.",
+        "c) El problema de la granja termina, aunque sigue sin aclararse el origen de Wilbur."
       ],
       "correct": "a) La presencia escondida se queda sin quien la alimente y cuide.",
       "explanation": "Wilbur had maintained the hidden presence; his death removes its caretaker."
@@ -223,8 +223,8 @@
       "question": "¿Qué pruebas hacen comprender a los habitantes de Dunwich que algo enorme ha salido de la granja Whateley?",
       "options": [
         "a) La casa destruida desde dentro, las huellas enormes y la vegetación aplastada.",
-        "b) Una carta de Wilbur que explica todo.",
-        "c) Una fotografía clara del cuerpo de la criatura."
+        "b) Las huellas empiezan en el barranco y conducen hacia una casa todavía intacta.",
+        "c) Los animales heridos y el olor indican que algo intenta entrar en la granja."
       ],
       "correct": "a) La casa destruida desde dentro, las huellas enormes y la vegetación aplastada.",
       "explanation": "The damaged house, tracks, odor and other physical traces show the scale of something the witnesses cannot see."
@@ -234,9 +234,9 @@
       "id": "07-02",
       "question": "¿Por qué los hombres deciden no bajar a Cold Spring Glen cuando siguen el rastro?",
       "options": [
-        "a) Porque han encontrado una carretera nueva.",
+        "a) Porque el rastro termina antes de llegar a la pendiente del barranco.",
         "b) Porque los perros no quieren bajar, hay un olor extraño y no saben cómo defenderse.",
-        "c) Porque saben que allí no hay ningún peligro."
+        "c) Porque deciden esperar a que los perros encuentren un camino seguro."
       ],
       "correct": "b) Porque los perros no quieren bajar, hay un olor extraño y no saben cómo defenderse.",
       "explanation": "The dogs' refusal and the odor suggest danger in the ravine, but the men do not understand what they face."
@@ -246,8 +246,8 @@
       "id": "07-03",
       "question": "¿Qué demuestra la destrucción de la casa de los Frye sobre el peligro que amenaza al pueblo?",
       "options": [
-        "a) Que solo están en peligro los animales.",
-        "b) Que los Frye han decidido vender su casa.",
+        "a) Que la criatura se limita a atacar establos y edificios vacíos.",
+        "b) Que el peligro está limitado a los terrenos de los Whateley.",
         "c) Que la amenaza también puede destruir una casa habitada y hacer desaparecer a una familia."
       ],
       "correct": "c) Que la amenaza también puede destruir una casa habitada y hacer desaparecer a una familia.",
@@ -258,9 +258,9 @@
       "id": "08-01",
       "question": "¿Por qué Armitage pensó que el diario podía estar escrito en inglés aunque utilizara signos desconocidos?",
       "options": [
-        "a) Porque el diario está escrito con letras latinas normales.",
+        "a) Porque reconoce una serie de palabras inglesas escritas sin ningún código.",
         "b) Porque los signos pueden esconder un texto inglés mediante un alfabeto artificial.",
-        "c) Porque Wilbur le ha explicado personalmente el código."
+        "c) Porque identifica los signos como una versión antigua del alfabeto latino."
       ],
       "correct": "b) Porque los signos pueden esconder un texto inglés mediante un alfabeto artificial.",
       "explanation": "Armitage reasons that a practical writing system could conceal ordinary English behind unfamiliar symbols."
@@ -270,8 +270,8 @@
       "id": "08-02",
       "question": "¿Qué descubrió Armitage sobre el objetivo general de Wilbur y el peligro relacionado con la granja?",
       "options": [
-        "a) Que Wilbur solo quería ampliar su casa.",
-        "b) Que la granja ya no representaba ningún peligro.",
+        "a) Que Wilbur quería mantener la presencia encerrada sin abrir ningún camino.",
+        "b) Que el peligro procedía del diario y terminó al morir Wilbur.",
         "c) Que Wilbur quería abrir el camino a seres de fuera y que la presencia de la granja seguía siendo peligrosa."
       ],
       "correct": "c) Que Wilbur quería abrir el camino a seres de fuera y que la presencia de la granja seguía siendo peligrosa.",
@@ -283,8 +283,8 @@
       "question": "¿Para qué podía servir el polvo de Ibn-Ghazi y qué noticia hizo que Armitage, Rice y Morgan dejaran de esperar?",
       "options": [
         "a) Hacer visible algo invisible; la noticia del monstruo de Dunwich les obliga a salir.",
-        "b) Curar a Wilbur; una carta les invita a esperar.",
-        "c) Abrir la biblioteca; una noticia sobre ganado les tranquiliza."
+        "b) Hacer visible la criatura de forma permanente; la noticia permite esperar ayuda.",
+        "c) Detener el crecimiento de la presencia; la noticia confirma que sigue encerrada."
       ],
       "correct": "a) Hacer visible algo invisible; la noticia del monstruo de Dunwich les obliga a salir.",
       "explanation": "The powder is a means of temporary visibility, not the destructive formula. News from Dunwich makes further delay unsafe."
@@ -294,8 +294,8 @@
       "id": "09-01",
       "question": "¿Por qué la desaparición de los cinco policías hizo pensar a Armitage que una respuesta normal de las autoridades no era suficiente?",
       "options": [
-        "a) Porque los policías habían resuelto el problema.",
-        "b) Porque los policías habían abandonado su trabajo voluntariamente.",
+        "a) Porque los policías habían visto la criatura y habían decidido esperar refuerzos.",
+        "b) Porque los agentes regresaron sin encontrar pruebas de la amenaza.",
         "c) Porque incluso agentes armados y preparados para el peligro no habían regresado."
       ],
       "correct": "c) Porque incluso agentes armados y preparados para el peligro no habían regresado.",
@@ -307,8 +307,8 @@
       "question": "¿Qué señales permitieron a Luther Brown saber que algo enorme e invisible se movía de día cerca de Cold Spring Glen?",
       "options": [
         "a) Ve árboles y arbustos doblarse, oye ruidos pesados y reconoce el olor.",
-        "b) Ve con claridad el rostro de la criatura.",
-        "c) Lee una descripción en el diario de Wilbur."
+        "b) Observa huellas antiguas y deduce que la criatura sólo se mueve de noche.",
+        "c) Oye ruidos bajo la tierra, pero no nota movimiento en los árboles."
       ],
       "correct": "a) Ve árboles y arbustos doblarse, oye ruidos pesados y reconoce el olor.",
       "explanation": "Brown detects the movement through physical effects, sound and odor, not by seeing the creature itself."
@@ -318,9 +318,9 @@
       "id": "09-03",
       "question": "¿Qué observan los hombres al final de la unidad que les permite saber dónde está la criatura aunque siga siendo invisible?",
       "options": [
-        "a) Un grupo de personas que baja de la colina.",
+        "a) El ruido de las campanas indica que la criatura ha llegado al pueblo.",
         "b) Una franja de hierba y arbustos que se mueve cuesta arriba.",
-        "c) Una luz fija en una ventana de la casa."
+        "c) Las huellas inmóviles junto al barranco indican que la criatura sigue allí."
       ],
       "correct": "b) Una franja de hierba y arbustos que se mueve cuesta arriba.",
       "explanation": "The moving vegetation marks the position of the invisible creature as it travels uphill."
@@ -330,9 +330,9 @@
       "id": "10-01",
       "question": "¿Para qué sirve el polvo que usa Rice y por qué no debe confundirse con la fórmula que usan después?",
       "options": [
-        "a) El polvo destruye la criatura y la fórmula solo ilumina la colina.",
+        "a) El polvo detiene a la criatura temporalmente y la fórmula permite verla.",
         "b) El polvo la hace visible temporalmente; la fórmula es una acción distinta contra ella.",
-        "c) El polvo y la fórmula son exactamente lo mismo."
+        "c) El polvo y la fórmula cumplen la misma función: hacer visible la presencia."
       ],
       "correct": "b) El polvo la hace visible temporalmente; la fórmula es una acción distinta contra ella.",
       "explanation": "Rice's powder reveals the form briefly; the later formula serves a different purpose."
@@ -340,22 +340,22 @@
     {
       "chapter": 10,
       "id": "10-02",
-      "question": "¿Qué detalle de la criatura hace que Curtis y los demás la relacionen con la familia Whateley?",
+      "question": "¿Qué detalle de la criatura describe Curtis que permite relacionarla con la familia Whateley?",
       "options": [
         "a) Una parte de su forma recuerda un rostro con rasgos de los Whateley.",
-        "b) Lleva ropa de Wilbur.",
-        "c) Tiene escrito el apellido Whateley en el cuerpo."
+        "b) La voz de la criatura tiene el mismo tono que la de Old Whateley.",
+        "c) La forma de sus extremidades reproduce exactamente la anatomía de Wilbur."
       ],
       "correct": "a) Una parte de su forma recuerda un rostro con rasgos de los Whateley.",
-      "explanation": "The observers recognize a partial human resemblance to the Whateley family."
+      "explanation": "Curtis describes a partial human resemblance to the Whateley family; the others learn about it from his account."
     },
     {
       "chapter": 10,
       "id": "10-03",
       "question": "¿Cuál es la revelación final de Armitage sobre la relación entre Wilbur y la criatura?",
       "options": [
-        "a) La criatura era un animal de la granja sin relación con Wilbur.",
-        "b) La criatura era el abuelo de Wilbur.",
+        "a) La criatura era una presencia independiente que Wilbur había llamado.",
+        "b) La criatura era el padre de Wilbur, según explica Armitage.",
         "c) Era el hermano gemelo de Wilbur y se parecía más a su padre."
       ],
       "correct": "c) Era el hermano gemelo de Wilbur y se parecía más a su padre.",
