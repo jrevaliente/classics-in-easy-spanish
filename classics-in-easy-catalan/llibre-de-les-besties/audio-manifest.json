@@ -1,0 +1,133 @@
+{
+  "title": "Llibre de les bèsties in Easy Catalan",
+  "status": "RECEIVED_NOT_VERIFIED",
+  "source": "Archive.org",
+  "tracks": [
+    {
+      "id": "opening",
+      "title": "Crèdits inicials",
+      "filename": "A00_Credits_inicials.mp3",
+      "url": "https://ia601602.us.archive.org/20/items/Llibre_de_les_besties_in_Easy_Catalan/A00_Credits_inicials.mp3",
+      "route": "audio/opening/index.html"
+    },
+    {
+      "id": "00",
+      "title": "La trobada de Fèlix",
+      "filename": "C00_Proleg_La_trobada_de_Felix.mp3",
+      "url": "https://ia601602.us.archive.org/20/items/Llibre_de_les_besties_in_Easy_Catalan/C00_Proleg_La_trobada_de_Felix.mp3",
+      "route": "audio/00/index.html"
+    },
+    {
+      "id": "01",
+      "title": "L’elecció del rei",
+      "filename": "C01_Leleccio_del_rei.mp3",
+      "url": "https://ia601602.us.archive.org/20/items/Llibre_de_les_besties_in_Easy_Catalan/C01_Leleccio_del_rei.mp3",
+      "route": "audio/01/index.html"
+    },
+    {
+      "id": "02",
+      "title": "El consell del rei",
+      "filename": "C02_El_consell_del_rei.mp3",
+      "url": "https://ia601602.us.archive.org/20/items/Llibre_de_les_besties_in_Easy_Catalan/C02_El_consell_del_rei.mp3",
+      "route": "audio/02/index.html"
+    },
+    {
+      "id": "03",
+      "title": "El pacte secret",
+      "filename": "C03_El_pacte_secret.mp3",
+      "url": "https://ia601602.us.archive.org/20/items/Llibre_de_les_besties_in_Easy_Catalan/C03_El_pacte_secret.mp3",
+      "route": "audio/03/index.html"
+    },
+    {
+      "id": "04",
+      "title": "El retorn del bou",
+      "filename": "C04_El_retorn_del_bou.mp3",
+      "url": "https://ia601602.us.archive.org/20/items/Llibre_de_les_besties_in_Easy_Catalan/C04_El_retorn_del_bou.mp3",
+      "route": "audio/04/index.html"
+    },
+    {
+      "id": "05",
+      "title": "La por del lleó",
+      "filename": "C05_La_por_del_lleo.mp3",
+      "url": "https://ia601602.us.archive.org/20/items/Llibre_de_les_besties_in_Easy_Catalan/C05_La_por_del_lleo.mp3",
+      "route": "audio/05/index.html"
+    },
+    {
+      "id": "06",
+      "title": "Els consellers enfrontats",
+      "filename": "C06_Els_consellers_enfrontats.mp3",
+      "url": "https://ia601602.us.archive.org/20/items/Llibre_de_les_besties_in_Easy_Catalan/C06_Els_consellers_enfrontats.mp3",
+      "route": "audio/06/index.html"
+    },
+    {
+      "id": "07",
+      "title": "Una missió diplomàtica",
+      "filename": "C07_Una_missio_diplomatica.mp3",
+      "url": "https://ia601602.us.archive.org/20/items/Llibre_de_les_besties_in_Easy_Catalan/C07_Una_missio_diplomatica.mp3",
+      "route": "audio/07/index.html"
+    },
+    {
+      "id": "08",
+      "title": "L’arribada a la ciutat dels humans",
+      "filename": "C08_Larribada_a_la_ciutat_dels_humans.mp3",
+      "url": "https://ia601602.us.archive.org/20/items/Llibre_de_les_besties_in_Easy_Catalan/C08_Larribada_a_la_ciutat_dels_humans.mp3",
+      "route": "audio/08/index.html"
+    },
+    {
+      "id": "09",
+      "title": "Un rei injust",
+      "filename": "C09_Un_rei_injust.mp3",
+      "url": "https://ia601602.us.archive.org/20/items/Llibre_de_les_besties_in_Easy_Catalan/C09_Un_rei_injust.mp3",
+      "route": "audio/09/index.html"
+    },
+    {
+      "id": "10",
+      "title": "El retorn dels missatgers",
+      "filename": "C10_El_retorn_dels_missatgers.mp3",
+      "url": "https://ia601602.us.archive.org/20/items/Llibre_de_les_besties_in_Easy_Catalan/C10_El_retorn_dels_missatgers.mp3",
+      "route": "audio/10/index.html"
+    },
+    {
+      "id": "11",
+      "title": "El duel del lleopard",
+      "filename": "C11_El_duel_del_lleopard.mp3",
+      "url": "https://ia601602.us.archive.org/20/items/Llibre_de_les_besties_in_Easy_Catalan/C11_El_duel_del_lleopard.mp3",
+      "route": "audio/11/index.html"
+    },
+    {
+      "id": "12",
+      "title": "La trampa contra el bou",
+      "filename": "C12_La_trampa_contra_el_bou.mp3",
+      "url": "https://ia601602.us.archive.org/20/items/Llibre_de_les_besties_in_Easy_Catalan/C12_La_trampa_contra_el_bou.mp3",
+      "route": "audio/12/index.html"
+    },
+    {
+      "id": "13",
+      "title": "El poder de Na Renart",
+      "filename": "C13_El_poder_de_Na_Renart.mp3",
+      "url": "https://ia601602.us.archive.org/20/items/Llibre_de_les_besties_in_Easy_Catalan/C13_El_poder_de_Na_Renart.mp3",
+      "route": "audio/13/index.html"
+    },
+    {
+      "id": "14",
+      "title": "La conspiració final",
+      "filename": "C14_La_conspiracio_final.mp3",
+      "url": "https://ia601602.us.archive.org/20/items/Llibre_de_les_besties_in_Easy_Catalan/C14_La_conspiracio_final.mp3",
+      "route": "audio/14/index.html"
+    },
+    {
+      "id": "15",
+      "title": "La caiguda de Na Renart",
+      "filename": "C15_La_caiguda_de_Na_Renart.mp3",
+      "url": "https://ia601602.us.archive.org/20/items/Llibre_de_les_besties_in_Easy_Catalan/C15_La_caiguda_de_Na_Renart.mp3",
+      "route": "audio/15/index.html"
+    },
+    {
+      "id": "closing",
+      "title": "Crèdits finals",
+      "filename": "Z17_Credits_finals.mp3",
+      "url": "https://ia601602.us.archive.org/20/items/Llibre_de_les_besties_in_Easy_Catalan/Z17_Credits_finals.mp3",
+      "route": "audio/closing/index.html"
+    }
+  ]
+}

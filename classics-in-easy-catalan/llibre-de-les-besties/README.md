@@ -1,0 +1,3 @@
+# Llibre de les bèsties in Easy Catalan
+
+Unlisted, noindex editorial preview. No book release or QR certification. Contains 18 supplied Archive.org URLs (16 readings and two credits), 151 matched A/B/C items, 160 glossary entries, interface language preferences, optional study tools. No audio files stored in GitHub. No full adapted narrative or English translation copied to this companion. The approved V02 cover is preserved byte-for-byte. The shared localization runtime is read-only. Source-derived study explanations remain in English and Catalan. Playback, browser QA and final editorial approval remain pending. Route reserved for this title only.

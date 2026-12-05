@@ -1,0 +1,1 @@
+Anki import: UTF-8, comma-separated, no header, two fields (Catalan front; contextual meaning, pronunciation where present, examples and reference on back). The glossary CSV has a header and a UTF-8 BOM for spreadsheet use. Both contain 160 entries copied from the closed master; the four syllables-only entries remain unchanged.
