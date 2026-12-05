@@ -77,7 +77,13 @@ window.ReaderLanguageData = {
     "homeToolkit": "Explore grammar",
     "homePronunciation": "Practice pronunciation",
     "homeMap": "Explore story map",
-    "homeTimeline": "View timeline"
+    "homeTimeline": "View timeline",
+    "homeGlossaryDescription": "160 Catalan words with meanings and contextual examples.",
+    "homeFlashcardsDescription": "Recall 160 words at your own pace.",
+    "homeToolkitDescription": "Grammar and spelling from the graded reader.",
+    "homePronunciationDescription": "Practice Central Catalan sounds and reading aloud.",
+    "homeMapDescription": "Follow the fictional landscape and the seven original chapters.",
+    "homeTimelineDescription": "Discover the milestones of Ramon Llull’s life and work."
   },
   "es": {
     "language": "Idioma",
@@ -157,7 +163,13 @@ window.ReaderLanguageData = {
     "homeToolkit": "Consultar gramática",
     "homePronunciation": "Practicar pronunciación",
     "homeMap": "Explorar el mapa",
-    "homeTimeline": "Ver cronología"
+    "homeTimeline": "Ver cronología",
+    "homeGlossaryDescription": "160 palabras catalanas con su significado y ejemplos en contexto.",
+    "homeFlashcardsDescription": "Repasa 160 palabras a tu ritmo.",
+    "homeToolkitDescription": "Gramática y ortografía de la lectura graduada.",
+    "homePronunciationDescription": "Practica los sonidos del catalán central y la lectura en voz alta.",
+    "homeMapDescription": "Recorre el mundo de ficción y los siete capítulos originales.",
+    "homeTimelineDescription": "Descubre los hitos de la vida y la obra de Ramon Llull."
   },
   "ca": {
     "language": "Idioma",
@@ -237,7 +249,13 @@ window.ReaderLanguageData = {
     "homeToolkit": "Consulta la gramàtica",
     "homePronunciation": "Practica la pronunciació",
     "homeMap": "Explora el mapa",
-    "homeTimeline": "Consulta la cronologia"
+    "homeTimeline": "Consulta la cronologia",
+    "homeGlossaryDescription": "160 paraules catalanes amb el significat i exemples en context.",
+    "homeFlashcardsDescription": "Repassa 160 paraules al teu ritme.",
+    "homeToolkitDescription": "Gramàtica i ortografia de la lectura graduada.",
+    "homePronunciationDescription": "Practica els sons del català central i la lectura en veu alta.",
+    "homeMapDescription": "Recorre el món de ficció i els set capítols originals.",
+    "homeTimelineDescription": "Descobreix les fites de la vida i l’obra de Ramon Llull."
   },
   "de": {
     "language": "Sprache",
@@ -317,7 +335,13 @@ window.ReaderLanguageData = {
     "homeToolkit": "Grammatik nachschlagen",
     "homePronunciation": "Aussprache üben",
     "homeMap": "Handlungskarte erkunden",
-    "homeTimeline": "Zeitleiste ansehen"
+    "homeTimeline": "Zeitleiste ansehen",
+    "homeGlossaryDescription": "160 katalanische Wörter mit Bedeutungen und Beispielen im Kontext.",
+    "homeFlashcardsDescription": "Wiederhole 160 Wörter in deinem eigenen Tempo.",
+    "homeToolkitDescription": "Grammatik und Rechtschreibung aus der Lernlektüre.",
+    "homePronunciationDescription": "Übe die Laute des Zentralkatalanischen und das Vorlesen.",
+    "homeMapDescription": "Erkunde die fiktive Welt und die sieben Originalkapitel.",
+    "homeTimelineDescription": "Entdecke die wichtigsten Stationen in Ramon Llulls Leben und Werk."
   },
   "fr": {
     "language": "Langue",
@@ -397,7 +421,13 @@ window.ReaderLanguageData = {
     "homeToolkit": "Consulter la grammaire",
     "homePronunciation": "Travailler la prononciation",
     "homeMap": "Explorer la carte",
-    "homeTimeline": "Voir la chronologie"
+    "homeTimeline": "Voir la chronologie",
+    "homeGlossaryDescription": "160 mots catalans avec leur sens et des exemples en contexte.",
+    "homeFlashcardsDescription": "Révise 160 mots à ton rythme.",
+    "homeToolkitDescription": "Grammaire et orthographe tirées de la lecture adaptée.",
+    "homePronunciationDescription": "Entraîne-toi aux sons du catalan central et à la lecture à voix haute.",
+    "homeMapDescription": "Explore l’univers fictif et suis les sept chapitres originaux.",
+    "homeTimelineDescription": "Découvre les grandes étapes de la vie et de l’œuvre de Ramon Llull."
   },
   "it": {
     "language": "Lingua",
@@ -477,7 +507,13 @@ window.ReaderLanguageData = {
     "homeToolkit": "Consulta la grammatica",
     "homePronunciation": "Esercitati con la pronuncia",
     "homeMap": "Esplora la mappa",
-    "homeTimeline": "Consulta la cronologia"
+    "homeTimeline": "Consulta la cronologia",
+    "homeGlossaryDescription": "160 parole catalane con significati ed esempi in contesto.",
+    "homeFlashcardsDescription": "Ripassa 160 parole al tuo ritmo.",
+    "homeToolkitDescription": "Grammatica e ortografia della lettura graduata.",
+    "homePronunciationDescription": "Esercitati con i suoni del catalano centrale e nella lettura ad alta voce.",
+    "homeMapDescription": "Esplora il mondo immaginario e segui i sette capitoli originali.",
+    "homeTimelineDescription": "Scopri le tappe principali della vita e dell’opera di Ramon Llull."
   },
   "pt-BR": {
     "language": "Idioma",
@@ -557,7 +593,13 @@ window.ReaderLanguageData = {
     "homeToolkit": "Consultar gramática",
     "homePronunciation": "Praticar pronúncia",
     "homeMap": "Explorar o mapa",
-    "homeTimeline": "Ver a cronologia"
+    "homeTimeline": "Ver a cronologia",
+    "homeGlossaryDescription": "160 palavras em catalão com significados e exemplos em contexto.",
+    "homeFlashcardsDescription": "Revise 160 palavras no seu ritmo.",
+    "homeToolkitDescription": "Gramática e ortografia da leitura graduada.",
+    "homePronunciationDescription": "Pratique os sons do catalão central e a leitura em voz alta.",
+    "homeMapDescription": "Explore o mundo fictício e acompanhe os sete capítulos originais.",
+    "homeTimelineDescription": "Conheça os marcos da vida e da obra de Ramon Llull."
   },
   "pt-PT": {
     "language": "Idioma",
@@ -637,7 +679,13 @@ window.ReaderLanguageData = {
     "homeToolkit": "Consultar gramática",
     "homePronunciation": "Praticar pronúncia",
     "homeMap": "Explorar o mapa",
-    "homeTimeline": "Ver a cronologia"
+    "homeTimeline": "Ver a cronologia",
+    "homeGlossaryDescription": "160 palavras em catalão com significados e exemplos em contexto.",
+    "homeFlashcardsDescription": "Revê 160 palavras ao teu ritmo.",
+    "homeToolkitDescription": "Gramática e ortografia da leitura graduada.",
+    "homePronunciationDescription": "Pratica os sons do catalão central e a leitura em voz alta.",
+    "homeMapDescription": "Explora o mundo ficcional e acompanha os sete capítulos originais.",
+    "homeTimelineDescription": "Descobre os marcos da vida e da obra de Ramon Llull."
   },
   "nl": {
     "language": "Taal",
@@ -717,7 +765,13 @@ window.ReaderLanguageData = {
     "homeToolkit": "Grammatica raadplegen",
     "homePronunciation": "Uitspraak oefenen",
     "homeMap": "Verhaalkaart verkennen",
-    "homeTimeline": "Tijdlijn bekijken"
+    "homeTimeline": "Tijdlijn bekijken",
+    "homeGlossaryDescription": "160 Catalaanse woorden met betekenissen en voorbeelden in context.",
+    "homeFlashcardsDescription": "Herhaal 160 woorden in je eigen tempo.",
+    "homeToolkitDescription": "Grammatica en spelling uit het leesboek op niveau.",
+    "homePronunciationDescription": "Oefen de klanken van het Centraal-Catalaans en lees hardop.",
+    "homeMapDescription": "Verken de fictieve wereld en volg de zeven oorspronkelijke hoofdstukken.",
+    "homeTimelineDescription": "Ontdek de belangrijkste momenten in het leven en werk van Ramon Llull."
   },
   "sv": {
     "language": "Språk",
@@ -797,7 +851,13 @@ window.ReaderLanguageData = {
     "homeToolkit": "Läs om grammatik",
     "homePronunciation": "Öva uttal",
     "homeMap": "Utforska berättelsekartan",
-    "homeTimeline": "Visa tidslinjen"
+    "homeTimeline": "Visa tidslinjen",
+    "homeGlossaryDescription": "160 katalanska ord med betydelser och exempel i sitt sammanhang.",
+    "homeFlashcardsDescription": "Repetera 160 ord i din egen takt.",
+    "homeToolkitDescription": "Grammatik och stavning från boken med nivåanpassad text.",
+    "homePronunciationDescription": "Öva ljuden i centralkatalanska och läs högt.",
+    "homeMapDescription": "Utforska den fiktiva världen och följ de sju originalkapitlen.",
+    "homeTimelineDescription": "Upptäck milstolparna i Ramon Llulls liv och verk."
   },
   "ja": {
     "language": "言語",
@@ -877,7 +937,13 @@ window.ReaderLanguageData = {
     "homeToolkit": "文法を確認",
     "homePronunciation": "発音を練習",
     "homeMap": "物語の地図を見る",
-    "homeTimeline": "年表を見る"
+    "homeTimeline": "年表を見る",
+    "homeGlossaryDescription": "カタルーニャ語の単語160語を、意味と文脈に沿った用例で学べます。",
+    "homeFlashcardsDescription": "160語を自分のペースで復習しましょう。",
+    "homeToolkitDescription": "レベル別リーダーで学ぶ文法と正書法。",
+    "homePronunciationDescription": "中央カタルーニャ語の発音と音読を練習しましょう。",
+    "homeMapDescription": "物語の架空の世界をめぐり、原作の全7章をたどりましょう。",
+    "homeTimelineDescription": "ラモン・リュイの生涯と作品の主な節目をたどりましょう。"
   },
   "nb": {
     "language": "Språk",
@@ -957,7 +1023,13 @@ window.ReaderLanguageData = {
     "homeToolkit": "Slå opp grammatikk",
     "homePronunciation": "Øv på uttale",
     "homeMap": "Utforsk fortellingskartet",
-    "homeTimeline": "Se tidslinjen"
+    "homeTimeline": "Se tidslinjen",
+    "homeGlossaryDescription": "160 katalanske ord med betydninger og eksempler i kontekst.",
+    "homeFlashcardsDescription": "Repeter 160 ord i ditt eget tempo.",
+    "homeToolkitDescription": "Grammatikk og rettskriving fra den nivåtilpassede leseboka.",
+    "homePronunciationDescription": "Øv på språklydene i sentralkatalansk og på høytlesing.",
+    "homeMapDescription": "Utforsk den fiktive verdenen og følg de sju opprinnelige kapitlene.",
+    "homeTimelineDescription": "Oppdag milepælene i Ramon Llulls liv og virke."
   },
   "pl": {
     "language": "Język",
@@ -1037,7 +1109,13 @@ window.ReaderLanguageData = {
     "homeToolkit": "Sprawdź gramatykę",
     "homePronunciation": "Ćwicz wymowę",
     "homeMap": "Poznaj mapę opowieści",
-    "homeTimeline": "Zobacz oś czasu"
+    "homeTimeline": "Zobacz oś czasu",
+    "homeGlossaryDescription": "160 katalońskich słów ze znaczeniami i przykładami w kontekście.",
+    "homeFlashcardsDescription": "Powtórz 160 słów we własnym tempie.",
+    "homeToolkitDescription": "Gramatyka i pisownia na podstawie lektury dostosowanej do poziomu.",
+    "homePronunciationDescription": "Ćwicz głoski środkowokatalońskie i czytanie na głos.",
+    "homeMapDescription": "Odkryj fikcyjny świat i prześledź siedem rozdziałów oryginału.",
+    "homeTimelineDescription": "Poznaj najważniejsze wydarzenia z życia i twórczości Ramona Llulla."
   },
   "da": {
     "language": "Sprog",
@@ -1117,7 +1195,13 @@ window.ReaderLanguageData = {
     "homeToolkit": "Slå op i grammatikken",
     "homePronunciation": "Øv udtale",
     "homeMap": "Udforsk fortællingskortet",
-    "homeTimeline": "Se tidslinjen"
+    "homeTimeline": "Se tidslinjen",
+    "homeGlossaryDescription": "160 catalanske ord med betydninger og eksempler i kontekst.",
+    "homeFlashcardsDescription": "Repetér 160 ord i dit eget tempo.",
+    "homeToolkitDescription": "Grammatik og stavning fra den niveautilpassede læsebog.",
+    "homePronunciationDescription": "Øv centralcatalanske lyde og højtlæsning.",
+    "homeMapDescription": "Udforsk den fiktive verden, og følg de syv oprindelige kapitler.",
+    "homeTimelineDescription": "Opdag milepælene i Ramon Llulls liv og værk."
   },
   "fi": {
     "language": "Kieli",
@@ -1197,6 +1281,12 @@ window.ReaderLanguageData = {
     "homeToolkit": "Tutki kielioppia",
     "homePronunciation": "Harjoittele ääntämistä",
     "homeMap": "Tutustu tarinan karttaan",
-    "homeTimeline": "Katso aikajanaa"
+    "homeTimeline": "Katso aikajanaa",
+    "homeGlossaryDescription": "160 katalaanin sanaa merkityksineen ja käyttöesimerkkeineen.",
+    "homeFlashcardsDescription": "Kertaa 160 sanaa omaan tahtiisi.",
+    "homeToolkitDescription": "Tasolle sovitetun lukukirjan kielioppia ja oikeinkirjoitusta.",
+    "homePronunciationDescription": "Harjoittele keskikatalaanin äänteitä ja ääneen lukemista.",
+    "homeMapDescription": "Tutustu tarinan kuvitteelliseen maailmaan ja seuraa seitsemää alkuperäistä lukua.",
+    "homeTimelineDescription": "Tutustu Ramon Llullin elämän ja tuotannon tärkeisiin vaiheisiin."
   }
 };
