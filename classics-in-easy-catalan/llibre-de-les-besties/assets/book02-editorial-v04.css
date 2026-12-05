@@ -1,0 +1,51 @@
+/* BOOK02 — actual GCIEC Víctor Català styles, preserved BOOK02 functionality. */
+@import url("book02-original.css");
+@import url("template-style.css");
+@import url("catalan-theme.css");
+@import url("reader-preferences.css");
+:root{--accent:var(--blue);--border:var(--line);--soft:var(--pale);--bg:var(--paper);--button:#fff}
+html[data-theme=dark]{--accent:var(--blue);--border:var(--line);--soft:var(--pale);--bg:var(--paper);--button:#fff}
+.shell{max-width:none;padding:0;margin:0}.site-head .wrap{gap:16px}.site-head .nav{align-items:center}.reader-preferences{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0}.reader-preferences select{min-width:105px;max-width:145px}.site-head .brand{text-decoration:none}.site-head .nav a{text-decoration:none}.site-head .nav a:hover span{color:var(--red)}.draft{margin:0}.hero{background:none;border:0;box-shadow:none;padding:48px 0 34px}.cover-stage .cover{box-shadow:none;margin:auto;height:auto;width:100%;max-width:285px}.hero .badge{color:var(--blue);background:var(--pale)}.hero .motto strong{font-weight:400}.hero .actions .btn,.chapter-card .btn{min-height:43px}.btn{background:var(--blue);color:#fff;border-color:var(--blue)}.btn.alt{background:var(--white);color:var(--blue)}.chapter-card{padding:0;align-items:stretch;display:flex}.chapter-card img{width:100%;height:auto;aspect-ratio:2048/744;object-fit:contain;background:#fff}.chapter-card .card-body{display:flex;flex-direction:column;flex:1;align-items:flex-start}.chapter-card .btn{margin-top:auto}.card.study-card{padding:0;display:block}.study-card .card-body{width:100%}.section{margin-top:0}.panel{margin:20px 0}.player{border-top:4px solid #dbaa35}.player .kicker,.player .muted,.player p{color:#d4e0eb}.player a{color:#d4e0eb;text-decoration:underline}.player .player-controls select,.player .player-controls button{background:#233b54;color:white;border:1px solid #748497}.player .player-controls input{accent-color:#dbaa35}.navlinks .btn{background:var(--white);color:var(--blue)}.navlinks a{font-weight:700}.progress{height:9px;accent-color:var(--blue)}.map-img{height:auto;max-width:100%;background:#fff;border:1px solid var(--line)}.map-figure{margin:20px 0}.map-figure figcaption{text-align:center}.part-gallery{margin:18px 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.part-gallery figure{margin:0;background:var(--white);border:1px solid var(--line);border-radius:5px;overflow:hidden}.part-gallery img{width:100%;height:auto;display:block;aspect-ratio:2048/744;object-fit:contain}.part-gallery figcaption{padding:10px 14px;font-size:14px}.site-foot{margin:36px 0 0;padding:24px 0}.site-foot p{margin:0 0 9px}.site-foot a{font-weight:700}.player .kicker{letter-spacing:1px}.stats{margin-top:12px}.stats div{min-width:0}.banner{display:block;height:auto;object-fit:contain;background:#fff}.coastal-strip{height:auto;min-height:146px}.coastal-strip img{display:block;aspect-ratio:2048/744;height:auto;object-fit:cover}.strip-caption{width:min(45%,425px)}details.study{background:var(--white);border-color:var(--line)}html[data-theme=dark] .glossary-list details{background:var(--white);border-color:var(--line)}html[data-theme=dark] .btn.alt{color:var(--blue)}html[data-theme=dark] .hero{background:none}html[data-theme=dark] .navlinks .btn{background:var(--white);color:var(--blue)}html[data-theme=dark] .player a{color:#d4e0eb}.hero .author-card .author-portrait-link img{width:100%;height:100%;max-width:none}
+@media(max-width:780px){.hero{padding:28px 0}.site-head .wrap{flex-wrap:wrap}.reader-preferences{justify-content:flex-start}.chapter-card .card-body{padding:16px}}
+@media(max-width:520px){.site-head .wrap{align-items:flex-start;flex-direction:column}.hero{padding:24px 0}.hero .cover-stage .cover{max-width:220px}.hero h1{font-size:clamp(34px,10vw,43px)}.reader-preferences{width:100%}.part-gallery{grid-template-columns:1fr}.coastal-strip{min-height:120px}.coastal-strip img{height:120px;object-fit:cover}.strip-caption{width:52%}.grid{grid-template-columns:1fr}}
+@media print{.site-head,.draft,.site-foot,.map-figure a{display:none!important}.hero{padding:0}.wrap{width:100%}.part-gallery{display:block}.part-gallery figure{break-inside:avoid}}
+
+/* Native HTML v03 */ .coastal-strip img{height:146px;object-fit:cover}.hero .cover-stage .cover{max-height:420px;object-fit:contain}.hero .actions .btn.primary{background:#205ba5;color:#fff}.hero .hero-kicker{margin:0 0 12px}.hero .lead{margin:12px 0 15px}.site-head .nav a small{font-size:11px}@media(max-width:520px){.hero .cover-stage .cover{max-height:330px}.coastal-strip img{height:120px}}
+
+/* BOOK02 editorial polish V04 — local home only, based on approved Victor Català components. */
+#main .hero{grid-template-columns:minmax(0,1.14fr) minmax(0,.86fr);gap:42px;padding:38px 0 28px}
+#main .hero h1{font-size:clamp(39px,5.6vw,68px);margin:10px 0 12px}
+#main .hero .hero-kicker{margin:0 0 9px}
+#main .hero .lead{margin:10px 0 14px;font-size:18px;line-height:1.55}
+#main .hero .author-card{margin:14px 0;max-width:430px}
+#main .hero .actions{margin:14px 0 8px}
+#main .hero .cover-stage{padding:64px 20px 18px}
+#main .hero .cover-stage .cover{max-width:325px;max-height:490px;width:100%;height:auto;object-fit:contain;filter:drop-shadow(10px 12px 7px #33291f36)}
+#main .coastal-strip{height:146px;min-height:0}
+#main .coastal-strip img{height:100%;width:100%;object-fit:cover;object-position:center 48%;opacity:.85}
+#main .stats{margin:0;padding:16px 2px}
+#main .journey-panel{margin:18px 0 0;padding:15px 20px;box-shadow:none}
+.journey-heading{display:flex;align-items:baseline;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.journey-heading h2{font-size:clamp(22px,3vw,30px);margin:0}
+.journey-heading p{margin:0;font-size:14px;color:var(--muted)}
+#main .journey-panel .progress{display:block;margin:10px 0 0}
+#main .section{padding:26px 0 18px}
+#main .section-head{margin-bottom:14px}
+#main .section-head h2{margin-bottom:0}
+#main .section-head .eyebrow{margin-bottom:5px}
+#main .grid{gap:16px}
+#main .chapter-card .card-body{padding:16px 18px}
+#main .chapter-card h3{line-height:1.24}
+#main .chapter-card .btn{min-height:40px}
+#main .study-rooms .study-card:not(.featured-study){display:flex;flex-direction:column;align-items:stretch}
+#main .study-rooms .study-card:not(.featured-study) .card-body{display:flex;flex:1;flex-direction:column;align-items:flex-start;padding:20px}
+#main .study-rooms .study-card h3{margin:0 0 8px}
+#main .study-description{font-size:15px;line-height:1.5;color:var(--muted);margin:0 0 16px}
+#main .study-card:not(.featured-study) .btn{margin-top:auto;white-space:normal;text-align:center;background:var(--white);color:var(--blue)}
+#main .study-card .btn{max-width:100%;overflow-wrap:anywhere;gap:5px}
+#main .featured-study .study-description{margin:0}
+#main .featured-study .btn{background:#205ba5;color:#fff}
+.site-foot{margin-top:24px}
+@media(min-width:781px){#main .grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:780px){#main .hero{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:24px;padding:28px 0 22px}#main .hero .cover-stage{padding:48px 14px 14px}#main .hero .cover-stage .cover{max-height:395px}#main .section{padding:22px 0 14px}}
+@media(max-width:520px){#main .hero{grid-template-columns:minmax(0,1fr);gap:18px;padding:23px 0}#main .hero h1{font-size:clamp(34px,10vw,43px)}#main .hero .cover-stage{width:min(100%,340px);padding:45px 15px 14px}#main .hero .cover-stage .cover{max-width:250px;max-height:390px}#main .coastal-strip{height:120px}#main .journey-panel{padding:14px 16px}#main .stats{padding:12px 0}#main .section{padding:20px 0 12px}#main .grid{grid-template-columns:minmax(0,1fr);gap:14px}}
