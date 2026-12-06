@@ -1,0 +1,6 @@
+/* BOOK03 identity — A1 approved forest green. Preserve the family template. */
+:root{--blue:#18734F;--pale:#e5f0e9}
+html[data-theme="dark"]{--blue:#86c9a7;--pale:#213c31}
+.badge{border-color:#9bbda9}
+.reader-preferences{display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap;max-width:100%}.reader-preferences .theme-toggle{min-height:44px;max-width:100%}.reader-preferences select{font:inherit}.reader-preferences [hidden]{display:none!important}html[lang="ca"] .nav a small{display:none}
+.quiz-options button:focus-visible{outline:2px solid var(--blue)}.quiz-options button[aria-pressed="true"]{border:2px solid var(--blue)}.quiz-options button.correct{border:2px solid var(--blue)}.scene-list{columns:2;column-gap:24px}.scene-list li{break-inside:avoid}.player audio[hidden]{display:none}.glossary-card .source{font-size:13px;color:var(--muted)}.glossary-card .examples{white-space:pre-line}.notice{font-size:13px;color:var(--muted)}.story-author{display:flex;align-items:center;gap:14px}.story-author img{width:90px;height:90px;object-fit:contain;filter:none}.quiz-options button{min-height:44px}.read-cue{font-style:italic}.reader-preferences select{color:var(--ink);background:var(--white)}@media(max-width:420px){.reader-preferences{flex-basis:100%;justify-content:flex-end}.scene-list{columns:1}}
