@@ -81,7 +81,7 @@ window.Book03Labels = {
   "Next chapter →": "v33",
   "↶ 10 sec": "back",
   "Editorial preview · Archive.org playback check pending": "previewAudio",
-  "Chapter recording · public playback check pending.": "audioPending",
+  "Chapter recording.": "audioPending",
   "Open at Archive.org": "openArchive",
   "Audio collection": "audioCollection"
 };
@@ -160,7 +160,7 @@ window.ReaderLanguageData = {
     "nextQuestion": "Next question →",
     "studiedCount": "{n} of 9 marked studied",
     "previewAudio": "Editorial preview · Archive.org playback check pending",
-    "audioPending": "Chapter recording · public playback check pending.",
+    "audioPending": "Chapter recording.",
     "openArchive": "Open at Archive.org",
     "audioCollection": "Audio collection"
   },
@@ -238,7 +238,7 @@ window.ReaderLanguageData = {
     "nextQuestion": "Pregunta siguiente →",
     "studiedCount": "{n} de 9 estudiados",
     "previewAudio": "Vista previa editorial · reproducción en Archive.org pendiente de comprobar",
-    "audioPending": "Grabación del capítulo · reproducción pública pendiente de comprobar.",
+    "audioPending": "Grabación del capítulo.",
     "openArchive": "Abrir en Archive.org",
     "audioCollection": "Colección de audio"
   },
@@ -316,7 +316,7 @@ window.ReaderLanguageData = {
     "nextQuestion": "Pregunta següent →",
     "studiedCount": "{n} de 9 estudiats",
     "previewAudio": "Vista prèvia editorial · reproducció a Archive.org pendent de comprovar",
-    "audioPending": "Gravació del capítol · reproducció pública pendent de comprovar.",
+    "audioPending": "Gravació del capítol.",
     "openArchive": "Obre a Archive.org",
     "audioCollection": "Col·lecció d’àudio"
   },
@@ -394,7 +394,7 @@ window.ReaderLanguageData = {
     "nextQuestion": "Nächste Frage →",
     "studiedCount": "{n} von 9 bearbeitet",
     "previewAudio": "Redaktionelle Vorschau · Wiedergabe auf Archive.org noch zu prüfen",
-    "audioPending": "Kapitelaufnahme · öffentliche Wiedergabe noch zu prüfen.",
+    "audioPending": "Kapitelaufnahme.",
     "openArchive": "Auf Archive.org öffnen",
     "audioCollection": "Audiosammlung"
   },
@@ -472,7 +472,7 @@ window.ReaderLanguageData = {
     "nextQuestion": "Question suivante →",
     "studiedCount": "{n} sur 9 étudiés",
     "previewAudio": "Aperçu éditorial · lecture sur Archive.org à vérifier",
-    "audioPending": "Enregistrement du chapitre · lecture publique à vérifier.",
+    "audioPending": "Enregistrement du chapitre.",
     "openArchive": "Ouvrir sur Archive.org",
     "audioCollection": "Collection audio"
   },
@@ -550,7 +550,7 @@ window.ReaderLanguageData = {
     "nextQuestion": "Domanda successiva →",
     "studiedCount": "{n} di 9 studiati",
     "previewAudio": "Anteprima editoriale · riproduzione su Archive.org da verificare",
-    "audioPending": "Registrazione del capitolo · riproduzione pubblica da verificare.",
+    "audioPending": "Registrazione del capitolo.",
     "openArchive": "Apri su Archive.org",
     "audioCollection": "Raccolta audio"
   },
@@ -628,7 +628,7 @@ window.ReaderLanguageData = {
     "nextQuestion": "Próxima pergunta →",
     "studiedCount": "{n} de 9 estudados",
     "previewAudio": "Prévia editorial · reprodução no Archive.org a verificar",
-    "audioPending": "Gravação do capítulo · reprodução pública a verificar.",
+    "audioPending": "Gravação do capítulo.",
     "openArchive": "Abrir no Archive.org",
     "audioCollection": "Coleção de áudio"
   },
@@ -706,7 +706,7 @@ window.ReaderLanguageData = {
     "nextQuestion": "Pergunta seguinte →",
     "studiedCount": "{n} de 9 estudados",
     "previewAudio": "Pré-visualização editorial · reprodução no Archive.org a verificar",
-    "audioPending": "Gravação do capítulo · reprodução pública a verificar.",
+    "audioPending": "Gravação do capítulo.",
     "openArchive": "Abrir no Archive.org",
     "audioCollection": "Coleção de áudio"
   },
@@ -784,7 +784,7 @@ window.ReaderLanguageData = {
     "nextQuestion": "Volgende vraag →",
     "studiedCount": "{n} van 9 bestudeerd",
     "previewAudio": "Redactioneel voorbeeld · afspelen op Archive.org nog te controleren",
-    "audioPending": "Hoofdstukopname · openbare weergave nog te controleren.",
+    "audioPending": "Hoofdstukopname.",
     "openArchive": "Openen op Archive.org",
     "audioCollection": "Audioverzameling"
   },
@@ -862,7 +862,7 @@ window.ReaderLanguageData = {
     "nextQuestion": "Nästa fråga →",
     "studiedCount": "{n} av 9 studerade",
     "previewAudio": "Redaktionell förhandsvisning · uppspelning på Archive.org ska kontrolleras",
-    "audioPending": "Kapitelinspelning · offentlig uppspelning ska kontrolleras.",
+    "audioPending": "Kapitelinspelning.",
     "openArchive": "Öppna på Archive.org",
     "audioCollection": "Ljudsamling"
   },
@@ -940,7 +940,7 @@ window.ReaderLanguageData = {
     "nextQuestion": "次の質問 →",
     "studiedCount": "9章中{n}章を学習済み",
     "previewAudio": "編集プレビュー · Archive.orgでの再生は確認待ち",
-    "audioPending": "章の音声 · 公開再生は確認待ち。",
+    "audioPending": "章の音声。",
     "openArchive": "Archive.orgで開く",
     "audioCollection": "音声コレクション"
   },
@@ -1018,7 +1018,7 @@ window.ReaderLanguageData = {
     "nextQuestion": "Neste spørsmål →",
     "studiedCount": "{n} av 9 studert",
     "previewAudio": "Redaksjonell forhåndsvisning · avspilling på Archive.org må kontrolleres",
-    "audioPending": "Kapittelopptak · offentlig avspilling må kontrolleres.",
+    "audioPending": "Kapittelopptak.",
     "openArchive": "Åpne på Archive.org",
     "audioCollection": "Lydsamling"
   },
@@ -1096,7 +1096,7 @@ window.ReaderLanguageData = {
     "nextQuestion": "Następne pytanie →",
     "studiedCount": "{n} z 9 przerobionych",
     "previewAudio": "Podgląd redakcyjny · odtwarzanie na Archive.org do sprawdzenia",
-    "audioPending": "Nagranie rozdziału · publiczne odtwarzanie do sprawdzenia.",
+    "audioPending": "Nagranie rozdziału.",
     "openArchive": "Otwórz na Archive.org",
     "audioCollection": "Kolekcja nagrań"
   },
@@ -1174,7 +1174,7 @@ window.ReaderLanguageData = {
     "nextQuestion": "Næste spørgsmål →",
     "studiedCount": "{n} af 9 læst",
     "previewAudio": "Redaktionel forhåndsvisning · afspilning på Archive.org skal kontrolleres",
-    "audioPending": "Kapiteloptagelse · offentlig afspilning skal kontrolleres.",
+    "audioPending": "Kapiteloptagelse.",
     "openArchive": "Åbn på Archive.org",
     "audioCollection": "Lydsamling"
   },
@@ -1252,7 +1252,7 @@ window.ReaderLanguageData = {
     "nextQuestion": "Seuraava kysymys →",
     "studiedCount": "{n}/9 opiskeltu",
     "previewAudio": "Toimituksellinen esikatselu · Archive.org-toisto tarkistettava",
-    "audioPending": "Luvun äänite · julkinen toisto tarkistettava.",
+    "audioPending": "Luvun äänite.",
     "openArchive": "Avaa Archive.orgissa",
     "audioCollection": "Äänitekokoelma"
   }
