@@ -1,56 +1,546 @@
-<!doctype html><html lang="en-US"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>La Barraca in Easy Spanish — B1 Companion</title>
-<meta name="description" content="Spanish audio and study resources for La Barraca in Easy Spanish — B1.">
-<style>
-:root{--cream:#f1e5cd;--ink:#171717;--red:#8d1f16;--gold:#d6a52a;--paper:#fffdf8}
-*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,serif}.wrap{max-width:1050px;margin:auto;padding:28px 20px 56px}
-header{display:grid;grid-template-columns:220px 1fr;gap:30px;align-items:center}.cover{width:100%;box-shadow:0 8px 24px #0003}
-.eyebrow{letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;color:var(--red);font-weight:bold}h1{font-size:clamp(2rem,6vw,4.2rem);line-height:.96;margin:.35rem 0}
-.badge{display:inline-block;background:var(--gold);border:2px solid var(--red);padding:7px 12px;font-weight:bold;margin:8px 0}section{background:var(--paper);margin-top:24px;padding:24px;border-top:5px solid var(--red)}
-.track{padding:15px 0;border-bottom:1px solid #ddd}audio{width:100%;margin-top:8px}.audio-pending{margin-top:8px;padding:10px;background:#fff4d3;border-left:4px solid var(--gold)}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{border:1px solid #c8bda8;padding:16px;background:white}a{color:var(--red);font-weight:bold}
-code{font-family:Consolas,monospace;font-size:.92em}
-@media(max-width:700px){header{grid-template-columns:1fr}.cover{max-width:230px}.grid{grid-template-columns:1fr}}
-</style><style>
+<!doctype html><html lang="en-US"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101d45"><meta name="description" content="La Barraca in Easy Spanish — B1: Spanish audio, contextual dictionary and study resources."><title>La Barraca in Easy Spanish — B1 | Reader Companion</title><link rel="canonical" href="https://jrevaliente.github.io/classics-in-easy-spanish/la-barraca/"><style>
+:root{color-scheme:light;--ink:#261f1b;--red:#a22423;--cream:#f5ead5;--paper:#fffaf1;--line:#d8c8ad;--green:#20332e}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at top,#f8eed9 0,#e8dcc6 75%);color:var(--ink);font:18px/1.58 Georgia,"Times New Roman",serif}
+a{color:#912420;text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #d64e30;outline-offset:4px}
+main{width:min(100% - 44px,1150px);margin:0 auto;padding:30px 0 70px}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:22px;font:700 13px/1.5 Arial,sans-serif}
+.nav a{color:#912420}
+.top{color:var(--red);font:700 12px/1.5 Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase}
+h1,h2,h3{line-height:1.12}
+h1{font-size:clamp(2.4rem,4.5vw,4.2rem);letter-spacing:-.026em;margin:.18em 0 .32em}
+h2{font-size:clamp(1.65rem,2.7vw,2.15rem);margin:.2em 0 .65em}
+h3{font-size:1.1rem;margin:0 0 9px}
+p{margin:.7em 0 1em}
+.hero{position:relative;display:grid;grid-template-columns:minmax(0,290px) minmax(0,1fr);align-items:center;column-gap:clamp(28px,5vw,65px);padding:clamp(28px,4vw,48px);border-radius:10px;background:linear-gradient(130deg,#152a27 0%,#263b33 58%,#374435 100%);color:#fff7e5;border:1px solid #465043;box-shadow:0 14px 34px #38291f28;overflow:hidden}
+.hero>div{min-width:0}
+.hero>div:first-child{width:100%;max-width:290px;justify-self:center}
+.hero>div:first-child>a{display:block}
+.hero img{display:block;width:100%;max-width:100%;height:auto!important;aspect-ratio:2 / 3;object-fit:contain;border:2px solid #d8bd84;box-shadow:7px 9px 21px #0006}
+.hero>div:first-child p{text-align:center;margin:14px 0 0;font:700 13px/1.5 Arial,sans-serif}
+.hero>div:last-child{align-self:center}
+.hero p{max-width:63ch}
+.hero .top{color:#f3c993}
+.hero a:not(.button){color:#ffe0a6}
+.hero h1 span{display:block}
+.tag{display:inline-block;border:1px solid #d8ba83;color:#f6ead2;padding:7px 10px;margin:0 7px 8px 0;font:700 12px/1.3 Arial,sans-serif;letter-spacing:.02em}
+.button{display:inline-flex;align-items:center;justify-content:center;max-width:100%;background:#a62c27;color:#fff!important;padding:13px 20px;border:1px solid #d26752;border-radius:4px;text-decoration:none;font:700 14px/1.3 Arial,sans-serif;box-shadow:0 3px 0 #0002}
+.button:hover{background:#bd3a2d}
+.paper{background:var(--paper);border:1px solid var(--line);border-top:5px solid var(--red);border-radius:6px;padding:clamp(22px,3.4vw,37px);margin-top:26px;box-shadow:0 6px 18px #40302012}
+.paper>.top{margin-top:0}
+.paper p{max-width:83ch}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:21px}
+.card{display:flex;flex-direction:column;align-items:flex-start;min-width:0;padding:20px;background:#fff;border:1px solid #d9c8ad;border-radius:5px;box-shadow:0 3px 9px #503d2110}
+.card p{font-size:16px;margin:.35em 0 .65em}
+.card p:last-child{margin-top:auto;padding-top:10px;font:700 15px/1.5 Arial,sans-serif}
+.group{background:#fff;border:1px solid #d7c5a7;border-radius:5px;margin:16px 0;overflow:hidden}
+.group summary{padding:17px 20px;font-size:clamp(17px,2vw,21px);font-weight:700;cursor:pointer;color:#8e221e;background:#f9f3e9}
+.group[open] summary{border-bottom:1px solid #e3d5be}
+.group summary:hover{background:#f2e8d8}
+.tracks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:16px}
+.track{min-width:0;padding:14px;border:1px solid #e4d6c2;border-radius:5px;background:#fffdf9}
+.track b{display:block;font-size:16px;line-height:1.35}
+.track audio{display:block;width:100%;max-width:100%;height:45px;margin:12px 0 8px}
+.track a{font:700 13px/1.4 Arial,sans-serif}
+label[for="speed"]{font-weight:700}
+select{padding:6px 9px;border:1px solid #b7a48c;border-radius:4px;background:#fff;color:#241d16}
+.muted{color:#695b4c;font-size:15px}
+footer{margin-top:30px;border-top:1px solid #c8b79d;padding:20px 0 0;font-size:14px;color:#5a4c3f}
+footer p{margin:.65em 0}
+@media(max-width:850px){.hero{grid-template-columns:minmax(0,240px) minmax(0,1fr);gap:26px;padding:27px}.hero>div:first-child{max-width:240px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){body{font-size:16px}main{width:min(100% - 28px,1150px);padding:17px 0 45px}.nav{margin-bottom:16px}.hero{grid-template-columns:minmax(0,1fr);gap:22px;padding:23px 19px}.hero>div:first-child{max-width:230px}.hero h1{font-size:clamp(2rem,8vw,3rem)}.paper{margin-top:18px;padding:21px 17px}.tracks,.grid{grid-template-columns:minmax(0,1fr)}.tracks{padding:10px}.track{padding:12px}.group summary{padding:14px 12px}.card{padding:17px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{body{background:white;color:black}main{width:100%;padding:0}.paper{border:0;box-shadow:none;padding:0;break-inside:avoid}.hero{color:black;background:white;box-shadow:none}.noprint{display:none!important}.card,.track{break-inside:avoid}}
+.track[id]{scroll-margin-top:24px}.track:target{outline:3px solid var(--red);outline-offset:2px}
+.dict-controls{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) auto;gap:8px;align-items:end;margin:20px 0}.dict-controls label{font:700 13px Arial,sans-serif}.dict-controls label:first-child{grid-column:1}.dict-controls input{grid-row:2;grid-column:1}.dict-controls label[for="dict-chapter"]{grid-column:2;grid-row:1}.dict-controls select{grid-row:2;grid-column:2}.dict-controls button{grid-row:2;grid-column:3}.dict-controls input,.dict-controls select,.dict-controls button{font:inherit;padding:10px;border:1px solid #a3937c;border-radius:5px;min-width:0;background:var(--paper);color:var(--ink)}.dict-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.word-card{border:1px solid var(--line);background:#fffdf9;border-radius:5px;padding:16px;min-width:0;overflow-wrap:anywhere}.word-card h3{color:var(--red);margin-bottom:5px}.word-card .meaning{margin:0 0 10px}.word-card summary{cursor:pointer;font-size:.85em}.word-card p{margin:.5em 0}.word-card[hidden],#dict-empty[hidden]{display:none!important}@media(max-width:640px){.dict-grid{grid-template-columns:1fr}.dict-controls{display:flex;flex-direction:column;align-items:stretch}}
+
+.theme-toggle{font:inherit;padding:7px 12px;border:1px solid var(--line);border-radius:5px;background:var(--paper);color:var(--ink);cursor:pointer}
+.theme-toggle:hover{text-decoration:underline}
+@media screen{
+html[data-theme="dark"]{color-scheme:dark;--ink:#f6ecdd;--red:#ffac96;--paper:#222824;--line:#615d50}
+[data-theme="dark"] body{background:radial-gradient(ellipse at top,#26352e,#151a17 75%)}
+[data-theme="dark"] a{color:#ffb8a3}
+[data-theme="dark"] .hero a:not(.button){color:#ffe0a6}
+[data-theme="dark"] :is(.card,.group,.track,.word-card,select){background:#2b322c;border-color:var(--line);color:var(--ink)}
+[data-theme="dark"] .group summary{color:#ffbcab;background:#343d35;border-color:var(--line)}
+[data-theme="dark"] .group summary:hover{background:#414c42}
+[data-theme="dark"] :is(.muted,footer){color:#cfc3b3;border-color:var(--line)}
+}
+@media print{html[data-theme="dark"]{color-scheme:light}}
+
+.study-nav,.audio-actions,.listen-tools{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}
+.study-nav{margin:0 0 18px;font:700 14px/1.5 Arial,sans-serif}
+.audio-actions{margin:16px 0}
+.chapter-finder{max-width:34rem;margin:18px 0}
+.chapter-finder label{display:block;font-weight:700}
+.chapter-finder input,.listen-control{font:inherit;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:5px;padding:7px 10px}
+.chapter-finder input{width:100%;margin-top:5px}
+.listen-control{cursor:pointer;font:700 13px/1.4 Arial,sans-serif;min-height:36px}
+.listen-control:hover{text-decoration:underline}
+.chapter-results{margin:8px 0;padding-inline-start:24px;max-height:12rem;overflow:auto}
+.listen-tools{margin:8px 0}
+.listen-status:empty{display:none}
+.chapter-progress{display:inline-block;margin:5px 0 0;padding:2px 8px;border:1px solid var(--line);border-radius:999px;font:700 12px/1.5 Arial,sans-serif}
+.chapter-progress[data-state="started"]{border-color:currentColor}
+.chapter-progress[data-state="finished"]{border-color:currentColor;color:var(--red)}
+#chapter-progress-summary{margin:12px 0}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+[hidden]{display:none!important}
+
+.hero{background:linear-gradient(130deg,#101d45,#25334d 70%,#34445d);border-color:#3a4965}.hero img{border-color:#c0cdec}.hero .top{color:#c4d7ff}.hero a:not(.button){color:#d9e5ff}.hero h1 span{color:#d2e1ff}.tag{border-color:#b8c9ed;color:#f4f7ff}.paper{border-top-color:#001c8e}.notice{padding:12px 15px;border-left:4px solid #a22423;background:var(--paper);margin:18px 0}.word-card .meaning{font-weight:bold}.hero .caption{font-size:14px} @media screen{html[data-theme="dark"]{--paper:#22283a;--line:#626b82}[data-theme="dark"] body{background:radial-gradient(ellipse at top,#29354c,#151a25 75%)}[data-theme="dark"] :is(.card,.group,.track,.word-card,select){background:#2c3345}[data-theme="dark"] .group summary{background:#333e55}[data-theme="dark"] .group summary:hover{background:#414f6a}}
+
+.book-subtitle{font-weight:700;color:#e1e9ff;font-size:clamp(1rem,1.7vw,1.25rem);line-height:1.4;margin:.7em 0 1em}.skip-link{position:absolute;left:12px;top:12px;transform:translateY(-200%);z-index:10;background:var(--paper);color:var(--ink);padding:10px 16px;border:2px solid currentColor;border-radius:4px}.skip-link:focus{transform:none}.study-nav a{display:inline-block;padding:7px 2px;min-height:36px}.nav a:focus-visible,input:focus-visible{outline:3px solid #d64e30;outline-offset:3px}.hero .button{margin:4px 4px 4px 0}@media screen{[data-theme="dark"] .nav a{color:#ffb8a3}[data-theme="dark"] .notice{border-left-color:#ffac96}[data-theme="dark"] .top{color:#ffac96}[data-theme="dark"] .hero .top{color:#c4d7ff}}@media print{.book-subtitle{color:black}}
+
+
 .reader-preferences{display:flex;justify-content:flex-end;align-items:center;gap:8px;flex-wrap:wrap;max-width:100%}
 .reader-preferences button,.reader-preferences select{font:inherit;min-height:44px;padding:6px 10px;border-radius:5px;max-width:100%;color:var(--ink);background:var(--paper);border:1px solid var(--red);cursor:pointer}
 .reader-preferences [hidden]{display:none!important}
 @media print{.reader-preferences{display:none}}
-</style><style>
-:root[data-theme=dark]{color-scheme:dark;--cream:#201c17;--paper:#2b251e;--ink:#f3ead7;--red:#eda398;--line:#766759}
-:root[data-theme=dark] body{background:var(--cream);color:var(--ink)}
-:root[data-theme=dark] .card,:root[data-theme=dark] .track,:root[data-theme=dark] .audio-pending,:root[data-theme=dark] .notice,:root[data-theme=dark] input,:root[data-theme=dark] select{background:var(--paper);color:var(--ink);border-color:var(--line)}
-:root[data-theme=dark] .spoiler{color:#ffc2b6}
-:root[data-theme=dark] .badge{color:#241a11;border-color:#241a11}
-</style></head><body><div class="wrap"><div class="reader-preferences"><button class="theme-toggle" id="theme-toggle" type="button" hidden>Dark mode</button><select class="theme-toggle reader-language" id="reader-language" aria-label="Language" data-ui-label="language" hidden><option value="" data-ui="auto">Automatic</option><option value="en-US" lang="en-US">English (US)</option><option value="es" lang="es">Español</option><option value="ca" lang="ca">Català</option><option value="de" lang="de">Deutsch</option><option value="fr" lang="fr">Français</option><option value="it" lang="it">Italiano</option><option value="pt-BR" lang="pt-BR">Português (Brasil)</option><option value="pt-PT" lang="pt-PT">Português (Portugal)</option><option value="nl" lang="nl">Nederlands</option><option value="sv" lang="sv">Svenska</option><option value="ja" lang="ja">日本語</option><option value="nb" lang="nb">Norsk bokmål</option><option value="pl" lang="pl">Polski</option><option value="da" lang="da">Dansk</option><option value="fi" lang="fi">Suomi</option></select></div><header><img class="cover" src="assets/cover.jpg?v=3" alt="La Barraca in Easy Spanish — B1 book cover"><div><div class="eyebrow">Classics in Easy Spanish</div>
-<h1>La Barraca<br><span style="color:var(--red)">in Easy Spanish</span></h1><div class="badge">B1 · <span data-ui="country">SPANISH FROM SPAIN</span></div>
-<p><span data-ui="genericIntro">Spanish audio and study resources for the Easy Spanish pedagogical adaptation.</span></p><p><b>Vicente Blasco Ibáñez</b><br><span data-ui="author">Adapted by José Revaliente</span></p></div></header>
-<section><h2><span data-ui="audioB1">Spanish Audio</span></h2><p><span data-ui="extra7">Listen while reading the corresponding chapter in the book.</span></p>
-<div class="track"><b><span data-ui="chapterNum" data-n="1">Chapter 1</span></b><audio controls preload="metadata"><source src="audio/C1.mp3?v=3" type="audio/mpeg">Your browser does not support MP3 audio.</audio></div>
-<div class="track"><b><span data-ui="chapterNum" data-n="2">Chapter 2</span></b><audio controls preload="metadata"><source src="audio/C2.mp3?v=3" type="audio/mpeg">Your browser does not support MP3 audio.</audio></div>
-<div class="track"><b><span data-ui="chapterNum" data-n="3">Chapter 3</span></b><audio controls preload="metadata"><source src="audio/C3.mp3?v=3" type="audio/mpeg">Your browser does not support MP3 audio.</audio></div>
-<div class="track"><b><span data-ui="chapterNum" data-n="4">Chapter 4</span></b><audio controls preload="metadata"><source src="audio/C4.mp3?v=3" type="audio/mpeg">Your browser does not support MP3 audio.</audio></div>
-<div class="track"><b><span data-ui="chapterNum" data-n="5">Chapter 5</span></b><audio controls preload="metadata"><source src="audio/C5.mp3?v=3" type="audio/mpeg">Your browser does not support MP3 audio.</audio></div>
-<div class="track"><b><span data-ui="chapterNum" data-n="6">Chapter 6</span></b><audio controls preload="metadata"><source src="audio/C6.mp3?v=3" type="audio/mpeg">Your browser does not support MP3 audio.</audio></div>
-<div class="track"><b><span data-ui="chapterNum" data-n="7">Chapter 7</span></b><audio controls preload="metadata"><source src="audio/C7.mp3?v=3" type="audio/mpeg">Your browser does not support MP3 audio.</audio></div>
-<div class="track"><b><span data-ui="chapterNum" data-n="8">Chapter 8</span></b><audio controls preload="metadata"><source src="audio/C8.mp3?v=3" type="audio/mpeg">Your browser does not support MP3 audio.</audio></div>
-<div class="track"><b><span data-ui="chapterNum" data-n="9">Chapter 9</span></b><audio controls preload="metadata"><source src="audio/C9.mp3?v=3" type="audio/mpeg">Your browser does not support MP3 audio.</audio></div>
-<div class="track"><b><span data-ui="chapterNum" data-n="10">Chapter 10</span></b><audio controls preload="metadata"><source src="audio/C10.mp3?v=3" type="audio/mpeg">Your browser does not support MP3 audio.</audio></div>
-</section>
-<section><h2><span data-ui="downloads">Study Downloads</span></h2><div class="grid">
+
+.tag.level{background:#205ba5;color:white}.study-nav a{background:var(--paper);border:1px solid var(--line);border-radius:4px;padding:8px 12px}.chapter-links{font-size:14px}.hero img{aspect-ratio:auto;max-height:465px}.dict-controls input{width:100%}.word-card .meaning{margin:0 0 10px}.hero .button{margin:4px}.track audio{height:45px}.hero .top{color:#c4d7ff} @media(max-width:640px){.hero img{max-height:340px}.hero .button{width:100%}}
+</style></head><body><main id="main-content"><nav class="nav noprint"><a href="../">← Classics in Easy Spanish</a><span class="top"><span data-ui="companion">Free reader companion · no sign-up</span></span><div class="reader-preferences"><button class="theme-toggle" id="theme-toggle" type="button" hidden>Dark mode</button><select class="theme-toggle reader-language" id="reader-language" aria-label="Language" data-ui-label="language" hidden><option value="" data-ui="auto">Automatic</option><option value="en-US" lang="en-US">English (US)</option><option value="es" lang="es">Español</option><option value="ca" lang="ca">Català</option><option value="de" lang="de">Deutsch</option><option value="fr" lang="fr">Français</option><option value="it" lang="it">Italiano</option><option value="pt-BR" lang="pt-BR">Português (Brasil)</option><option value="pt-PT" lang="pt-PT">Português (Portugal)</option><option value="nl" lang="nl">Nederlands</option><option value="sv" lang="sv">Svenska</option><option value="ja" lang="ja">日本語</option><option value="nb" lang="nb">Norsk bokmål</option><option value="pl" lang="pl">Polski</option><option value="da" lang="da">Dansk</option><option value="fi" lang="fi">Suomi</option></select></div></nav><nav class="study-nav noprint" aria-label="Study sections" data-ui-label="nav"><a href="#audio">🎧 <span data-ui="audio">Audio</span></a><a href="#dictionary">📖 <span data-ui="dictionary">Dictionary</span></a><a href="#downloads">📥 <span data-ui="resources">Resources</span></a></nav><header class="hero"><div><a href="assets/cover.jpg?v=3"><img src="assets/cover.jpg?v=3" alt="La Barraca in Easy Spanish — B1 book cover" loading="eager"></a></div><div><p class="top">Classics in Easy Spanish</p><h1>La Barraca <span>in Easy Spanish</span></h1><span class="tag level"><span data-ui="extra24">B1 · INTERMEDIATE</span></span><span class="tag"><span data-ui="country">SPANISH FROM SPAIN</span></span><p><span data-ui="genericIntro">Spanish audio and study resources for the Easy Spanish pedagogical retelling.</span></p><p><b>Vicente Blasco Ibáñez</b><br><span data-ui="author">Adapted by José Revaliente</span></p><a class="button" href="#audio"><span data-ui="listen">Listen to the chapters ↓</span></a> <a class="button" href="#dictionary"><span data-ui="searchDict">Search the dictionary ↓</span></a></div></header>
+<section id="audio" class="paper"><p class="top">01</p><h2><span data-ui="chapterRecordings">10 Spanish audio chapters</span></h2><p><span data-ui="extra26">Listen alongside the corresponding chapter in the book. Only one player sounds at a time.</span></p><p id="chapter-progress-summary" class="muted noprint" role="status" hidden></p><div class="audio-actions noprint"><button id="resume-audio" class="listen-control" type="button" hidden></button></div><form id="chapter-finder" class="chapter-finder noprint" role="search" hidden><label for="chapter-query"><span data-ui="find">Find a chapter</span></label><input id="chapter-query" type="search" placeholder="1–10" autocomplete="off" aria-describedby="chapter-status"><p id="chapter-status" class="muted" role="status"></p><ul id="chapter-results" class="chapter-results" hidden></ul></form><p class="noprint"><label for="speed"><span data-ui="speed">Playback speed</span></label> <select id="speed"><option value=".75">0.75×</option><option value=".85">0.85×</option><option value="1" selected>1×</option><option value="1.15">1.15×</option><option value="1.25">1.25×</option></select></p><details class="group" open><summary data-ui="chapterRange" data-n="1–10">Chapters 1–10</summary><div class="tracks"><article class="track" id="capitulo-01" tabindex="-1"><b><span data-ui="chapterNum" data-n="1">Chapter 1</span></b><audio controls preload="none" src="https://ia903206.us.archive.org/32/items/la_barraca/C01.mp3" aria-label="Chapter 1"></audio><a href="https://ia903206.us.archive.org/32/items/la_barraca/C01.mp3" target="_blank" rel="noopener"><span data-ui="mp3">Open / download MP3 ↗</span></a><p class="chapter-links noprint"><a href="#dictionary" data-vocab-chapter="1"><span data-ui="chapterVocabulary">Chapter vocabulary</span></a></p></article>
+<article class="track" id="capitulo-02" tabindex="-1"><b><span data-ui="chapterNum" data-n="2">Chapter 2</span></b><audio controls preload="none" src="https://ia903206.us.archive.org/32/items/la_barraca/C02.mp3" aria-label="Chapter 2"></audio><a href="https://ia903206.us.archive.org/32/items/la_barraca/C02.mp3" target="_blank" rel="noopener"><span data-ui="mp3">Open / download MP3 ↗</span></a><p class="chapter-links noprint"><a href="#dictionary" data-vocab-chapter="2"><span data-ui="chapterVocabulary">Chapter vocabulary</span></a></p></article>
+<article class="track" id="capitulo-03" tabindex="-1"><b><span data-ui="chapterNum" data-n="3">Chapter 3</span></b><audio controls preload="none" src="https://ia903206.us.archive.org/32/items/la_barraca/C03.mp3" aria-label="Chapter 3"></audio><a href="https://ia903206.us.archive.org/32/items/la_barraca/C03.mp3" target="_blank" rel="noopener"><span data-ui="mp3">Open / download MP3 ↗</span></a><p class="chapter-links noprint"><a href="#dictionary" data-vocab-chapter="3"><span data-ui="chapterVocabulary">Chapter vocabulary</span></a></p></article>
+<article class="track" id="capitulo-04" tabindex="-1"><b><span data-ui="chapterNum" data-n="4">Chapter 4</span></b><audio controls preload="none" src="https://ia903206.us.archive.org/32/items/la_barraca/C04.mp3" aria-label="Chapter 4"></audio><a href="https://ia903206.us.archive.org/32/items/la_barraca/C04.mp3" target="_blank" rel="noopener"><span data-ui="mp3">Open / download MP3 ↗</span></a><p class="chapter-links noprint"><a href="#dictionary" data-vocab-chapter="4"><span data-ui="chapterVocabulary">Chapter vocabulary</span></a></p></article>
+<article class="track" id="capitulo-05" tabindex="-1"><b><span data-ui="chapterNum" data-n="5">Chapter 5</span></b><audio controls preload="none" src="https://ia903206.us.archive.org/32/items/la_barraca/C05.mp3" aria-label="Chapter 5"></audio><a href="https://ia903206.us.archive.org/32/items/la_barraca/C05.mp3" target="_blank" rel="noopener"><span data-ui="mp3">Open / download MP3 ↗</span></a><p class="chapter-links noprint"><a href="#dictionary" data-vocab-chapter="5"><span data-ui="chapterVocabulary">Chapter vocabulary</span></a></p></article>
+<article class="track" id="capitulo-06" tabindex="-1"><b><span data-ui="chapterNum" data-n="6">Chapter 6</span></b><audio controls preload="none" src="https://ia903206.us.archive.org/32/items/la_barraca/C06.mp3" aria-label="Chapter 6"></audio><a href="https://ia903206.us.archive.org/32/items/la_barraca/C06.mp3" target="_blank" rel="noopener"><span data-ui="mp3">Open / download MP3 ↗</span></a><p class="chapter-links noprint"><a href="#dictionary" data-vocab-chapter="6"><span data-ui="chapterVocabulary">Chapter vocabulary</span></a></p></article>
+<article class="track" id="capitulo-07" tabindex="-1"><b><span data-ui="chapterNum" data-n="7">Chapter 7</span></b><audio controls preload="none" src="https://ia903206.us.archive.org/32/items/la_barraca/C07.mp3" aria-label="Chapter 7"></audio><a href="https://ia903206.us.archive.org/32/items/la_barraca/C07.mp3" target="_blank" rel="noopener"><span data-ui="mp3">Open / download MP3 ↗</span></a><p class="chapter-links noprint"><a href="#dictionary" data-vocab-chapter="7"><span data-ui="chapterVocabulary">Chapter vocabulary</span></a></p></article>
+<article class="track" id="capitulo-08" tabindex="-1"><b><span data-ui="chapterNum" data-n="8">Chapter 8</span></b><audio controls preload="none" src="https://ia903206.us.archive.org/32/items/la_barraca/C08.mp3" aria-label="Chapter 8"></audio><a href="https://ia903206.us.archive.org/32/items/la_barraca/C08.mp3" target="_blank" rel="noopener"><span data-ui="mp3">Open / download MP3 ↗</span></a><p class="chapter-links noprint"><a href="#dictionary" data-vocab-chapter="8"><span data-ui="chapterVocabulary">Chapter vocabulary</span></a></p></article>
+<article class="track" id="capitulo-09" tabindex="-1"><b><span data-ui="chapterNum" data-n="9">Chapter 9</span></b><audio controls preload="none" src="https://ia903206.us.archive.org/32/items/la_barraca/C09.mp3" aria-label="Chapter 9"></audio><a href="https://ia903206.us.archive.org/32/items/la_barraca/C09.mp3" target="_blank" rel="noopener"><span data-ui="mp3">Open / download MP3 ↗</span></a><p class="chapter-links noprint"><a href="#dictionary" data-vocab-chapter="9"><span data-ui="chapterVocabulary">Chapter vocabulary</span></a></p></article>
+<article class="track" id="capitulo-10" tabindex="-1"><b><span data-ui="chapterNum" data-n="10">Chapter 10</span></b><audio controls preload="none" src="https://ia903206.us.archive.org/32/items/la_barraca/C10.mp3" aria-label="Chapter 10"></audio><a href="https://ia903206.us.archive.org/32/items/la_barraca/C10.mp3" target="_blank" rel="noopener"><span data-ui="mp3">Open / download MP3 ↗</span></a><p class="chapter-links noprint"><a href="#dictionary" data-vocab-chapter="10"><span data-ui="chapterVocabulary">Chapter vocabulary</span></a></p></article></div></details></section>
+<section id="dictionary" class="paper"><p class="top">02</p><h2><span data-ui="dictionary">Dictionary</span> · 93 ES–EN</h2><p lang="en-US">Glossary meanings are contextual: they explain how the word is used in this book. Chapter references indicate an important or early use, not every occurrence.</p><div class="dict-controls noprint"><label for="dict-search"><span data-ui="dictSearch">Search Spanish or English</span></label><input id="dict-search" type="search" data-ui-placeholder="dictSearch" autocomplete="off"><label for="dict-chapter"><span data-ui="chapter">Chapter</span></label><select id="dict-chapter"><option value="" data-ui="all">All chapters</option><option value="1" data-ui="chapterNum" data-n="1">Chapter 1</option><option value="2" data-ui="chapterNum" data-n="2">Chapter 2</option><option value="3" data-ui="chapterNum" data-n="3">Chapter 3</option><option value="4" data-ui="chapterNum" data-n="4">Chapter 4</option><option value="5" data-ui="chapterNum" data-n="5">Chapter 5</option><option value="6" data-ui="chapterNum" data-n="6">Chapter 6</option><option value="7" data-ui="chapterNum" data-n="7">Chapter 7</option><option value="8" data-ui="chapterNum" data-n="8">Chapter 8</option><option value="9" data-ui="chapterNum" data-n="9">Chapter 9</option><option value="10" data-ui="chapterNum" data-n="10">Chapter 10</option></select><button type="button" id="dict-clear"><span data-ui="clear">Clear</span></button></div><p id="dict-count" role="status" class="muted" aria-live="polite">93 entries</p><div id="dict-results" class="dict-grid"><article class="word-card" data-chapters="1" data-word="acequia"><h3 lang="es">acequia</h3><p class="meaning" lang="en-US">irrigation channel.</p><p class="muted"><a href="#capitulo-01"><span data-ui="chapterNum" data-n="1">Chapter 1</span></a></p><details><summary><span data-ui="csv">Vocabulary CSV</span></summary><p lang="en-US">irrigation channel</p><p lang="es">canal que lleva agua a los campos para el riego.</p></details></article>
+<article class="word-card" data-chapters="9" data-word="aguardiente"><h3 lang="es">aguardiente</h3><p class="meaning" lang="en-US">strong distilled alcoholic drink.</p><p class="muted"><a href="#capitulo-09"><span data-ui="chapterNum" data-n="9">Chapter 9</span></a></p><details><summary><span data-ui="csv">Vocabulary CSV</span></summary><p lang="en-US">spirits / strong liquor</p><p lang="es">bebida alcohólica fuerte obtenida por destilación.</p></details></article>
+<article class="word-card" data-chapters="8" data-word="albaet"><h3 lang="es">albaet</h3><p class="meaning" lang="en-US">young deceased child in a Valencian funeral tradition.</p><p class="muted"><a href="#capitulo-08"><span data-ui="chapterNum" data-n="8">Chapter 8</span></a></p></article>
+<article class="word-card" data-chapters="8" data-word="albahaca"><h3 lang="es">albahaca</h3><p class="meaning" lang="en-US">basil.</p><p class="muted"><a href="#capitulo-08"><span data-ui="chapterNum" data-n="8">Chapter 8</span></a></p><details><summary><span data-ui="csv">Vocabulary CSV</span></summary><p lang="en-US">basil</p><p lang="es">planta aromática de hojas verdes, presente en una escena funeraria tradicional valenciana.</p></details></article>
+<article class="word-card" data-chapters="10" data-word="alpargata"><h3 lang="es">alpargata</h3><p class="meaning" lang="en-US">traditional light shoe with rope or fiber sole.</p><p class="muted"><a href="#capitulo-10"><span data-ui="chapterNum" data-n="10">Chapter 10</span></a></p></article>
+<article class="word-card" data-chapters="8" data-word="alquería"><h3 lang="es">alquería</h3><p class="meaning" lang="en-US">rural farmhouse / farm complex in the Valencian countryside.</p><p class="muted"><a href="#capitulo-08"><span data-ui="chapterNum" data-n="8">Chapter 8</span></a></p></article>
+<article class="word-card" data-chapters="5" data-word="altramuz"><h3 lang="es">altramuz</h3><p class="meaning" lang="en-US">lupin bean; a snack often eaten salted.</p><p class="muted"><a href="#capitulo-05"><span data-ui="chapterNum" data-n="5">Chapter 5</span></a></p></article>
+<article class="word-card" data-chapters="6" data-word="apodo"><h3 lang="es">apodo</h3><p class="meaning" lang="en-US">nickname.</p><p class="muted"><a href="#capitulo-06"><span data-ui="chapterNum" data-n="6">Chapter 6</span></a></p></article>
+<article class="word-card" data-chapters="9" data-word="apuesta"><h3 lang="es">apuesta</h3><p class="meaning" lang="en-US">bet; wager.</p><p class="muted"><a href="#capitulo-09"><span data-ui="chapterNum" data-n="9">Chapter 9</span></a></p></article>
+<article class="word-card" data-chapters="7" data-word="arado"><h3 lang="es">arado</h3><p class="meaning" lang="en-US">plow.</p><p class="muted"><a href="#capitulo-07"><span data-ui="chapterNum" data-n="7">Chapter 7</span></a></p></article>
+<article class="word-card" data-chapters="5" data-word="arañazo"><h3 lang="es">arañazo</h3><p class="meaning" lang="en-US">scratch.</p><p class="muted"><a href="#capitulo-05"><span data-ui="chapterNum" data-n="5">Chapter 5</span></a></p></article>
+<article class="word-card" data-chapters="3" data-word="arrendamiento"><h3 lang="es">arrendamiento</h3><p class="meaning" lang="en-US">tenancy; rental agreement.</p><p class="muted"><a href="#capitulo-03"><span data-ui="chapterNum" data-n="3">Chapter 3</span></a></p></article>
+<article class="word-card" data-chapters="2" data-word="arrendatario"><h3 lang="es">arrendatario</h3><p class="meaning" lang="en-US">tenant farmer.</p><p class="muted"><a href="#capitulo-02"><span data-ui="chapterNum" data-n="2">Chapter 2</span></a></p><details><summary><span data-ui="csv">Vocabulary CSV</span></summary><p lang="en-US">tenant farmer</p><p lang="es">persona que trabaja o utiliza una tierra que pertenece a otra persona a cambio de un pago.</p></details></article>
+<article class="word-card" data-chapters="4" data-word="atandador"><h3 lang="es">atandador</h3><p class="meaning" lang="en-US">local organizer of irrigation turns in the novel.</p><p class="muted"><a href="#capitulo-04"><span data-ui="chapterNum" data-n="4">Chapter 4</span></a></p></article>
+<article class="word-card" data-chapters="8" data-word="ataúd"><h3 lang="es">ataúd</h3><p class="meaning" lang="en-US">coffin.</p><p class="muted"><a href="#capitulo-08"><span data-ui="chapterNum" data-n="8">Chapter 8</span></a></p></article>
+<article class="word-card" data-chapters="" data-word="azada"><h3 lang="es">azada</h3><p class="meaning" lang="en-US">hoe</p><details><summary><span data-ui="csv">Vocabulary CSV</span></summary><p lang="en-US">hoe</p><p lang="es">herramienta agrícola con una hoja de metal para trabajar la tierra.</p></details></article>
+<article class="word-card" data-chapters="3" data-word="azadón"><h3 lang="es">azadón</h3><p class="meaning" lang="en-US">heavy hoe.</p><p class="muted"><a href="#capitulo-03"><span data-ui="chapterNum" data-n="3">Chapter 3</span></a></p></article>
+<article class="word-card" data-chapters="1" data-word="barraca"><h3 lang="es">barraca</h3><p class="meaning" lang="en-US">traditional rural house of the Valencian huerta.</p><p class="muted"><a href="#capitulo-01"><span data-ui="chapterNum" data-n="1">Chapter 1</span></a></p><details><summary><span data-ui="csv">Vocabulary CSV</span></summary><p lang="en-US">traditional Valencian farmhouse</p><p lang="es">casa rural tradicional de la huerta valenciana, con paredes encaladas y tejado vegetal inclinado.</p></details></article>
+<article class="word-card" data-chapters="3" data-word="barranco"><h3 lang="es">barranco</h3><p class="meaning" lang="en-US">ravine or dry/seasonal channel.</p><p class="muted"><a href="#capitulo-03"><span data-ui="chapterNum" data-n="3">Chapter 3</span></a></p></article>
+<article class="word-card" data-chapters="10" data-word="brasas"><h3 lang="es">brasas</h3><p class="meaning" lang="en-US">glowing embers.</p><p class="muted"><a href="#capitulo-10"><span data-ui="chapterNum" data-n="10">Chapter 10</span></a></p></article>
+<article class="word-card" data-chapters="7,9" data-word="cambra"><h3 lang="es">cambra</h3><p class="meaning" lang="en-US">upper storage room or loft in a rural Valencian house.</p><p class="muted"><a href="#capitulo-07"><span data-ui="chapterNum" data-n="7">Chapter 7</span></a> · <a href="#capitulo-09"><span data-ui="chapterNum" data-n="9">Chapter 9</span></a></p></article>
+<article class="word-card" data-chapters="5" data-word="cántaro"><h3 lang="es">cántaro</h3><p class="meaning" lang="en-US">large earthenware water jug.</p><p class="muted"><a href="#capitulo-05"><span data-ui="chapterNum" data-n="5">Chapter 5</span></a></p></article>
+<article class="word-card" data-chapters="6" data-word="caña"><h3 lang="es">caña</h3><p class="meaning" lang="en-US">reed/cane; in the school scene, also the teacher’s rod.</p><p class="muted"><a href="#capitulo-06"><span data-ui="chapterNum" data-n="6">Chapter 6</span></a></p></article>
+<article class="word-card" data-chapters="1,6" data-word="cañar"><h3 lang="es">cañar</h3><p class="meaning" lang="en-US">area where reeds or canes grow.</p><p class="muted"><a href="#capitulo-01"><span data-ui="chapterNum" data-n="1">Chapter 1</span></a> · <a href="#capitulo-06"><span data-ui="chapterNum" data-n="6">Chapter 6</span></a></p></article>
+<article class="word-card" data-chapters="5" data-word="capullo"><h3 lang="es">capullo</h3><p class="meaning" lang="en-US">silkworm cocoon in this context.</p><p class="muted"><a href="#capitulo-05"><span data-ui="chapterNum" data-n="5">Chapter 5</span></a></p></article>
+<article class="word-card" data-chapters="6" data-word="cartilla"><h3 lang="es">cartilla</h3><p class="meaning" lang="en-US">basic school primer or elementary booklet.</p><p class="muted"><a href="#capitulo-06"><span data-ui="chapterNum" data-n="6">Chapter 6</span></a></p></article>
+<article class="word-card" data-chapters="7" data-word="cascos"><h3 lang="es">cascos</h3><p class="meaning" lang="en-US">hooves.</p><p class="muted"><a href="#capitulo-07"><span data-ui="chapterNum" data-n="7">Chapter 7</span></a></p></article>
+<article class="word-card" data-chapters="7" data-word="cauce"><h3 lang="es">cauce</h3><p class="meaning" lang="en-US">riverbed or channel through which water flows.</p><p class="muted"><a href="#capitulo-07"><span data-ui="chapterNum" data-n="7">Chapter 7</span></a></p></article>
+<article class="word-card" data-chapters="1" data-word="cencerro"><h3 lang="es">cencerro</h3><p class="meaning" lang="en-US">livestock bell.</p><p class="muted"><a href="#capitulo-01"><span data-ui="chapterNum" data-n="1">Chapter 1</span></a></p></article>
+<article class="word-card" data-chapters="2,10" data-word="cerilla"><h3 lang="es">cerilla</h3><p class="meaning" lang="en-US">match used to light a fire.</p><p class="muted"><a href="#capitulo-02"><span data-ui="chapterNum" data-n="2">Chapter 2</span></a> · <a href="#capitulo-10"><span data-ui="chapterNum" data-n="10">Chapter 10</span></a></p></article>
+<article class="word-card" data-chapters="4" data-word="compuerta"><h3 lang="es">compuerta</h3><p class="meaning" lang="en-US">sluice gate or barrier controlling water.</p><p class="muted"><a href="#capitulo-04"><span data-ui="chapterNum" data-n="4">Chapter 4</span></a></p></article>
+<article class="word-card" data-chapters="8" data-word="cortejo"><h3 lang="es">cortejo</h3><p class="meaning" lang="en-US">procession; here, funeral procession.</p><p class="muted"><a href="#capitulo-08"><span data-ui="chapterNum" data-n="8">Chapter 8</span></a></p></article>
+<article class="word-card" data-chapters="3,9" data-word="cosecha"><h3 lang="es">cosecha</h3><p class="meaning" lang="en-US">harvest; crops gathered from the fields.</p><p class="muted"><a href="#capitulo-03"><span data-ui="chapterNum" data-n="3">Chapter 3</span></a> · <a href="#capitulo-09"><span data-ui="chapterNum" data-n="9">Chapter 9</span></a></p><details><summary><span data-ui="csv">Vocabulary CSV</span></summary><p lang="en-US">harvest</p><p lang="es">productos agrícolas recogidos después de cultivarlos.</p></details></article>
+<article class="word-card" data-chapters="7" data-word="culata"><h3 lang="es">culata</h3><p class="meaning" lang="en-US">butt/stock of a firearm.</p><p class="muted"><a href="#capitulo-07"><span data-ui="chapterNum" data-n="7">Chapter 7</span></a></p></article>
+<article class="word-card" data-chapters="9" data-word="desahucio"><h3 lang="es">desahucio</h3><p class="meaning" lang="en-US">eviction.</p><p class="muted"><a href="#capitulo-09"><span data-ui="chapterNum" data-n="9">Chapter 9</span></a></p></article>
+<article class="word-card" data-chapters="" data-word="desplazado"><h3 lang="es">desplazado</h3><p class="meaning" lang="en-US">displaced</p><details><summary><span data-ui="csv">Vocabulary CSV</span></summary><p lang="en-US">displaced</p><p lang="es">obligado a abandonar el lugar donde vivía.</p></details></article>
+<article class="word-card" data-chapters="7" data-word="duro"><h3 lang="es">duro</h3><p class="meaning" lang="en-US">historical Spanish money unit/coin.</p><p class="muted"><a href="#capitulo-07"><span data-ui="chapterNum" data-n="7">Chapter 7</span></a></p></article>
+<article class="word-card" data-chapters="2" data-word="embargo"><h3 lang="es">embargo</h3><p class="meaning" lang="en-US">legal seizure of property for debt.</p><p class="muted"><a href="#capitulo-02"><span data-ui="chapterNum" data-n="2">Chapter 2</span></a></p></article>
+<article class="word-card" data-chapters="10" data-word="emboscada"><h3 lang="es">emboscada</h3><p class="meaning" lang="en-US">ambush.</p><p class="muted"><a href="#capitulo-10"><span data-ui="chapterNum" data-n="10">Chapter 10</span></a></p></article>
+<article class="word-card" data-chapters="8" data-word="entierro"><h3 lang="es">entierro</h3><p class="meaning" lang="en-US">funeral or burial.</p><p class="muted"><a href="#capitulo-08"><span data-ui="chapterNum" data-n="8">Chapter 8</span></a></p><details><summary><span data-ui="csv">Vocabulary CSV</span></summary><p lang="en-US">funeral / burial</p><p lang="es">acto de llevar y dar sepultura a una persona fallecida.</p></details></article>
+<article class="word-card" data-chapters="9" data-word="era"><h3 lang="es">era</h3><p class="meaning" lang="en-US">open threshing floor where grain is processed.</p><p class="muted"><a href="#capitulo-09"><span data-ui="chapterNum" data-n="9">Chapter 9</span></a></p></article>
+<article class="word-card" data-chapters="" data-word="escopeta"><h3 lang="es">escopeta</h3><p class="meaning" lang="en-US">shotgun</p><details><summary><span data-ui="csv">Vocabulary CSV</span></summary><p lang="en-US">shotgun</p><p lang="es">arma de fuego larga utilizada en el campo y la caza.</p></details></article>
+<article class="word-card" data-chapters="8" data-word="esparto"><h3 lang="es">esparto</h3><p class="meaning" lang="en-US">tough Mediterranean grass fiber used for mats, rope and simple seats.</p><p class="muted"><a href="#capitulo-08"><span data-ui="chapterNum" data-n="8">Chapter 8</span></a></p></article>
+<article class="word-card" data-chapters="9" data-word="espiga"><h3 lang="es">espiga</h3><p class="meaning" lang="en-US">ear/head of cereal such as wheat.</p><p class="muted"><a href="#capitulo-09"><span data-ui="chapterNum" data-n="9">Chapter 9</span></a></p></article>
+<article class="word-card" data-chapters="3" data-word="espuerta"><h3 lang="es">espuerta</h3><p class="meaning" lang="en-US">large flexible basket used for carrying materials.</p><p class="muted"><a href="#capitulo-03"><span data-ui="chapterNum" data-n="3">Chapter 3</span></a></p></article>
+<article class="word-card" data-chapters="3" data-word="estaca"><h3 lang="es">estaca</h3><p class="meaning" lang="en-US">stake driven into the ground.</p><p class="muted"><a href="#capitulo-03"><span data-ui="chapterNum" data-n="3">Chapter 3</span></a></p></article>
+<article class="word-card" data-chapters="3" data-word="estiércol"><h3 lang="es">estiércol</h3><p class="meaning" lang="en-US">manure.</p><p class="muted"><a href="#capitulo-03"><span data-ui="chapterNum" data-n="3">Chapter 3</span></a></p><details><summary><span data-ui="csv">Vocabulary CSV</span></summary><p lang="en-US">manure</p><p lang="es">materia orgánica usada para fertilizar la tierra.</p></details></article>
+<article class="word-card" data-chapters="1" data-word="estudi"><h3 lang="es">estudi</h3><p class="meaning" lang="en-US">small bedroom/sleeping room in a barraca; local term.</p><p class="muted"><a href="#capitulo-01"><span data-ui="chapterNum" data-n="1">Chapter 1</span></a></p></article>
+<article class="word-card" data-chapters="2,10" data-word="faja"><h3 lang="es">faja</h3><p class="meaning" lang="en-US">cloth belt or sash worn around the waist.</p><p class="muted"><a href="#capitulo-02"><span data-ui="chapterNum" data-n="2">Chapter 2</span></a> · <a href="#capitulo-10"><span data-ui="chapterNum" data-n="10">Chapter 10</span></a></p></article>
+<article class="word-card" data-chapters="6,7" data-word="fiebre"><h3 lang="es">fiebre</h3><p class="meaning" lang="en-US">fever.</p><p class="muted"><a href="#capitulo-06"><span data-ui="chapterNum" data-n="6">Chapter 6</span></a> · <a href="#capitulo-07"><span data-ui="chapterNum" data-n="7">Chapter 7</span></a></p></article>
+<article class="word-card" data-chapters="5" data-word="hilandera"><h3 lang="es">hilandera</h3><p class="meaning" lang="en-US">female spinner; here, a silk worker.</p><p class="muted"><a href="#capitulo-05"><span data-ui="chapterNum" data-n="5">Chapter 5</span></a></p></article>
+<article class="word-card" data-chapters="" data-word="hostilidad"><h3 lang="es">hostilidad</h3><p class="meaning" lang="en-US">hostility</p><details><summary><span data-ui="csv">Vocabulary CSV</span></summary><p lang="en-US">hostility</p><p lang="es">actitud de rechazo, enemistad o agresividad.</p></details></article>
+<article class="word-card" data-chapters="2" data-word="hoz"><h3 lang="es">hoz</h3><p class="meaning" lang="en-US">sickle.</p><p class="muted"><a href="#capitulo-02"><span data-ui="chapterNum" data-n="2">Chapter 2</span></a></p></article>
+<article class="word-card" data-chapters="1" data-word="huerta"><h3 lang="es">huerta</h3><p class="meaning" lang="en-US">irrigated market-garden landscape.</p><p class="muted"><a href="#capitulo-01"><span data-ui="chapterNum" data-n="1">Chapter 1</span></a></p><details><summary><span data-ui="csv">Vocabulary CSV</span></summary><p lang="en-US">irrigated farmland</p><p lang="es">zona agrícola de regadío alrededor de Valencia, con campos, caminos y acequias.</p></details></article>
+<article class="word-card" data-chapters="" data-word="incendio"><h3 lang="es">incendio</h3><p class="meaning" lang="en-US">fire</p><details><summary><span data-ui="csv">Vocabulary CSV</span></summary><p lang="en-US">fire</p><p lang="es">fuego grande que destruye una casa, un campo u otro lugar.</p></details></article>
+<article class="word-card" data-chapters="2" data-word="indulto"><h3 lang="es">indulto</h3><p class="meaning" lang="en-US">official pardon or commutation of a sentence.</p><p class="muted"><a href="#capitulo-02"><span data-ui="chapterNum" data-n="2">Chapter 2</span></a></p></article>
+<article class="word-card" data-chapters="3,5" data-word="jornal"><h3 lang="es">jornal</h3><p class="meaning" lang="en-US">day’s wage.</p><p class="muted"><a href="#capitulo-03"><span data-ui="chapterNum" data-n="3">Chapter 3</span></a> · <a href="#capitulo-05"><span data-ui="chapterNum" data-n="5">Chapter 5</span></a></p></article>
+<article class="word-card" data-chapters="2" data-word="jornalero"><h3 lang="es">jornalero</h3><p class="meaning" lang="en-US">day laborer.</p><p class="muted"><a href="#capitulo-02"><span data-ui="chapterNum" data-n="2">Chapter 2</span></a></p></article>
+<article class="word-card" data-chapters="2" data-word="labrador"><h3 lang="es">labrador</h3><p class="meaning" lang="en-US">farmer / agricultural worker.</p><p class="muted"><a href="#capitulo-02"><span data-ui="chapterNum" data-n="2">Chapter 2</span></a></p><details><summary><span data-ui="csv">Vocabulary CSV</span></summary><p lang="en-US">farmer</p><p lang="es">persona que trabaja y cultiva la tierra.</p></details></article>
+<article class="word-card" data-chapters="1" data-word="maleza"><h3 lang="es">maleza</h3><p class="meaning" lang="en-US">weeds / wild overgrowth.</p><p class="muted"><a href="#capitulo-01"><span data-ui="chapterNum" data-n="1">Chapter 1</span></a></p></article>
+<article class="word-card" data-chapters="5" data-word="mantilla"><h3 lang="es">mantilla</h3><p class="meaning" lang="en-US">traditional cloth or lace covering for head/shoulders.</p><p class="muted"><a href="#capitulo-05"><span data-ui="chapterNum" data-n="5">Chapter 5</span></a></p></article>
+<article class="word-card" data-chapters="6" data-word="molino"><h3 lang="es">molino</h3><p class="meaning" lang="en-US">mill, especially a building where grain is ground.</p><p class="muted"><a href="#capitulo-06"><span data-ui="chapterNum" data-n="6">Chapter 6</span></a></p></article>
+<article class="word-card" data-chapters="6" data-word="mote"><h3 lang="es">mote</h3><p class="meaning" lang="en-US">nickname; informal name.</p><p class="muted"><a href="#capitulo-06"><span data-ui="chapterNum" data-n="6">Chapter 6</span></a></p></article>
+<article class="word-card" data-chapters="4" data-word="multa"><h3 lang="es">multa</h3><p class="meaning" lang="en-US">fine; monetary penalty.</p><p class="muted"><a href="#capitulo-04"><span data-ui="chapterNum" data-n="4">Chapter 4</span></a></p></article>
+<article class="word-card" data-chapters="9" data-word="navaja"><h3 lang="es">navaja</h3><p class="meaning" lang="en-US">folding knife.</p><p class="muted"><a href="#capitulo-09"><span data-ui="chapterNum" data-n="9">Chapter 9</span></a></p></article>
+<article class="word-card" data-chapters="5" data-word="noviazgo"><h3 lang="es">noviazgo</h3><p class="meaning" lang="en-US">courtship / pre-marriage romantic relationship.</p><p class="muted"><a href="#capitulo-05"><span data-ui="chapterNum" data-n="5">Chapter 5</span></a></p></article>
+<article class="word-card" data-chapters="4" data-word="parcela"><h3 lang="es">parcela</h3><p class="meaning" lang="en-US">plot of land.</p><p class="muted"><a href="#capitulo-04"><span data-ui="chapterNum" data-n="4">Chapter 4</span></a></p><details><summary><span data-ui="csv">Vocabulary CSV</span></summary><p lang="en-US">plot of land</p><p lang="es">parte delimitada de terreno agrícola.</p></details></article>
+<article class="word-card" data-chapters="3,8" data-word="parra"><h3 lang="es">parra</h3><p class="meaning" lang="en-US">grapevine trained over a support, often giving shade.</p><p class="muted"><a href="#capitulo-03"><span data-ui="chapterNum" data-n="3">Chapter 3</span></a> · <a href="#capitulo-08"><span data-ui="chapterNum" data-n="8">Chapter 8</span></a></p></article>
+<article class="word-card" data-chapters="2" data-word="perdigones"><h3 lang="es">perdigones</h3><p class="meaning" lang="en-US">small pellets or shot fired from a shotgun.</p><p class="muted"><a href="#capitulo-02"><span data-ui="chapterNum" data-n="2">Chapter 2</span></a></p></article>
+<article class="word-card" data-chapters="10" data-word="pesadilla"><h3 lang="es">pesadilla</h3><p class="meaning" lang="en-US">nightmare.</p><p class="muted"><a href="#capitulo-10"><span data-ui="chapterNum" data-n="10">Chapter 10</span></a></p></article>
+<article class="word-card" data-chapters="7" data-word="pesebre"><h3 lang="es">pesebre</h3><p class="meaning" lang="en-US">manger / feeding trough.</p><p class="muted"><a href="#capitulo-07"><span data-ui="chapterNum" data-n="7">Chapter 7</span></a></p></article>
+<article class="word-card" data-chapters="9" data-word="porrón"><h3 lang="es">porrón</h3><p class="meaning" lang="en-US">traditional glass drinking vessel with a narrow spout.</p><p class="muted"><a href="#capitulo-09"><span data-ui="chapterNum" data-n="9">Chapter 9</span></a></p></article>
+<article class="word-card" data-chapters="10" data-word="postas"><h3 lang="es">postas</h3><p class="meaning" lang="en-US">large firearm shot/pellets.</p><p class="muted"><a href="#capitulo-10"><span data-ui="chapterNum" data-n="10">Chapter 10</span></a></p></article>
+<article class="word-card" data-chapters="1" data-word="presidio"><h3 lang="es">presidio</h3><p class="meaning" lang="en-US">penal prison / convict settlement, especially in historical usage.</p><p class="muted"><a href="#capitulo-01"><span data-ui="chapterNum" data-n="1">Chapter 1</span></a></p></article>
+<article class="word-card" data-chapters="2,7" data-word="préstamo"><h3 lang="es">préstamo</h3><p class="meaning" lang="en-US">loan.</p><p class="muted"><a href="#capitulo-02"><span data-ui="chapterNum" data-n="2">Chapter 2</span></a> · <a href="#capitulo-07"><span data-ui="chapterNum" data-n="7">Chapter 7</span></a></p></article>
+<article class="word-card" data-chapters="" data-word="procesión"><h3 lang="es">procesión</h3><p class="meaning" lang="en-US">procession</p><details><summary><span data-ui="csv">Vocabulary CSV</span></summary><p lang="en-US">procession</p><p lang="es">grupo de personas que avanza de forma ordenada en un acto público o ceremonial.</p></details></article>
+<article class="word-card" data-chapters="9" data-word="rastrojo"><h3 lang="es">rastrojo</h3><p class="meaning" lang="en-US">stubble left after harvesting cereal.</p><p class="muted"><a href="#capitulo-09"><span data-ui="chapterNum" data-n="9">Chapter 9</span></a></p></article>
+<article class="word-card" data-chapters="6" data-word="rebaño"><h3 lang="es">rebaño</h3><p class="meaning" lang="en-US">flock.</p><p class="muted"><a href="#capitulo-06"><span data-ui="chapterNum" data-n="6">Chapter 6</span></a></p></article>
+<article class="word-card" data-chapters="2,9" data-word="renta"><h3 lang="es">renta</h3><p class="meaning" lang="en-US">rent paid for land.</p><p class="muted"><a href="#capitulo-02"><span data-ui="chapterNum" data-n="2">Chapter 2</span></a> · <a href="#capitulo-09"><span data-ui="chapterNum" data-n="9">Chapter 9</span></a></p></article>
+<article class="word-card" data-chapters="4" data-word="riego"><h3 lang="es">riego</h3><p class="meaning" lang="en-US">irrigation.</p><p class="muted"><a href="#capitulo-04"><span data-ui="chapterNum" data-n="4">Chapter 4</span></a></p><details><summary><span data-ui="csv">Vocabulary CSV</span></summary><p lang="en-US">irrigation</p><p lang="es">acción de llevar agua a los cultivos.</p></details></article>
+<article class="word-card" data-chapters="3" data-word="secano"><h3 lang="es">secano</h3><p class="meaning" lang="en-US">rain-fed farmland without irrigation.</p><p class="muted"><a href="#capitulo-03"><span data-ui="chapterNum" data-n="3">Chapter 3</span></a></p></article>
+<article class="word-card" data-chapters="5" data-word="seda"><h3 lang="es">seda</h3><p class="meaning" lang="en-US">silk.</p><p class="muted"><a href="#capitulo-05"><span data-ui="chapterNum" data-n="5">Chapter 5</span></a></p></article>
+<article class="word-card" data-chapters="3" data-word="sembrar"><h3 lang="es">sembrar</h3><p class="meaning" lang="en-US">to sow seed.</p><p class="muted"><a href="#capitulo-03"><span data-ui="chapterNum" data-n="3">Chapter 3</span></a></p></article>
+<article class="word-card" data-chapters="1,3" data-word="surco"><h3 lang="es">surco</h3><p class="meaning" lang="en-US">furrow in cultivated soil.</p><p class="muted"><a href="#capitulo-01"><span data-ui="chapterNum" data-n="1">Chapter 1</span></a> · <a href="#capitulo-03"><span data-ui="chapterNum" data-n="3">Chapter 3</span></a></p></article>
+<article class="word-card" data-chapters="9" data-word="taberna"><h3 lang="es">taberna</h3><p class="meaning" lang="en-US">tavern.</p><p class="muted"><a href="#capitulo-09"><span data-ui="chapterNum" data-n="9">Chapter 9</span></a></p><details><summary><span data-ui="csv">Vocabulary CSV</span></summary><p lang="en-US">tavern</p><p lang="es">local popular donde se bebe, se conversa y a veces se juega.</p></details></article>
+<article class="word-card" data-chapters="4" data-word="tanda"><h3 lang="es">tanda</h3><p class="meaning" lang="en-US">allotted turn/time for irrigation.</p><p class="muted"><a href="#capitulo-04"><span data-ui="chapterNum" data-n="4">Chapter 4</span></a></p></article>
+<article class="word-card" data-chapters="2,4,9" data-word="trigo"><h3 lang="es">trigo</h3><p class="meaning" lang="en-US">wheat.</p><p class="muted"><a href="#capitulo-02"><span data-ui="chapterNum" data-n="2">Chapter 2</span></a> · <a href="#capitulo-04"><span data-ui="chapterNum" data-n="4">Chapter 4</span></a> · <a href="#capitulo-09"><span data-ui="chapterNum" data-n="9">Chapter 9</span></a></p></article>
+<article class="word-card" data-chapters="8" data-word="vals"><h3 lang="es">vals</h3><p class="meaning" lang="en-US">waltz.</p><p class="muted"><a href="#capitulo-08"><span data-ui="chapterNum" data-n="8">Chapter 8</span></a></p></article>
+<article class="word-card" data-chapters="" data-word="vecino"><h3 lang="es">vecino</h3><p class="meaning" lang="en-US">neighbour</p><details><summary><span data-ui="csv">Vocabulary CSV</span></summary><p lang="en-US">neighbour</p><p lang="es">persona que vive cerca o forma parte de la misma comunidad.</p></details></article>
+<article class="word-card" data-chapters="10" data-word="velatorio"><h3 lang="es">velatorio</h3><p class="meaning" lang="en-US">wake before burial.</p><p class="muted"><a href="#capitulo-10"><span data-ui="chapterNum" data-n="10">Chapter 10</span></a></p></article>
+<article class="word-card" data-chapters="10" data-word="vendas"><h3 lang="es">vendas</h3><p class="meaning" lang="en-US">bandages.</p><p class="muted"><a href="#capitulo-10"><span data-ui="chapterNum" data-n="10">Chapter 10</span></a></p></article>
+<article class="word-card" data-chapters="7,8" data-word="veterinario"><h3 lang="es">veterinario</h3><p class="meaning" lang="en-US">veterinarian.</p><p class="muted"><a href="#capitulo-07"><span data-ui="chapterNum" data-n="7">Chapter 7</span></a> · <a href="#capitulo-08"><span data-ui="chapterNum" data-n="8">Chapter 8</span></a></p></article>
+<article class="word-card" data-chapters="10" data-word="viuda"><h3 lang="es">viuda</h3><p class="meaning" lang="en-US">widow.</p><p class="muted"><a href="#capitulo-10"><span data-ui="chapterNum" data-n="10">Chapter 10</span></a></p></article></div><p id="dict-empty" hidden><span data-ui="dictEmpty">No matching entries. Try a different spelling or chapter.</span></p></section>
+<section id="downloads" class="paper"><p class="top">03</p><h2><span data-ui="downloads">Free study downloads</span></h2><div class="grid">
 <div class="card"><h3><span data-ui="csv">Vocabulary CSV</span></h3><a href="downloads/la_barraca_b1_vocabulary.csv" download><span data-ui="getFile" data-format="CSV">Download CSV</span></a></div>
 <div class="card"><h3><span data-ui="anki">Anki / Flashcards</span></h3><a href="downloads/la_barraca_b1_anki.tsv" download><span data-ui="getFile" data-format="TSV">Download TSV</span></a></div>
 <div class="card"><h3><span data-ui="timeline">Conflict Timeline</span></h3><a href="downloads/conflict_timeline.html"><span data-ui="openTimeline">Open timeline</span></a></div>
 <div class="card"><h3><span data-ui="map">Character & Conflict Map</span></h3><a href="downloads/character_conflict_map.html"><span data-ui="openClueMap">Open map</span></a></div>
 <div class="card"><h3><span data-ui="printable">Printable Reading Companion</span></h3><a href="downloads/printable_reading_companion.html"><span data-ui="openPrint">Open / print</span></a></div>
-</div></section>
-<section><h2><span data-ui="how">How to use it</span></h2><p><span data-ui="howText">Read first. Listen on a second pass. Use vocabulary and the conflict tools only when useful. Story first.</span></p></section>
-<p><span data-ui="signup">No sign-up required.</span></p></div><script src="language-data.js?v=1"></script><script src="../shared/reader-language.js?v=1"></script><script>
+</div></section><section id="routine" class="paper"><p class="top">04</p><h2><span data-ui="how">How to use it</span></h2><p><span data-ui="howText">Read first. Listen on a second pass. Use vocabulary and the clue tools only when useful. Story first.</span></p></section><footer><span data-ui="signup">No sign-up required.</span> · Classics in Easy Spanish</footer></main>
+<script>
+window.ReaderLanguageData = {"en-US":{"anki":"Anki / Flashcards","audioB1":"Spanish Audio","author":"Adapted by José Revaliente","auto":"Automatic","chapterNum":"Chapter {n}","country":"SPANISH FROM SPAIN","csv":"Vocabulary CSV","dark":"Dark mode","downloads":"Free study downloads","extra7":"Listen while reading the corresponding chapter in the book.","finished":"Finished","genericIntro":"Spanish audio and study resources for the Easy Spanish pedagogical retelling.","getFile":"Download {format} →","how":"How to use it","howText":"Read first. Listen on a second pass. Use vocabulary and the clue tools only when useful. Story first.","language":"Language","light":"Light mode","loopClear":"Clear loop","loopEnd":"Set loop end","loopStart":"Set loop start","map":"Character & Conflict Map","mp3":"Open / download MP3 ↗","openClueMap":"Open map","openPrint":"Open / print →","openTimeline":"Open timeline →","pending":"Pending","printable":"Printable Reading Companion","signup":"No sign-up required.","started":"Started","timeline":"Conflict Timeline","all":"All chapters","audio":"Audio","back":"Back 10 seconds","chapter":"Chapter","clear":"Clear","companion":"Free reader companion · no sign-up","dictEmpty":"No matching entries. Try a different spelling or chapter.","dictSearch":"Search Spanish or English","dictionary":"Dictionary","entries":"Entries: {n}","extra24":"B1 · INTERMEDIATE","extra26":"Listen alongside the corresponding chapter in the book. Only one player sounds at a time.","find":"Find a chapter","listen":"Listen to the chapters ↓","loopGone":"Loop cleared.","loopSet":"Start at {time}.","loopTooShort":"Choose an end at least one second after the start.","matches":"Matches: {n}","nav":"Study sections","noChapters":"No matching chapters.","playToLoop":"Play the chapter to set a loop.","repeating":"Repeating {range}.","resources":"Resources","resume":"Continue listening","searchDict":"Search the dictionary ↓","speed":"Playback speed","statusGroup":"{f} Finished · {s} Started · {p} Pending","chapterRecordings":"10 Spanish audio chapters","chapterRange":"Chapters {n}","chapterVocabulary":"Chapter vocabulary"},"es":{"anki":"Anki / Tarjetas","audioB1":"Audio en español","author":"Adaptación de José Revaliente","auto":"Automático","chapterNum":"Capítulo {n}","country":"ESPAÑOL DE ESPAÑA","csv":"Vocabulario en CSV","dark":"Modo oscuro","downloads":"Materiales gratuitos","extra7":"Escucha mientras lees el capítulo correspondiente del libro.","finished":"Completado","genericIntro":"Audio en español y recursos para estudiar con esta adaptación.","getFile":"Descargar {format} →","how":"Cómo usar la guía","howText":"Lee primero. Escucha el audio en una segunda lectura. Consulta el vocabulario y las pistas cuando te hagan falta.","language":"Idioma","light":"Modo claro","loopClear":"Quitar bucle","loopEnd":"Marcar fin del bucle","loopStart":"Marcar inicio del bucle","map":"Mapa de personajes y conflictos","mp3":"Abrir o descargar MP3 ↗","openClueMap":"Abrir mapa","openPrint":"Abrir o imprimir →","openTimeline":"Abrir cronología →","pending":"Pendiente","printable":"Guía de lectura imprimible","signup":"No hace falta registrarse.","started":"En curso","timeline":"Cronología de los conflictos","all":"Todos los capítulos","audio":"Audio","back":"Retroceder 10 segundos","chapter":"Capítulo","clear":"Borrar","companion":"Guía de lectura gratuita · sin registro","dictEmpty":"No hay resultados. Prueba otra grafía u otro capítulo.","dictSearch":"Buscar en español o inglés","dictionary":"Diccionario","entries":"Entradas: {n}","extra24":"B1 · INTERMEDIO","extra26":"Escucha mientras lees el capítulo correspondiente. Solo se reproduce una pista a la vez.","find":"Buscar un capítulo","listen":"Escuchar los capítulos ↓","loopGone":"Bucle quitado.","loopSet":"Inicio en {time}.","loopTooShort":"Elige un final al menos un segundo después del inicio.","matches":"Resultados: {n}","nav":"Secciones de estudio","noChapters":"No se encontraron capítulos.","playToLoop":"Reproduce el capítulo para marcar un bucle.","repeating":"Repitiendo {range}.","resources":"Recursos","resume":"Seguir escuchando","searchDict":"Buscar en el diccionario ↓","speed":"Velocidad de reproducción","statusGroup":"{f} Completado · {s} En curso · {p} Pendiente","chapterRecordings":"10 capítulos en audio en español","chapterRange":"Capítulos {n}","chapterVocabulary":"Vocabulario del capítulo"},"ca":{"anki":"Anki / Targetes","audioB1":"Àudio en espanyol","author":"Adaptació de José Revaliente","auto":"Automàtic","chapterNum":"Capítol {n}","country":"ESPANYOL D’ESPANYA","csv":"Vocabulari en CSV","dark":"Mode fosc","downloads":"Materials gratuïts","extra7":"Escolta mentre llegeixes el capítol corresponent del llibre.","finished":"Completat","genericIntro":"Àudio en espanyol i recursos per estudiar amb aquesta adaptació.","getFile":"Baixa el {format} →","how":"Com s’utilitza la guia","howText":"Llegeix primer. Escolta l’àudio en una segona lectura. Consulta el vocabulari i les pistes quan et calgui.","language":"Idioma","light":"Mode clar","loopClear":"Treu el bucle","loopEnd":"Marca el final del bucle","loopStart":"Marca l’inici del bucle","map":"Mapa de personatges i conflictes","mp3":"Obre o baixa l’MP3 ↗","openClueMap":"Obre el mapa","openPrint":"Obre o imprimeix →","openTimeline":"Obre la cronologia →","pending":"Pendent","printable":"Guia de lectura imprimible","signup":"No cal registrar-s’hi.","started":"En curs","timeline":"Cronologia dels conflictes","all":"Tots els capítols","audio":"Àudio","back":"Enrere 10 segons","chapter":"Capítol","clear":"Esborra","companion":"Guia de lectura gratuïta · sense registre","dictEmpty":"No hi ha resultats. Prova una altra grafia o un altre capítol.","dictSearch":"Cerca en espanyol o anglès","dictionary":"Diccionari","entries":"Entrades: {n}","extra24":"B1 · INTERMEDI","extra26":"Escolta mentre llegeixes el capítol corresponent. Només es reprodueix una pista alhora.","find":"Cerca un capítol","listen":"Escolta els capítols ↓","loopGone":"Bucle eliminat.","loopSet":"Inici a {time}.","loopTooShort":"Tria un final almenys un segon després de l’inici.","matches":"Resultats: {n}","nav":"Seccions d’estudi","noChapters":"No s’ha trobat cap capítol.","playToLoop":"Reprodueix el capítol per marcar un bucle.","repeating":"S’està repetint {range}.","resources":"Recursos","resume":"Continua escoltant","searchDict":"Cerca al diccionari ↓","speed":"Velocitat de reproducció","statusGroup":"{f} Completat · {s} En curs · {p} Pendent","chapterRecordings":"10 capítols en àudio en castellà","chapterRange":"Capítols {n}","chapterVocabulary":"Vocabulari del capítol"},"de":{"anki":"Anki / Lernkarten","audioB1":"Spanische Hörfassung","author":"Bearbeitet von José Revaliente","auto":"Automatisch","chapterNum":"Kapitel {n}","country":"SPANISCH AUS SPANIEN","csv":"Wortschatz als CSV","dark":"Dunkelmodus","downloads":"Kostenlose Lernmaterialien","extra7":"Höre die Aufnahme zum jeweiligen Kapitel im Buch.","finished":"Abgeschlossen","genericIntro":"Spanische Aufnahmen und Lernmaterialien zu dieser Bearbeitung.","getFile":"{format} herunterladen →","how":"So nutzt du die Lesehilfe","howText":"Lies zuerst. Höre die Aufnahme beim zweiten Durchgang. Nutze die Wortliste und die Hinweise bei Bedarf.","language":"Sprache","light":"Hellmodus","loopClear":"Schleife löschen","loopEnd":"Schleifenende setzen","loopStart":"Schleifenstart setzen","map":"Figuren und Konflikte im Überblick","mp3":"MP3 öffnen oder herunterladen ↗","openClueMap":"Übersicht öffnen","openPrint":"Öffnen oder drucken →","openTimeline":"Chronologie öffnen →","pending":"Offen","printable":"Lesehilfe zum Ausdrucken","signup":"Keine Anmeldung erforderlich.","started":"Begonnen","timeline":"Chronologie der Konflikte","all":"Alle Kapitel","audio":"Audio","back":"10 Sekunden zurück","chapter":"Kapitel","clear":"Zurücksetzen","companion":"Kostenlose Lesehilfe · ohne Anmeldung","dictEmpty":"Keine Treffer. Versuche eine andere Schreibweise oder ein anderes Kapitel.","dictSearch":"Auf Spanisch oder Englisch suchen","dictionary":"Wörterbuch","entries":"Einträge: {n}","extra24":"B1 · MITTELSTUFE","extra26":"Höre die Aufnahme zum passenden Kapitel. Es läuft jeweils nur eine Aufnahme.","find":"Kapitel suchen","listen":"Kapitel anhören ↓","loopGone":"Schleife gelöscht.","loopSet":"Start bei {time}.","loopTooShort":"Wähle ein Ende mindestens eine Sekunde nach dem Start.","matches":"Treffer: {n}","nav":"Lernbereiche","noChapters":"Keine passenden Kapitel.","playToLoop":"Spiele das Kapitel ab, um eine Schleife einzustellen.","repeating":"{range} wird wiederholt.","resources":"Materialien","resume":"Weiterhören","searchDict":"Im Wörterbuch suchen ↓","speed":"Wiedergabetempo","statusGroup":"{f} Abgeschlossen · {s} Begonnen · {p} Offen","chapterRecordings":"10 Hörkapitel auf Spanisch","chapterRange":"Kapitel {n}","chapterVocabulary":"Wortschatz zum Kapitel"},"fr":{"anki":"Anki / Cartes mémoire","audioB1":"Audio en espagnol","author":"Adaptation de José Revaliente","auto":"Automatique","chapterNum":"Chapitre {n}","country":"ESPAGNOL D’ESPAGNE","csv":"Vocabulaire au format CSV","dark":"Mode sombre","downloads":"Ressources gratuites","extra7":"Écoutez en lisant le chapitre correspondant dans le livre.","finished":"Terminé","genericIntro":"Enregistrements en espagnol et ressources pour accompagner cette adaptation.","getFile":"Télécharger le {format} →","how":"Comment utiliser le guide","howText":"Lisez d’abord le récit. Écoutez l’enregistrement à la deuxième lecture. Consultez le vocabulaire et les indices au besoin.","language":"Langue","light":"Mode clair","loopClear":"Supprimer la boucle","loopEnd":"Définir la fin de la boucle","loopStart":"Définir le début de la boucle","map":"Carte des personnages et des conflits","mp3":"Ouvrir ou télécharger le MP3 ↗","openClueMap":"Ouvrir la carte","openPrint":"Ouvrir ou imprimer →","openTimeline":"Ouvrir la chronologie →","pending":"À écouter","printable":"Guide de lecture imprimable","signup":"Sans inscription.","started":"En cours","timeline":"Chronologie des conflits","all":"Tous les chapitres","audio":"Audio","back":"Reculer de 10 secondes","chapter":"Chapitre","clear":"Effacer","companion":"Guide de lecture gratuit · sans inscription","dictEmpty":"Aucun résultat. Essayez une autre orthographe ou un autre chapitre.","dictSearch":"Rechercher en espagnol ou en anglais","dictionary":"Dictionnaire","entries":"Entrées : {n}","extra24":"B1 · INTERMÉDIAIRE","extra26":"Écoutez en lisant le chapitre correspondant. Une seule piste est lue à la fois.","find":"Rechercher un chapitre","listen":"Écouter les chapitres ↓","loopGone":"Boucle supprimée.","loopSet":"Début à {time}.","loopTooShort":"Choisissez une fin au moins une seconde après le début.","matches":"Résultats : {n}","nav":"Rubriques d’étude","noChapters":"Aucun chapitre trouvé.","playToLoop":"Lancez la lecture pour définir une boucle.","repeating":"Lecture en boucle : {range}.","resources":"Ressources","resume":"Reprendre l’écoute","searchDict":"Chercher dans le dictionnaire ↓","speed":"Vitesse de lecture","statusGroup":"{f} Terminé · {s} En cours · {p} À écouter","chapterRecordings":"10 chapitres audio en espagnol","chapterRange":"Chapitres {n}","chapterVocabulary":"Vocabulaire du chapitre"},"it":{"anki":"Anki / Schede","audioB1":"Audio in spagnolo","author":"Adattamento di José Revaliente","auto":"Automatico","chapterNum":"Capitolo {n}","country":"SPAGNOLO DELLA SPAGNA","csv":"Vocabolario in CSV","dark":"Tema scuro","downloads":"Materiali gratuiti","extra7":"Ascolta mentre leggi il capitolo corrispondente nel libro.","finished":"Completato","genericIntro":"Audio in spagnolo e materiali di studio per questa riscrittura.","getFile":"Scarica il {format} →","how":"Come usare la guida","howText":"Leggi prima il racconto. Al secondo passaggio ascolta l’audio. Consulta il vocabolario e gli indizi quando servono.","language":"Lingua","light":"Tema chiaro","loopClear":"Rimuovi il loop","loopEnd":"Imposta la fine del loop","loopStart":"Imposta l’inizio del loop","map":"Mappa dei personaggi e dei conflitti","mp3":"Apri o scarica l’MP3 ↗","openClueMap":"Apri la mappa","openPrint":"Apri o stampa →","openTimeline":"Apri la cronologia →","pending":"Da ascoltare","printable":"Guida alla lettura stampabile","signup":"Non serve registrarsi.","started":"In corso","timeline":"Cronologia dei conflitti","all":"Tutti i capitoli","audio":"Audio","back":"Indietro di 10 secondi","chapter":"Capitolo","clear":"Cancella","companion":"Guida alla lettura gratuita · senza registrazione","dictEmpty":"Nessun risultato. Prova un’altra grafia o un altro capitolo.","dictSearch":"Cerca in spagnolo o inglese","dictionary":"Dizionario","entries":"Voci: {n}","extra24":"B1 · INTERMEDIO","extra26":"Ascolta mentre leggi il capitolo corrispondente. Si riproduce una sola traccia alla volta.","find":"Cerca un capitolo","listen":"Ascolta i capitoli ↓","loopGone":"Loop rimosso.","loopSet":"Inizio a {time}.","loopTooShort":"Scegli una fine almeno un secondo dopo l’inizio.","matches":"Risultati: {n}","nav":"Sezioni di studio","noChapters":"Nessun capitolo trovato.","playToLoop":"Riproduci il capitolo per impostare un loop.","repeating":"Ripetizione di {range}.","resources":"Risorse","resume":"Continua ad ascoltare","searchDict":"Cerca nel dizionario ↓","speed":"Velocità di riproduzione","statusGroup":"{f} Completato · {s} In corso · {p} Da ascoltare","chapterRecordings":"10 capitoli audio in spagnolo","chapterRange":"Capitoli {n}","chapterVocabulary":"Lessico del capitolo"},"pt-BR":{"anki":"Anki / Cartões de estudo","audioB1":"Áudio em espanhol","author":"Adaptação de José Revaliente","auto":"Automático","chapterNum":"Capítulo {n}","country":"ESPANHOL DA ESPANHA","csv":"Vocabulário em CSV","dark":"Modo escuro","downloads":"Materiais gratuitos","extra7":"Ouça enquanto lê o capítulo correspondente no livro.","finished":"Concluído","genericIntro":"Áudio em espanhol e materiais de estudo para esta adaptação.","getFile":"Baixar {format} →","how":"Como usar o guia","howText":"Leia primeiro. Ouça o áudio na segunda leitura. Consulte o vocabulário e as pistas quando precisar.","language":"Idioma","light":"Modo claro","loopClear":"Cancelar repetição","loopEnd":"Marcar fim da repetição","loopStart":"Marcar início da repetição","map":"Mapa de personagens e conflitos","mp3":"Abrir ou baixar MP3 ↗","openClueMap":"Abrir mapa","openPrint":"Abrir ou imprimir →","openTimeline":"Abrir cronologia →","pending":"Pendente","printable":"Guia de leitura para imprimir","signup":"Não é preciso se cadastrar.","started":"Em andamento","timeline":"Cronologia dos conflitos","all":"Todos os capítulos","audio":"Áudio","back":"Voltar 10 segundos","chapter":"Capítulo","clear":"Limpar","companion":"Guia de leitura gratuito · sem cadastro","dictEmpty":"Nenhum resultado. Tente outra grafia ou outro capítulo.","dictSearch":"Buscar em espanhol ou inglês","dictionary":"Dicionário","entries":"Verbetes: {n}","extra24":"B1 · INTERMEDIÁRIO","extra26":"Ouça junto com o capítulo correspondente. Apenas uma faixa toca por vez.","find":"Buscar um capítulo","listen":"Ouvir os capítulos ↓","loopGone":"Repetição cancelada.","loopSet":"Início em {time}.","loopTooShort":"Escolha um fim pelo menos um segundo após o início.","matches":"Resultados: {n}","nav":"Seções de estudo","noChapters":"Nenhum capítulo encontrado.","playToLoop":"Reproduza o capítulo para marcar uma repetição.","repeating":"Repetindo {range}.","resources":"Recursos","resume":"Continuar ouvindo","searchDict":"Buscar no dicionário ↓","speed":"Velocidade de reprodução","statusGroup":"{f} Concluído · {s} Em andamento · {p} Pendente","chapterRecordings":"10 capítulos em áudio em espanhol","chapterRange":"Capítulos {n}","chapterVocabulary":"Vocabulário do capítulo"},"pt-PT":{"anki":"Anki / Cartões de estudo","audioB1":"Áudio em espanhol","author":"Adaptação de José Revaliente","auto":"Automático","chapterNum":"Capítulo {n}","country":"ESPANHOL DE ESPANHA","csv":"Vocabulário em CSV","dark":"Modo escuro","downloads":"Materiais gratuitos","extra7":"Ouve enquanto lês o capítulo correspondente no livro.","finished":"Concluído","genericIntro":"Áudio em espanhol e materiais de estudo para esta adaptação.","getFile":"Descarregar {format} →","how":"Como usar o guia","howText":"Lê primeiro. Ouve o áudio numa segunda leitura. Consulta o vocabulário e as pistas quando precisares.","language":"Idioma","light":"Modo claro","loopClear":"Cancelar repetição","loopEnd":"Marcar fim da repetição","loopStart":"Marcar início da repetição","map":"Mapa de personagens e conflitos","mp3":"Abrir ou descarregar MP3 ↗","openClueMap":"Abrir mapa","openPrint":"Abrir ou imprimir →","openTimeline":"Abrir cronologia →","pending":"Por ouvir","printable":"Guia de leitura para impressão","signup":"Não é necessário registo.","started":"Em curso","timeline":"Cronologia dos conflitos","all":"Todos os capítulos","audio":"Áudio","back":"Recuar 10 segundos","chapter":"Capítulo","clear":"Limpar","companion":"Guia de leitura gratuito · sem registo","dictEmpty":"Sem resultados. Experimenta outra grafia ou outro capítulo.","dictSearch":"Pesquisar em espanhol ou inglês","dictionary":"Dicionário","entries":"Entradas: {n}","extra24":"B1 · INTERMÉDIO","extra26":"Ouve enquanto lês o capítulo correspondente. Só é reproduzida uma faixa de cada vez.","find":"Pesquisar um capítulo","listen":"Ouvir os capítulos ↓","loopGone":"Repetição cancelada.","loopSet":"Início em {time}.","loopTooShort":"Escolhe um fim pelo menos um segundo depois do início.","matches":"Resultados: {n}","nav":"Secções de estudo","noChapters":"Não foram encontrados capítulos.","playToLoop":"Reproduz o capítulo para marcar uma repetição.","repeating":"A repetir {range}.","resources":"Recursos","resume":"Continuar a ouvir","searchDict":"Pesquisar no dicionário ↓","speed":"Velocidade de reprodução","statusGroup":"{f} Concluído · {s} Em curso · {p} Por ouvir","chapterRecordings":"10 capítulos áudio em espanhol","chapterRange":"Capítulos {n}","chapterVocabulary":"Vocabulário do capítulo"},"nl":{"anki":"Anki / Flitskaarten","audioB1":"Spaanse audio","author":"Bewerking door José Revaliente","auto":"Automatisch","chapterNum":"Hoofdstuk {n}","country":"SPAANS UIT SPANJE","csv":"Woordenlijst als CSV","dark":"Donkere modus","downloads":"Gratis studiemateriaal","extra7":"Luister terwijl je het bijbehorende hoofdstuk in het boek leest.","finished":"Voltooid","genericIntro":"Spaanse audio en studiemateriaal bij deze bewerking.","getFile":"{format} downloaden →","how":"Zo gebruik je de gids","howText":"Lees eerst. Luister bij een tweede lezing. Gebruik de woordenlijst en de aanwijzingen als je ze nodig hebt.","language":"Taal","light":"Lichte modus","loopClear":"Lus wissen","loopEnd":"Einde van lus instellen","loopStart":"Begin van lus instellen","map":"Schema van personages en conflicten","mp3":"MP3 openen of downloaden ↗","openClueMap":"Schema openen","openPrint":"Openen of afdrukken →","openTimeline":"Tijdlijn openen →","pending":"Nog te luisteren","printable":"Afdrukbare leesgids","signup":"Registreren is niet nodig.","started":"Bezig","timeline":"Tijdlijn van de conflicten","all":"Alle hoofdstukken","audio":"Audio","back":"10 seconden terug","chapter":"Hoofdstuk","clear":"Wissen","companion":"Gratis leesgids · zonder registratie","dictEmpty":"Geen resultaten. Probeer een andere spelling of een ander hoofdstuk.","dictSearch":"Zoeken in het Spaans of Engels","dictionary":"Woordenboek","entries":"Trefwoorden: {n}","extra24":"B1 · GEMIDDELD NIVEAU","extra26":"Luister terwijl je het bijbehorende hoofdstuk leest. Er speelt maar één track tegelijk.","find":"Een hoofdstuk zoeken","listen":"Hoofdstukken beluisteren ↓","loopGone":"Lus gewist.","loopSet":"Begin op {time}.","loopTooShort":"Kies een eindpunt minstens één seconde na het begin.","matches":"Resultaten: {n}","nav":"Studieonderdelen","noChapters":"Geen hoofdstukken gevonden.","playToLoop":"Speel het hoofdstuk af om een lus in te stellen.","repeating":"Herhaling van {range}.","resources":"Materialen","resume":"Verder luisteren","searchDict":"Zoeken in het woordenboek ↓","speed":"Afspeelsnelheid","statusGroup":"{f} Voltooid · {s} Bezig · {p} Nog te luisteren","chapterRecordings":"10 audiohoofdstukken in het Spaans","chapterRange":"Hoofdstukken {n}","chapterVocabulary":"Woordenschat van het hoofdstuk"},"sv":{"anki":"Anki / Minneskort","audioB1":"Ljud på spanska","author":"Bearbetning av José Revaliente","auto":"Automatiskt","chapterNum":"Kapitel {n}","country":"SPANSKA FRÅN SPANIEN","csv":"Ordlista som CSV","dark":"Mörkt läge","downloads":"Gratis studiematerial","extra7":"Lyssna medan du läser motsvarande kapitel i boken.","finished":"Klart","genericIntro":"Spanskt ljud och studiematerial till den här bearbetningen.","getFile":"Ladda ner {format} →","how":"Så använder du guiden","howText":"Läs först. Lyssna vid andra genomgången. Använd ordlistan och ledtrådarna vid behov.","language":"Språk","light":"Ljust läge","loopClear":"Ta bort loopen","loopEnd":"Ange loopens slut","loopStart":"Ange loopens början","map":"Översikt över personer och konflikter","mp3":"Öppna eller ladda ner MP3 ↗","openClueMap":"Öppna översikten","openPrint":"Öppna eller skriv ut →","openTimeline":"Öppna tidslinjen →","pending":"Ej påbörjat","printable":"Utskrivbar läsguide","signup":"Ingen registrering krävs.","started":"Påbörjat","timeline":"Tidslinje över konflikterna","all":"Alla kapitel","audio":"Ljud","back":"10 sekunder bakåt","chapter":"Kapitel","clear":"Rensa","companion":"Gratis läsguide · utan registrering","dictEmpty":"Inga träffar. Prova en annan stavning eller ett annat kapitel.","dictSearch":"Sök på spanska eller engelska","dictionary":"Ordbok","entries":"Uppslagsord: {n}","extra24":"B1 · MEDELNIVÅ","extra26":"Lyssna medan du läser motsvarande kapitel. Bara ett spår spelas åt gången.","find":"Sök ett kapitel","listen":"Lyssna på kapitlen ↓","loopGone":"Loopen borttagen.","loopSet":"Start vid {time}.","loopTooShort":"Välj en slutpunkt minst en sekund efter starten.","matches":"Träffar: {n}","nav":"Studieavsnitt","noChapters":"Inga kapitel hittades.","playToLoop":"Spela upp kapitlet för att ställa in en loop.","repeating":"Upprepar {range}.","resources":"Material","resume":"Fortsätt lyssna","searchDict":"Sök i ordboken ↓","speed":"Uppspelningshastighet","statusGroup":"{f} Klart · {s} Påbörjat · {p} Ej påbörjat","chapterRecordings":"10 ljudkapitel på spanska","chapterRange":"Kapitel {n}","chapterVocabulary":"Kapitlets ordförråd"},"ja":{"anki":"Anki・単語カード","audioB1":"スペイン語音声","author":"翻案：ホセ・レバリエンテ（José Revaliente）","auto":"自動","chapterNum":"第{n}章","country":"スペインのスペイン語","csv":"語彙リスト（CSV）","dark":"ダークモード","downloads":"無料学習資料","extra7":"本の該当する章を読みながら聴きましょう。","finished":"聴き終わり","genericIntro":"この学習者向け翻案に合わせたスペイン語音声と学習資料です。","getFile":"{format} をダウンロード →","how":"ガイドの使い方","howText":"まず物語を読み、二度目は音声を聴きましょう。単語リストや手がかりは必要に応じて参照してください。","language":"言語","light":"ライトモード","loopClear":"繰り返しを解除","loopEnd":"繰り返しの終了点を設定","loopStart":"繰り返しの開始点を設定","map":"登場人物と対立の相関図","mp3":"MP3を開く・ダウンロード ↗","openClueMap":"相関図を開く","openPrint":"開く・印刷する →","openTimeline":"年表を開く →","pending":"未再生","printable":"印刷用読書ガイド","signup":"登録は不要です。","started":"途中","timeline":"対立の年表","all":"すべての章","audio":"音声","back":"10秒戻る","chapter":"章","clear":"クリア","companion":"無料読書ガイド・登録不要","dictEmpty":"該当する項目がありません。別の表記や章をお試しください。","dictSearch":"スペイン語または英語で検索","dictionary":"辞書","entries":"項目数：{n}","extra24":"B1・中級","extra26":"本の該当する章と一緒にお聴きください。同時に再生されるのは一つの音声だけです。","find":"章を探す","listen":"各章を聴く ↓","loopGone":"繰り返しを解除しました。","loopSet":"開始点：{time}","loopTooShort":"終了点は開始点の1秒以上先に設定してください。","matches":"検索結果：{n}","nav":"学習セクション","noChapters":"該当する章はありません。","playToLoop":"章を再生して繰り返し区間を設定してください。","repeating":"繰り返し区間：{range}","resources":"学習資料","resume":"続きから聴く","searchDict":"辞書を引く ↓","speed":"再生速度","statusGroup":"{f} 聴き終わり · {s} 途中 · {p} 未再生","chapterRecordings":"スペイン語音声の全10章","chapterRange":"第{n}章","chapterVocabulary":"章の語彙"},"nb":{"anki":"Anki / Øvingskort","audioB1":"Lyd på spansk","author":"Bearbeidet av José Revaliente","auto":"Automatisk","chapterNum":"Kapittel {n}","country":"SPANSK FRA SPANIA","csv":"Ordforråd i CSV","dark":"Mørk modus","downloads":"Gratis studiemateriell","extra7":"Lytt mens du leser det tilsvarende kapittelet i boken.","finished":"Fullført","genericIntro":"Spansk lyd og studiemateriell til denne bearbeidelsen.","getFile":"Last ned {format} →","how":"Slik bruker du guiden","howText":"Les først. Lytt neste gang du leser. Bruk ordlisten og ledetrådene ved behov.","language":"Språk","light":"Lys modus","loopClear":"Fjern gjentakelse","loopEnd":"Sett sluttpunkt for gjentakelse","loopStart":"Sett startpunkt for gjentakelse","map":"Oversikt over personer og konflikter","mp3":"Åpne eller last ned MP3 ↗","openClueMap":"Åpne oversikten","openPrint":"Åpne eller skriv ut →","openTimeline":"Åpne tidslinjen →","pending":"Ikke påbegynt","printable":"Utskriftsvennlig leseguide","signup":"Ingen registrering nødvendig.","started":"Påbegynt","timeline":"Tidslinje over konfliktene","all":"Alle kapitler","audio":"Lyd","back":"10 sekunder tilbake","chapter":"Kapittel","clear":"Tøm","companion":"Gratis leseguide · uten registrering","dictEmpty":"Ingen treff. Prøv en annen stavemåte eller et annet kapittel.","dictSearch":"Søk på spansk eller engelsk","dictionary":"Ordbok","entries":"Oppslag: {n}","extra24":"B1 · MELLOMNIVÅ","extra26":"Lytt mens du leser det tilsvarende kapittelet. Bare ett spor spilles om gangen.","find":"Finn et kapittel","listen":"Lytt til kapitlene ↓","loopGone":"Gjentakelse fjernet.","loopSet":"Start ved {time}.","loopTooShort":"Velg et sluttpunkt minst ett sekund etter starten.","matches":"Treff: {n}","nav":"Studieområder","noChapters":"Ingen kapitler funnet.","playToLoop":"Spill av kapittelet for å sette opp gjentakelse.","repeating":"Gjentar {range}.","resources":"Ressurser","resume":"Fortsett å lytte","searchDict":"Søk i ordboken ↓","speed":"Avspillingshastighet","statusGroup":"{f} Fullført · {s} Påbegynt · {p} Ikke påbegynt","chapterRecordings":"10 lydkapitler på spansk","chapterRange":"Kapittel {n}","chapterVocabulary":"Ordforråd for kapittelet"},"pl":{"anki":"Anki / Fiszki","audioB1":"Nagrania po hiszpańsku","author":"Adaptacja: José Revaliente","auto":"Automatycznie","chapterNum":"Rozdział {n}","country":"HISZPAŃSKI Z HISZPANII","csv":"Słownictwo w CSV","dark":"Tryb ciemny","downloads":"Bezpłatne materiały do nauki","extra7":"Słuchaj podczas lektury odpowiedniego rozdziału książki.","finished":"Ukończony","genericIntro":"Nagrania po hiszpańsku i materiały do nauki do tej adaptacji.","getFile":"Pobierz {format} →","how":"Jak korzystać z przewodnika","howText":"Najpierw przeczytaj tekst. Przy drugim podejściu posłuchaj nagrania. W razie potrzeby zajrzyj do słownictwa i wskazówek.","language":"Język","light":"Tryb jasny","loopClear":"Usuń pętlę","loopEnd":"Ustaw koniec pętli","loopStart":"Ustaw początek pętli","map":"Mapa postaci i konfliktów","mp3":"Otwórz lub pobierz MP3 ↗","openClueMap":"Otwórz mapę","openPrint":"Otwórz lub wydrukuj →","openTimeline":"Otwórz chronologię →","pending":"Do przesłuchania","printable":"Przewodnik do lektury do druku","signup":"Rejestracja nie jest wymagana.","started":"W trakcie","timeline":"Chronologia konfliktów","all":"Wszystkie rozdziały","audio":"Nagrania","back":"Cofnij o 10 sekund","chapter":"Rozdział","clear":"Wyczyść","companion":"Bezpłatny przewodnik do lektury · bez rejestracji","dictEmpty":"Brak wyników. Spróbuj innej pisowni lub innego rozdziału.","dictSearch":"Szukaj po hiszpańsku lub angielsku","dictionary":"Słownik","entries":"Hasła: {n}","extra24":"B1 · ŚREDNIO ZAAWANSOWANY","extra26":"Słuchaj podczas lektury odpowiedniego rozdziału. Odtwarzana jest tylko jedna ścieżka naraz.","find":"Znajdź rozdział","listen":"Posłuchaj rozdziałów ↓","loopGone":"Pętla usunięta.","loopSet":"Początek: {time}.","loopTooShort":"Ustaw koniec co najmniej sekundę po początku.","matches":"Wyniki: {n}","nav":"Sekcje do nauki","noChapters":"Nie znaleziono rozdziałów.","playToLoop":"Odtwórz rozdział, aby ustawić pętlę.","repeating":"Powtarzanie: {range}.","resources":"Materiały","resume":"Słuchaj dalej","searchDict":"Szukaj w słowniku ↓","speed":"Prędkość odtwarzania","statusGroup":"{f} Ukończony · {s} W trakcie · {p} Do przesłuchania","chapterRecordings":"10 rozdziałów audio po hiszpańsku","chapterRange":"Rozdziały {n}","chapterVocabulary":"Słownictwo z rozdziału"},"da":{"anki":"Anki / Huskekort","audioB1":"Lyd på spansk","author":"Bearbejdet af José Revaliente","auto":"Automatisk","chapterNum":"Kapitel {n}","country":"SPANSK FRA SPANIEN","csv":"Ordforråd som CSV","dark":"Mørk tilstand","downloads":"Gratis studiematerialer","extra7":"Lyt, mens du læser det tilsvarende kapitel i bogen.","finished":"Afsluttet","genericIntro":"Spansk lyd og studiematerialer til denne bearbejdelse.","getFile":"Download {format} →","how":"Sådan bruger du guiden","howText":"Læs først. Lyt anden gang. Brug ordlisten og sporene efter behov.","language":"Sprog","light":"Lys tilstand","loopClear":"Fjern gentagelse","loopEnd":"Sæt slutpunkt for gentagelse","loopStart":"Sæt startpunkt for gentagelse","map":"Oversigt over personer og konflikter","mp3":"Åbn eller download MP3 ↗","openClueMap":"Åbn oversigten","openPrint":"Åbn eller udskriv →","openTimeline":"Åbn tidslinjen →","pending":"Ikke påbegyndt","printable":"Læseguide til udskrift","signup":"Ingen tilmelding nødvendig.","started":"I gang","timeline":"Tidslinje over konflikterne","all":"Alle kapitler","audio":"Lyd","back":"10 sekunder tilbage","chapter":"Kapitel","clear":"Ryd","companion":"Gratis læseguide · uden tilmelding","dictEmpty":"Ingen resultater. Prøv en anden stavemåde eller et andet kapitel.","dictSearch":"Søg på spansk eller engelsk","dictionary":"Ordbog","entries":"Opslag: {n}","extra24":"B1 · MELLEMNIVEAU","extra26":"Lyt, mens du læser det tilsvarende kapitel. Kun ét spor afspilles ad gangen.","find":"Find et kapitel","listen":"Lyt til kapitlerne ↓","loopGone":"Gentagelse fjernet.","loopSet":"Start ved {time}.","loopTooShort":"Vælg et slutpunkt mindst ét sekund efter starten.","matches":"Resultater: {n}","nav":"Studieafsnit","noChapters":"Ingen kapitler fundet.","playToLoop":"Afspil kapitlet for at indstille gentagelse.","repeating":"Gentager {range}.","resources":"Materialer","resume":"Fortsæt med at lytte","searchDict":"Søg i ordbogen ↓","speed":"Afspilningshastighed","statusGroup":"{f} Afsluttet · {s} I gang · {p} Ikke påbegyndt","chapterRecordings":"10 lydkapitler på spansk","chapterRange":"Kapitel {n}","chapterVocabulary":"Kapitlets ordforråd"},"fi":{"anki":"Anki / Muistikortit","audioB1":"Espanjankieliset äänitteet","author":"Mukauttanut José Revaliente","auto":"Automaattinen","chapterNum":"Luku {n}","country":"ESPANJAN ESPANJA","csv":"Sanasto CSV-tiedostona","dark":"Tumma tila","downloads":"Maksuttomat opiskeluaineistot","extra7":"Kuuntele lukiessasi kirjan vastaavaa lukua.","finished":"Kuunneltu","genericIntro":"Tämän sovituksen espanjankieliset äänitteet ja opiskeluaineistot.","getFile":"Lataa {format} →","how":"Oppaan käyttö","howText":"Lue ensin. Kuuntele toisella kerralla. Käytä sanastoa ja vihjeitä tarvittaessa.","language":"Kieli","light":"Vaalea tila","loopClear":"Poista silmukka","loopEnd":"Aseta silmukan loppu","loopStart":"Aseta silmukan alku","map":"Henkilöiden ja ristiriitojen kartta","mp3":"Avaa tai lataa MP3 ↗","openClueMap":"Avaa kartta","openPrint":"Avaa tai tulosta →","openTimeline":"Avaa aikajana →","pending":"Kuuntelematta","printable":"Tulostettava lukuopas","signup":"Rekisteröitymistä ei tarvita.","started":"Kesken","timeline":"Ristiriitojen aikajana","all":"Kaikki luvut","audio":"Äänitteet","back":"10 sekuntia taaksepäin","chapter":"Luku","clear":"Tyhjennä","companion":"Maksuton lukuopas · ei rekisteröitymistä","dictEmpty":"Ei tuloksia. Kokeile toista kirjoitusasua tai lukua.","dictSearch":"Hae espanjaksi tai englanniksi","dictionary":"Sanasto","entries":"Hakusanat: {n}","extra24":"B1 · KESKITASO","extra26":"Kuuntele samalla kun luet vastaavaa lukua. Vain yksi äänite soi kerrallaan.","find":"Etsi luku","listen":"Kuuntele luvut ↓","loopGone":"Silmukka poistettu.","loopSet":"Alku: {time}.","loopTooShort":"Valitse loppukohta vähintään sekunti alun jälkeen.","matches":"Tuloksia: {n}","nav":"Opiskeluosiot","noChapters":"Lukuja ei löytynyt.","playToLoop":"Toista luku, jotta voit asettaa silmukan.","repeating":"Toistetaan väliä {range}.","resources":"Materiaalit","resume":"Jatka kuuntelua","searchDict":"Hae sanastosta ↓","speed":"Toistonopeus","statusGroup":"{f} Kuunneltu · {s} Kesken · {p} Kuuntelematta","chapterRecordings":"10 espanjankielistä äänilukua","chapterRange":"Luvut {n}","chapterVocabulary":"Luvun sanasto"}};
+</script><script>
+/* Shared reader-companion UI localization. Study content is opt-in only. */
+(() => {
+  "use strict";
+  const data = window.ReaderLanguageData || {};
+  const root = document.documentElement;
+  const picker = document.getElementById("reader-language");
+  const base = "en-US";
+  const key = "reader-companion-language-v1";
+  const has = (locale) => Object.hasOwn(data, locale);
+  const supported = Object.keys(data);
+  let locale = base;
+
+  function fromBrowser(languages) {
+    for (const language of languages) {
+      const tag = String(language).toLowerCase();
+      const exact = supported.find((item) => item.toLowerCase() === tag);
+      if (exact) return exact;
+      const stem = tag.split("-")[0];
+      if (stem === "no" || stem === "nn") {
+        if (has("nb")) return "nb";
+      } else if (stem === "pt" && has("pt-PT")) {
+        return "pt-PT";
+      } else {
+        const match = supported.find((item) => item.toLowerCase().split("-")[0] === stem);
+        if (match) return match;
+      }
+    }
+    return base;
+  }
+
+  function t(id, params = {}) {
+    return (data[locale]?.[id] ?? data[base]?.[id] ?? id)
+      .replace(/\{(\w+)\}/g, (token, name) => params[name] ?? token);
+  }
+
+  function apply(preference, notify) {
+    locale = has(preference) ? preference
+      : fromBrowser(navigator.languages?.length ? navigator.languages : [navigator.language]);
+    picker.value = has(preference) ? preference : "";
+    root.lang = locale;
+    for (const node of document.querySelectorAll("[data-ui]")) {
+      node.textContent = t(node.dataset.ui, {n: node.dataset.n, format: node.dataset.format});
+    }
+    for (const [attribute, marker] of [["placeholder", "data-ui-placeholder"], ["aria-label", "data-ui-label"]]) {
+      for (const node of document.querySelectorAll("[" + marker + "]")) {
+        node.setAttribute(attribute, t(node.getAttribute(marker)));
+      }
+    }
+    const automatic = picker.querySelector('option[value=""]');
+    const active = [...picker.options].find((option) => option.value === locale);
+    if (automatic && active) automatic.textContent = t("auto") + " · " + active.textContent;
+    picker.hidden = false;
+    if (notify) document.dispatchEvent(new Event("reader-language-change"));
+  }
+
+  window.ReaderLanguage = {t};
+  if (!picker || !has(base)) return;
+  let preference = "";
+  try { preference = localStorage.getItem(key) || ""; } catch {}
+  apply(preference, false);
+  picker.addEventListener("change", () => {
+    const next = picker.value;
+    try {
+      if (next) localStorage.setItem(key, next);
+      else localStorage.removeItem(key);
+    } catch {}
+    apply(next, true);
+  });
+  window.addEventListener("languagechange", () => {
+    if (!picker.value) apply("", true);
+  });
+})();
+
+</script><script>
+
 const readerText=(key, fallback, args={})=>window.ReaderLanguage?.t(key,args)??fallback;
+
+</script><script>
+
+(() => {
+  const tracks = Array.from(document.querySelectorAll('.track[id]'));
+  const players = tracks.map(track => track.querySelector('audio'));
+  const speed = document.getElementById('speed');
+  const resume = document.getElementById('resume-audio');
+  const finder = document.getElementById('chapter-finder');
+  const query = document.getElementById('chapter-query');
+  const results = document.getElementById('chapter-results');
+  const status = document.getElementById('chapter-status');
+  const progressKey = 'la-barraca-listening-progress';
+  const chapterProgressKey = 'la-barraca-chapter-progress';
+  const progressSummary = document.getElementById('chapter-progress-summary');
+  const progressBadges = new Map();
+  const chapterProgress = new Map();
+  const statusLabels = {pending: 'Pending', started: 'Started', finished: 'Finished'};
+  const normalize = text => text.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '');
+  const formatTime = seconds => Math.floor(seconds / 60) + ':' + String(Math.floor(seconds % 60)).padStart(2, '0');
+  let activePlayer;
+  let saved;
+  let lastWrite = 0;
+
+  try { saved = JSON.parse(localStorage.getItem(progressKey)); } catch {}
+  const byId = id => tracks.find(track => track.id === id);
+
+  try {
+    const stored = JSON.parse(localStorage.getItem(chapterProgressKey));
+    for (const track of tracks) {
+      const state = stored?.[track.id];
+      if (state === 'started' || state === 'finished') chapterProgress.set(track.id, state);
+    }
+  } catch {}
+  if (byId(saved?.id) && saved.time > 0 && !chapterProgress.has(saved.id)) {
+    chapterProgress.set(saved.id, 'started');
+  }
+
+  function updateProgressBadge(id) {
+    const state = chapterProgress.get(id) || 'pending';
+    const badge = progressBadges.get(id);
+    badge.dataset.state = state;
+    badge.textContent = readerText(state,statusLabels[state]);
+  }
+
+  function updateProgressSummary() {
+    const finished = Array.from(chapterProgress.values()).filter(state => state === 'finished').length;
+    const started = chapterProgress.size - finished;
+    const pending = tracks.length - chapterProgress.size;
+    progressSummary.textContent = readerText('statusGroup',finished+' finished · '+started+' started · '+pending+' pending',{f:finished,s:started,p:pending});
+  }
+
+  function markChapter(id, state) {
+    const previous = chapterProgress.get(id);
+    if (previous === state || previous === 'finished') return;
+    chapterProgress.set(id, state);
+    try { localStorage.setItem(chapterProgressKey, JSON.stringify(Object.fromEntries(chapterProgress))); } catch {}
+    updateProgressBadge(id);
+    updateProgressSummary();
+  }
+
+  function updateResume() {
+    const track = byId(saved?.id);
+    resume.hidden = !track || !Number.isFinite(saved?.time) || saved.time < 1;
+    if (!resume.hidden) resume.textContent = readerText('resume','Continue listening')+' · ' + track.querySelector('b').textContent + ' · ' + formatTime(saved.time);
+  }
+
+  function saveProgress(track, audio) {
+    if (audio !== activePlayer || !Number.isFinite(audio.currentTime)) return;
+    saved = audio.ended ? null : {id: track.id, time: audio.currentTime};
+    try {
+      if (saved) localStorage.setItem(progressKey, JSON.stringify(saved));
+      else localStorage.removeItem(progressKey);
+    } catch {}
+    lastWrite = Date.now();
+    updateResume();
+  }
+
+  function showTrack(track, updateHash = false) {
+    const group=track.closest('details'); if(group) group.open=true;
+    if (updateHash && location.hash !== '#' + track.id) history.pushState(null, '', '#' + track.id);
+    requestAnimationFrame(() => {
+      track.scrollIntoView({block: 'start', behavior: 'instant'});
+      track.focus({preventScroll: true});
+    });
+  }
+
+  function revealHash() {
+    const track = byId(location.hash.slice(1));
+    if (track) showTrack(track);
+  }
+
+  window.addEventListener('hashchange', revealHash);
+  revealHash();
+  updateResume();
+  resume.addEventListener('click', () => {
+    const track = byId(saved?.id);
+    if (!track) return;
+    const audio = track.querySelector('audio');
+    const resumeTime=saved.time;
+    if(audio.readyState) audio.currentTime=resumeTime; else audio.addEventListener('loadedmetadata',()=>{audio.currentTime=Math.min(resumeTime,audio.duration||resumeTime)},{once:true});
+    showTrack(track, true);
+    audio.play().catch(() => {});
+  });
+
+  const chapters = tracks.map(track => ({
+    track,
+    get label(){return track.querySelector('b').textContent;},
+    number: Number(track.id.slice(-2))
+  }));
+  function matchingChapters() {
+    const term = normalize(query.value.trim());
+    if (!term) return [];
+    return chapters.filter(chapter => /^\d+$/.test(term)
+      ? chapter.number === Number(term)
+      : normalize(chapter.label).includes(term));
+  }
+  query.addEventListener('input', () => {
+    const matches = matchingChapters();
+    results.replaceChildren(...matches.map(chapter => {
+      const item = document.createElement('li');
+      const link = document.createElement('a');
+      link.href = '#' + chapter.track.id;
+      link.textContent = chapter.label;
+      link.addEventListener('click', event => {
+        if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        showTrack(chapter.track, true);
+      });
+      item.append(link);
+      return item;
+    }));
+    results.hidden = matches.length === 0;
+    status.textContent = query.value.trim() ? (matches.length ? readerText('matches',String(matches.length),{n:matches.length}) : readerText('noChapters','No matching chapters.')) : '';
+  });
+  finder.addEventListener('submit', event => {
+    event.preventDefault();
+    const [first] = matchingChapters();
+    if (first) showTrack(first.track, true);
+  });
+  finder.hidden = false;
+
+  speed.addEventListener('change', () => {
+    players.forEach(audio => { audio.playbackRate = Number(speed.value); });
+  });
+  window.addEventListener('pagehide', () => {
+    if (activePlayer) saveProgress(activePlayer.closest('.track'), activePlayer);
+  });
+
+  tracks.forEach((track, index) => {
+    const audio = players[index];
+    const badge = document.createElement('span');
+    badge.className = 'chapter-progress noprint';
+    track.querySelector('b').after(badge);
+    progressBadges.set(track.id, badge);
+    updateProgressBadge(track.id);
+    const controls = document.createElement('div');
+    controls.className = 'listen-tools noprint';
+    const back = document.createElement('button');
+    const loop = document.createElement('button');
+    for (const button of [back, loop]) {
+      button.type = 'button';
+      button.className = 'listen-control';
+      controls.append(button);
+    }
+    back.textContent = readerText('back','Back 10 seconds');
+    loop.textContent = readerText('loopStart','Set loop start');
+    const feedback = document.createElement('span');
+    feedback.className = 'listen-status muted';
+    feedback.setAttribute('role', 'status');
+    controls.append(feedback);
+    audio.after(controls);
+
+    let start = null;
+    let end = null;
+    let timer;
+    document.addEventListener('reader-language-change',()=>{
+      back.textContent=readerText('back','Back 10 seconds');
+      const key=end!==null?'loopClear':start!==null?'loopEnd':'loopStart';
+      loop.textContent=readerText(key, key==='loopClear'?'Clear loop':key==='loopEnd'?'Set loop end':'Set loop start');
+      feedback.textContent='';
+    });
+    function repeatIfNeeded() {
+      if (end !== null && audio.currentTime >= end) audio.currentTime = start;
+    }
+    back.addEventListener('click', () => {
+      if (audio.readyState) audio.currentTime = Math.max(start !== null && end !== null ? start : 0, audio.currentTime - 10);
+    });
+    loop.addEventListener('click', () => {
+      if (end !== null) {
+        start = end = null;
+        loop.textContent = readerText('loopStart','Set loop start');
+        feedback.textContent = readerText('loopGone','Loop cleared.');
+      } else if (!audio.readyState) {
+        feedback.textContent = readerText('playToLoop','Play the chapter to set a loop.');
+      } else if (start === null) {
+        start = audio.currentTime;
+        loop.textContent = readerText('loopEnd','Set loop end');
+        feedback.textContent = readerText('loopSet','Start at '+formatTime(start)+'.',{time:formatTime(start)});
+      } else if (audio.currentTime >= start + 1) {
+        end = audio.currentTime;
+        loop.textContent = readerText('loopClear','Clear loop');
+        feedback.textContent = readerText('repeating','Repeating '+formatTime(start)+'–'+formatTime(end)+'.',{range:formatTime(start)+'–'+formatTime(end)});
+        audio.currentTime = start;
+        if (audio.paused) audio.play().catch(() => {});
+      } else {
+        feedback.textContent = readerText('loopTooShort','Choose an end at least one second after the start.');
+      }
+    });
+
+    audio.addEventListener('play', () => {
+      activePlayer = audio;
+      markChapter(track.id, 'started');
+      players.forEach(other => { if (other !== audio) other.pause(); });
+      clearInterval(timer);
+      timer = setInterval(repeatIfNeeded, 100);
+      saveProgress(track, audio);
+    });
+    audio.addEventListener('pause', () => {
+      clearInterval(timer);
+      saveProgress(track, audio);
+    });
+    audio.addEventListener('seeked', () => saveProgress(track, audio));
+    audio.addEventListener('ended', () => {
+      clearInterval(timer);
+      if (end !== null) {
+        audio.currentTime = start;
+        audio.play().catch(() => {});
+      } else {
+        markChapter(track.id, 'finished');
+        saveProgress(track, audio);
+      }
+    });
+    audio.addEventListener('timeupdate', () => {
+      if (!audio.paused && Date.now() - lastWrite >= 5000) saveProgress(track, audio);
+    });
+  });
+  updateProgressSummary();
+  progressSummary.hidden = false;
+  document.addEventListener('reader-language-change',()=>{tracks.forEach(track=>updateProgressBadge(track.id));updateProgressSummary();updateResume();query.dispatchEvent(new Event('input'));});
+})();
+
+</script><script>
+(function(){const q=document.getElementById('dict-search'),ch=document.getElementById('dict-chapter'),cards=Array.from(document.querySelectorAll('.word-card')),norm=s=>s.toLocaleLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');const index=cards.map(c=>({c,text:norm(c.textContent),chapters:c.dataset.chapters.split(',')}));function filter(){const term=norm(q.value.trim());let n=0;index.forEach(({c,text,chapters})=>{const match=(!term||text.includes(term))&&(!ch.value||chapters.includes(ch.value));c.hidden=!match;if(match)n++;});document.getElementById('dict-count').textContent=readerText('entries',n+' / '+cards.length+' entries',{n:n+' / '+cards.length});document.getElementById('dict-empty').hidden=n!==0;}q.addEventListener('input',filter);ch.addEventListener('change',filter);document.getElementById('dict-clear').addEventListener('click',()=>{q.value='';ch.value='';filter();q.focus();});document.addEventListener('reader-language-change',filter);filter();})();
 </script><script>
 (()=>{const root=document.documentElement,b=document.getElementById('theme-toggle');
 const draw=()=>{const dark=root.dataset.theme==='dark';b.textContent=dark?readerText('light','Light mode'):readerText('dark','Dark mode');b.setAttribute('aria-pressed',String(dark));};
 try{const t=localStorage.getItem('reader-theme-la-barraca');if(t==='dark'||t==='light')root.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: dark)').matches)root.dataset.theme='dark';}catch{}
 b.hidden=false;draw();b.addEventListener('click',()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem('reader-theme-la-barraca',root.dataset.theme)}catch{}draw()});
 document.addEventListener('reader-language-change',draw);})();
+</script><script>
+document.querySelectorAll('[data-vocab-chapter]').forEach(a=>a.addEventListener('click',()=>{const f=document.getElementById('dict-chapter');document.getElementById('dict-search').value='';f.value=a.dataset.vocabChapter;f.dispatchEvent(new Event('change'));}));
 </script></body></html>
