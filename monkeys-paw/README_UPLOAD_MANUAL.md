@@ -4,8 +4,8 @@
 
 The owner has completed the manual uploads, verified by GitHub repository readback:
 - `assets/cover-web.webp` — uploaded; linked on the homepage.
-- `assets/cover-high-resolution.png` — uploaded; linked for full-size cover download.
-- `assets/cover-kindle-1600x2560.jpg` — optional variant also uploaded.
+- `assets/cover-high-resolution-pages.webp` — uploaded; linked for full-size cover download.
+- `assets/cover-kindle-1600x2560-pages.webp` — optional variant also uploaded.
 - `downloads/printable_reading_companion.pdf` — uploaded; linked on the homepage.
 
 The website, site CSS, three part-linked Archive.org audios (embedded as external URLs), 72-term contextual CSV, matching Anki TSV, browser-based interactive flashcards, conflict timeline, character/conflict map and print-friendly HTML companion are already committed in the repository. The existing root index links to the Monkey’s Paw companion.

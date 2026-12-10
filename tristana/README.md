@@ -8,7 +8,7 @@ The repository contains all planned companion assets:
 
 - `index.html` — B2 companion homepage and 29 externally linked audio players.
 - `assets/cover-web.webp` — web cover.
-- `assets/cover-3000x4500.jpg` — high-pixel-count cover.
+- `assets/cover-3000x4500-pages.webp` — high-pixel-count cover.
 - `assets/cover.svg` — emergency typographic fallback.
 - `downloads/tristana_b2_vocabulary.csv` — 145 entries, five for each chapter.
 - `downloads/tristana_b2_anki.tsv` — 145 Anki-compatible flashcards.

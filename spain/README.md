@@ -13,7 +13,7 @@ This folder contains the reader companion and 24 externally hosted audio links f
 
 ## Cover upload
 
-This GitHub connector cannot transmit the binary image that was uploaded in the conversation. **Upload the supplied JPG manually to exactly `spain/assets/cover.jpg`**. The web page has a text fallback until this is done. The image delivered is 1600×2560 pixels, resized from a supplied image of 1280×2048; the source was not genuinely native 1600 pixels wide.
+This GitHub connector cannot transmit the binary image that was uploaded in the conversation. **Upload the supplied JPG manually to exactly `spain/assets/cover-pages.webp`**. The web page has a text fallback until this is done. The image delivered is 1600×2560 pixels, resized from a supplied image of 1280×2048; the source was not genuinely native 1600 pixels wide.
 
 ## Size and audio policy
 

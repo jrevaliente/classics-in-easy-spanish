@@ -6,7 +6,7 @@ Repository source: https://github.com/jrevaliente/classics-in-easy-spanish/tree/
 ## Current installation — 2026-11-08
 
 - `index.html`: responsive light editorial design, native cover proportions (270 CSS px wide, height auto), chapter search, speed control, 30 audio players.
-- `assets/cover-high-resolution.jpg`: uploaded and Git blob verified. Dimensions 1600 x 2560 RGB JPEG; derived by resampling from the owner's 992 x 1586 PNG. Resampling does not generate genuinely new detail.
+- `assets/cover-high-resolution-pages.webp`: uploaded and Git blob verified. Dimensions 1600 x 2560 RGB JPEG; derived by resampling from the owner's 992 x 1586 PNG. Resampling does not generate genuinely new detail.
 - `downloads/LA_CELESTINA_PRINTABLE_READING_COMPANION_B2.pdf`: uploaded and Git blob verified. 19 pages A4, chapter exercises C01–C30, reading goals and personal vocabulary.
 - `downloads/la_celestina_b2_vocabulary.csv`: 183 chapter-level Story Word records taken from the Spanish editorial master. 173 distinct headwords and 10 words repeated in separate chapters. UTF-8 with BOM.
 - `downloads/la_celestina_b2_anki.tsv`: 183 cards with distinct chapter-labelled Fronts; Anki headers for Tab, Basic, Front/Back/Tags and a named deck. No column-name card and no repeated term collapsing under normal first-field duplicate checking.
