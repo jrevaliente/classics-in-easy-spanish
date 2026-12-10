@@ -1,0 +1,17 @@
+/* One artwork per recording. Small, pre-scaled WebP atlases save repeat requests. */
+html body .listening-chapter-art {
+  display:block;
+  box-sizing:border-box;
+  width:min(100%,660px);
+  max-width:100%;
+  aspect-ratio:11/4;
+  min-width:0;
+  margin:.55rem 0 .8rem;
+  border-radius:5px;
+  background-color:#eee9dc;
+  background-repeat:no-repeat;
+  box-shadow:0 0 0 1px #8d785343;
+  grid-column:1 / -1;
+  flex:none;
+}
+@media print {html body .listening-chapter-art {display:none}}
